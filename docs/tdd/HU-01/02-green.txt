@@ -1,0 +1,105 @@
+Inicio UTC: 2026-12-07T23:30:04.853Z
+Fin UTC: 2026-12-07T23:30:20.033Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/integration/orders.create.test.js tests/integration/cors.test.js tests/config.test.js
+Código de salida: 0
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > responde 201, asigna identificador, estado y fecha del servidor y persiste el pedido 82ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente sumas decimales y devuelve un número 13ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente cantidades múltiples y devuelve un número 11ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente precio cero y devuelve un número 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente más de dos decimales y devuelve un número 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente notación exponencial y devuelve un número 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente máximo entero seguro y devuelve un número 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > admite ítems repetidos sin fusionarlos 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: 999999 11ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: "incorrecto" 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: null 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: {"value":1} 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora identificadores, estado, fecha y propiedades ajenas incluso dentro de los ítems 12ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente ausente sin persistir 13ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido "" sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido "   " sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido null sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido 1 sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido true sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido [] sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido {} sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems ausentes sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [] sin persistir 14ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos null sin persistir 13ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos {} sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos "ítem" sin persistir 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos 1 sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [null] sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos ["texto"] sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [[]] sin persistir 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido undefined sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido "" sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido "  " sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido null sin persistir 11ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido 1 sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido true sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido [] sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido {} sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida undefined sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida null sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida "2" sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida true sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida 0 sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida -1 sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida 1.5 sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida [] sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida {} sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido undefined sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido null sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido "10" sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido true sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido -1 sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido [] sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido {} sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un precio no finito expresado mediante desbordamiento JSON 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por desbordamiento sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por entero fuera del rango seguro sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por pérdida decimal en la conversión sin persistir 9ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > habilita el origen configurado y comunica Vary: Origin 50ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > no habilita la lectura desde un origen diferente 10ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > conserva el funcionamiento HTTP de solicitudes sin Origin 24ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > deshabilita CORS cuando no hay origen configurado 7ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > resuelve el preflight JSON de POST con 204 sin cuerpo 12ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > resuelve el preflight JSON de PATCH con 204 sin cuerpo 8ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > incluye las cabeceras para el frontend también en errores de validación 9ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > incluye cabeceras CORS en errores de JSON mal formado 10ms
+ ✓ tests/config.test.js > Configuración del entorno > lee MongoDB, puerto y origen desde el entorno 4ms
+ ✓ tests/config.test.js > Configuración del entorno > usa puerto 3000 y CORS deshabilitado si no se especifican 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: undefined 2ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: "" 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: "  " 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido abc 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 1.5 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 0 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido -1 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 65536 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 3000extra 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: * 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: texto 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: null 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: file:///archivo 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com/ruta 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com?x=1 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://user:pass@example.com 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com/ 0ms
+
+ Test Files  3 passed (3)
+      Tests  85 passed (85)
+   Start at  20:30:05
+   Duration  14.46s (tests 69%, setup 22%, import 7%, transform 2%)
+
+
+
+STDERR:
+
