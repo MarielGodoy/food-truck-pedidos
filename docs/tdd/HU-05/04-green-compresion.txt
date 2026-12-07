@@ -1,0 +1,40 @@
+Inicio UTC: 2026-12-07T23:40:25.300Z
+Fin UTC: 2026-12-07T23:40:30.900Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/integration/errors.test.js
+Código de salida: 0
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: { 78ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: null 13ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: [] 12ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: "texto" 11ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: 1 10ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: true 10ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza una solicitud sin cuerpo 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza texto plano sin convertirlo implícitamente en un pedido 8ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza explícitamente status enviado como arreglo 18ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 un charset JSON no admitido 8ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 una codificación de cuerpo no admitida 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 una URL con codificación inválida 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza un cuerpo gzip dañado con 400 uniforme 12ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza un cuerpo deflate dañado con 400 uniforme 12ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > devuelve un 404 uniforme en rutas inexistentes 9ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al crear, incluso si el error incluye status y code 30ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al listar, incluso si el error incluye status y code 10ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al pendientes, incluso si el error incluye status y code 9ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al actualizar, incluso si el error incluye status y code 10ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > mantiene CORS en errores 500 para que el frontend pueda leer el mensaje 10ms
+
+ Test Files  1 passed (1)
+      Tests  20 passed (20)
+   Start at  20:40:25
+   Duration  4.91s (tests 64%, setup 22%, import 10%, transform 3%)
+
+
+
+STDERR:
+

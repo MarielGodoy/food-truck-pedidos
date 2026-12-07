@@ -5,8 +5,8 @@ export function notFound(_req, _res, next) {
 }
 
 export function errorHandler(error, _req, res, _next) {
-  if (error.type === 'entity.parse.failed') {
-    return res.status(400).json({ error: { code: 'VALIDATION_ERROR', message: 'El cuerpo de la solicitud no contiene JSON válido.' } });
+  if (error instanceof URIError && error.status === 400) {
+    return res.status(400).json({ error: { code: 'VALIDATION_ERROR', message: 'La URL de la solicitud contiene una codificación inválida.' } });
   }
   if (error instanceof AppError) {
     return res.status(error.status).json({ error: { code: error.code, message: error.message } });
