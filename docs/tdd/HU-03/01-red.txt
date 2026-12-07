@@ -1,0 +1,128 @@
+Inicio UTC: 2026-12-07T23:33:04.918Z
+Fin UTC: 2026-12-07T23:33:10.704Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/integration/orders.pending.test.js
+Código de salida: 1
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ × tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > responde 200 con arreglo vacío si no existen pedidos 57ms
+   → expected 404 to be 200 // Object.is equality
+ × tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > incluye recibido, en preparación y listo y excluye entregado 22ms
+   → expected 404 to be 200 // Object.is equality
+ × tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > responde con arreglo vacío cuando todos están entregados 31ms
+   → expected 404 to be 200 // Object.is equality
+ × tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > ordena cronológicamente sin agrupar por estado 12ms
+   → expected 404 to be 200 // Object.is equality
+ × tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > desempata fechas iguales por identificador 11ms
+   → expected 404 to be 200 // Object.is equality
+
+ Test Files  1 failed (1)
+      Tests  5 failed (5)
+   Start at  20:33:05
+   Duration  4.99s (tests 66%, setup 23%, import 8%, transform 3%)
+
+
+
+STDERR:
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 5 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > responde 200 con arreglo vacío si no existen pedidos
+AssertionError: expected 404 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 404
+
+ ❯ tests/integration/orders.pending.test.js:11:29
+      9|   it('responde 200 con arreglo vacío si no existen pedidos', async () …
+     10|     const response = await request(app).get('/api/orders/pending');
+     11|     expect(response.status).toBe(200);
+       |                             ^
+     12|     expect(response.body).toEqual({ data: [] });
+     13|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/5]⎯
+
+ FAIL  tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > incluye recibido, en preparación y listo y excluye entregado
+AssertionError: expected 404 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 404
+
+ ❯ tests/integration/orders.pending.test.js:18:29
+     16|     await seedOrders(['recibido', 'en preparación', 'listo', 'entregad…
+     17|     const response = await request(app).get('/api/orders/pending');
+     18|     expect(response.status).toBe(200);
+       |                             ^
+     19|     expect(Object.keys(response.body)).toEqual(['data']);
+     20|     expect(response.body.data.map((order) => order.status)).toEqual(['…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/5]⎯
+
+ FAIL  tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > responde con arreglo vacío cuando todos están entregados
+AssertionError: expected 404 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 404
+
+ ❯ tests/integration/orders.pending.test.js:33:29
+     31|     await seedOrders([{ status: 'entregado' }, { status: 'entregado' }…
+     32|     const response = await request(app).get('/api/orders/pending');
+     33|     expect(response.status).toBe(200);
+       |                             ^
+     34|     expect(response.body).toEqual({ data: [] });
+     35|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/5]⎯
+
+ FAIL  tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > ordena cronológicamente sin agrupar por estado
+AssertionError: expected 404 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 404
+
+ ❯ tests/integration/orders.pending.test.js:45:29
+     43|     ]);
+     44|     const response = await request(app).get('/api/orders/pending');
+     45|     expect(response.status).toBe(200);
+       |                             ^
+     46|     expect(response.body.data.map((order) => order.customerName)).toEq…
+     47|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/5]⎯
+
+ FAIL  tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > desempata fechas iguales por identificador
+AssertionError: expected 404 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 404
+
+ ❯ tests/integration/orders.pending.test.js:55:29
+     53|     ]);
+     54|     const response = await request(app).get('/api/orders/pending');
+     55|     expect(response.status).toBe(200);
+       |                             ^
+     56|     expect(response.body.data.map((order) => order.customerName)).toEq…
+     57|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/5]⎯
+
+
