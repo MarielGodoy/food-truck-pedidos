@@ -1,0 +1,19 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Archivos de compilación
+dist/
+build/
+
+# Resultados de pruebas
+coverage/
+playwright-report/
+test-results/
+
+# Logs
+*.log
