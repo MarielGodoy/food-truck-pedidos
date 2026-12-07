@@ -4,3 +4,7 @@ export async function createOrder(req, res) {
   const order = await orders.createOrder(req.orderInput);
   res.status(201).json({ data: order });
 }
+
+export async function listOrders(_req, res) {
+  res.status(200).json({ data: await orders.listOrders() });
+}
