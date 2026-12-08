@@ -1,0 +1,18 @@
+Inicio UTC: 2026-12-08T01:40:52.561Z
+Comando: node .cache/auditar-despliegue.mjs
+OK: backend: dependencias y versiones sin cambios
+OK: backend: lockfile cambia únicamente engines de la raíz
+OK: backend: Node 24.x coherente entre manifiesto y lockfile
+OK: backend: configuración Vercel JSON y preset esperado
+OK: frontend: dependencias y versiones sin cambios
+OK: frontend: lockfile cambia únicamente engines de la raíz
+OK: frontend: Node 24.x coherente entre manifiesto y lockfile
+OK: frontend: configuración Vercel JSON y preset esperado
+OK: Todos los archivos de pruebas originales permanecen iguales (normalizando CRLF)
+OK: Pruebas nuevas sin cambios desde el rojo
+OK: Árbol versionado y archivos nuevos: sin patrones de credenciales (150 archivos)
+OK: Historial accesible por las ramas/referencias locales: sin patrones de credenciales (191 blobs de texto)
+OK: Sin .env reales, .vercel, dependencias, binarios ni cachés versionados
+Revisión heurística de patrones y de archivos; complementa la inspección manual del diff, sin certificar ausencia absoluta de cualquier secreto posible.
+Fin UTC: 2026-12-08T01:40:55.207Z
+Código de salida: 0

@@ -566,3 +566,55 @@ Texto de la autorización recibida:
 - Binarios, descargas parciales, cachés, builds, reportes, capturas y trazas excluidos de Git.
 
 La ejecución, los resultados y la correspondencia con Trello se documentan en [frontend.md](frontend.md), [TDD frontend](tdd/frontend/registro.md) y [TDD end-to-end](tdd/e2e/registro.md).
+
+---
+
+## Prompt 04 - Preparación del despliegue en Atlas y Vercel
+
+Herramientas: ChatGPT y Codex. Fecha local: 7 de diciembre de 2026.
+
+### Solicitud de planificación
+
+La usuaria pidió revisar el repositorio, AGENTS.md, CLAUDE.md, la configuración de backend/frontend y sus variables. Solicitó un plan sencillo y gratuito para publicar Express y React/Vite en Vercel con MongoDB Atlas, contemplando compatibilidad, conexión, MONGODB_URI, CORS_ORIGIN, VITE_API_URL, seguridad y pruebas de humo. La primera etapa no autorizaba modificar archivos ni instalar dependencias.
+
+Se revisaron el código y las fuentes oficiales de Express en Vercel, versiones de Node, variables de entorno, monorepos, conexiones de Mongoose y Atlas Free. Se propusieron dos proyectos Vercel Hobby, Atlas Free, entrada Express explícita, conexión reutilizable, Node 24.x y configuración mediante el panel web. La propuesta inicial mencionaba develop como producción; la usuaria la corrigió expresamente a main al aprobar.
+
+### Autorización y aclaraciones definitivas
+
+> Apruebo el plan de despliegue y los ajustes propuestos para Vercel y MongoDB Atlas, con las siguientes aclaraciones:
+>
+> - Trabajá en una nueva rama `feature/despliegue` a partir de `develop`.
+> - La rama de producción definitiva será `main`.
+> - No incorpores dependencias nuevas ni funcionalidades adicionales.
+> - Conservá las funcionalidades y las pruebas existentes.
+> - Aplicá TDD a los cambios necesarios para adaptar el backend al entorno de Vercel.
+> - Ejecutá todas las pruebas del backend, frontend y end-to-end, además de la compilación de producción.
+> - Documentá el procedimiento en `docs/despliegue.md`, registrá el prompt y las decisiones en `docs/prompts.md` y completá el README.
+> - Verificá que no se incluyan credenciales ni información sensible en el repositorio.
+> - Realizá los commits en español y publicá la rama en GitHub, sin fusionarla todavía.
+>
+> Al finalizar, indicame los resultados de las pruebas, el enlace para crear el Pull Request y los pasos exactos que debo realizar en MongoDB Atlas y Vercel.
+>
+> Procedé con la implementación.
+
+### Decisiones aplicadas
+
+- Se creó `feature/despliegue` desde develop, después de comprobar su coincidencia con origin/develop. No se fusionaron ni eliminaron ramas.
+- `backend/app.js` exporta Express por defecto desde una ubicación reconocida por Vercel e importa Express directamente. Reutiliza la fábrica de la API. `src/server.js` conserva el arranque y cierre local, y no se ejecuta al importar la entrada Vercel.
+- La fábrica admite una barrera opcional de conexión para las rutas de pedidos, después de CORS/parser. Las rutas, validaciones y respuestas existentes permanecen iguales. El preflight y el JSON mal formado no necesitan acceder a MongoDB.
+- La conexión activa de Mongoose se reutiliza; el intento concurrente se comparte y se libera después de finalizar. Los fallos, incluso sincrónicos, permiten un nuevo intento. Un pool pequeño usa maxPoolSize 5 y minPoolSize 0, conservando el timeout de selección de 5000 ms.
+- Los dos paquetes desplegables fijan Node 24.x, sincronizando únicamente los metadatos correspondientes de sus archivos de bloqueo. No se agregaron dependencias ni se cambiaron sus versiones.
+- Se versionó un vercel.json por proyecto. El backend instala con npm ci --omit=dev para no descargar MongoDB temporal de pruebas; el frontend utiliza Vite y dist. No se agregaron rutas ni reescrituras que cambien /api/orders.
+- La rama definitiva de Production es main en ambos proyectos. Se documentan los pasos de revisión feature/despliegue → develop y publicación manual develop → main, antes de importar el código productivo en Vercel. Esta entrega no ejecuta esas fusiones.
+- Se mantuvieron los secretos fuera de ejemplos y código, y se agregó .vercel/ a los archivos ignorados. MONGODB_URI se carga como Secret solo en el backend; las direcciones públicas se suministran mediante CORS_ORIGIN y VITE_API_URL.
+- Se documentó el acceso de red 0.0.0.0/0 necesario para el escenario gratuito con IP dinámicas, sus implicaciones, el usuario Atlas restringido y el uso de datos ficticios. No se agregó autenticación a la aplicación.
+- Se escribieron 16 pruebas nuevas antes de implementar la adaptación. El rojo real tuvo 11 fallos y 5 éxitos; el verde aprobó las mismas 16, sin cambiar aserciones. Las pruebas originales se conservaron.
+- Se creó README.md y se completó docs/despliegue.md con pasos de Atlas/Vercel, configuración, diagnósticos y humo. Las pruebas externas sobre Atlas y Vercel requieren los recursos y variables configurados por la usuaria; no se presentan como ejecutadas por los tests locales.
+
+Las evidencias del ciclo y las verificaciones finales están en [tdd/despliegue/registro.md](tdd/despliegue/registro.md). El procedimiento manual está en [despliegue.md](despliegue.md).
+
+### Resultado de la verificación
+
+Backend: 175/175 pruebas; frontend: 59/59; compilación exitosa. Playwright registró una primera ejecución 9/10 con un error de lectura del cuerpo de respuesta durante una recarga y luego una ejecución completa aislada 10/10. Se conservaron ambos registros y no se modificaron los tests ni se habilitaron reintentos para obtener el verde. La intermitencia observada se documentó como limitación pendiente de revisión; no se cambió el alcance para corregir la sincronización del test.
+
+La revisión de dependencias, archivos de entorno, árbol Git e historial accesible no detectó credenciales con los patrones verificados. Las variables reales de Atlas/Vercel deben cargarse manualmente en las cuentas correspondientes. No se crearon esos recursos ni se realizaron fusiones hacia main.

@@ -1,0 +1,1570 @@
+Inicio UTC: 2026-12-08T01:26:14.181Z
+Fin UTC: 2026-12-08T01:26:21.536Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/deployment
+Código de salida: 1
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > exporta una aplicación HTTP sin abrir un puerto durante la importación 4ms
+ × tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > espera la conexión antes de consultar pedidos 1024ms
+   → expected "connectDatabase" to be called with arguments: [ Array(1) ]
+
+Number of calls: 0
+
+ × tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > recibe la URI exclusivamente del entorno al atender cada solicitud 10ms
+   → expected "connectDatabase" to be called with arguments: [ Array(1) ]
+
+Number of calls: 0
+
+ × tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > normaliza fallos de conexión, conserva CORS y permite recuperarse en la siguiente solicitud 11ms
+   → expected 200 to be 500 // Object.is equality
+ × tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > responde JSON seguro si falta la URI, sin intentar conectar 8ms
+   → expected 200 to be 500 // Object.is equality
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > atiende el preflight aunque la base de datos no esté disponible 6ms
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > conserva los errores de JSON mal formado antes de acceder a MongoDB 16ms
+ × tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > conserva los cuatro endpoints y la persistencia usando la base temporal real 61ms
+   → expected "connectDatabase" to be called 8 times, but got 0 times
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > mantiene el 404 JSON de la raíz sin abrir una conexión 5ms
+ × tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > comparte un único intento entre ocho solicitudes concurrentes y espera su confirmación 6ms
+   → expected "connect" to be called 1 times, but got 8 times
+ × tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > limita el pool y mantiene el timeout de selección del servidor 5ms
+   → expected "connect" to be called with arguments: [ …(2) ]
+
+Received:
+
+  1st connect call:
+
+  [
+    "mongodb://127.0.0.1:52896/food-truck-tests",
+    {
+-     "maxPoolSize": 5,
+-     "minPoolSize": 0,
+      "serverSelectionTimeoutMS": 5000,
+    },
+  ]
+
+
+Number of calls: 1
+
+ × tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > reutiliza la conexión disponible sin abrir otro pool 1ms
+   → expected "get" to be called at least once
+ × tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > permite un nuevo intento después de un fallo inicial compartido 2ms
+   → expected [ 'rejected', 'fulfilled' ] to deeply equal [ 'rejected', 'rejected' ]
+ × tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > libera el intento fallido aunque el driver lance el error antes de devolver una promesa 9ms
+   → expected undefined to be { Object (connections, nextConnectionId, ...) } // Object.is equality
+ × tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > reconecta si la conexión de una invocación anterior ya está cerrada 1ms
+   → expected "connect" to be called 1 times, but got 2 times
+ ✓ tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > permite volver a conectar después del cierre explícito del servidor local 1ms
+
+ Test Files  2 failed (2)
+      Tests  11 failed | 5 passed (16)
+   Start at  22:26:14
+   Duration  6.84s (tests 74%, setup 20%, import 4%, transform 1%)
+
+
+
+STDERR:
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 11 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > comparte un único intento entre ocho solicitudes concurrentes y espera su confirmación
+AssertionError: expected "connect" to be called 1 times, but got 8 times
+ ❯ tests/deployment/database.test.js:29:21
+     27|     const finished = Promise.all(requests).then(() => { completed = tr…
+     28|     await Promise.resolve();
+     29|     expect(connect).toHaveBeenCalledTimes(1);
+       |                     ^
+     30|     expect(completed).toBe(false);
+     31|     gate.resolve(mongoose);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/11]⎯
+
+ FAIL  tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > limita el pool y mantiene el timeout de selección del servidor
+AssertionError: expected "connect" to be called with arguments: [ …(2) ]
+
+Received:
+
+  1st connect call:
+
+  [
+    "mongodb://127.0.0.1:52896/food-truck-tests",
+    {
+-     "maxPoolSize": 5,
+-     "minPoolSize": 0,
+      "serverSelectionTimeoutMS": 5000,
+    },
+  ]
+
+
+Number of calls: 1
+
+ ❯ tests/deployment/database.test.js:39:21
+     37|     const connect = vi.spyOn(mongoose, 'connect').mockResolvedValue(mo…
+     38|     await connectDatabase(testDatabaseUri());
+     39|     expect(connect).toHaveBeenCalledWith(testDatabaseUri(), { serverSe…
+       |                     ^
+     40|   });
+     41|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/11]⎯
+
+ FAIL  tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > reutiliza la conexión disponible sin abrir otro pool
+AssertionError: expected "get" to be called at least once
+ ❯ tests/deployment/database.test.js:47:19
+     45|     await connectDatabase(testDatabaseUri());
+     46|     await connectDatabase(testDatabaseUri());
+     47|     expect(state).toHaveBeenCalled();
+       |                   ^
+     48|     expect(connect).not.toHaveBeenCalled();
+     49|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/11]⎯
+
+ FAIL  tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > permite un nuevo intento después de un fallo inicial compartido
+AssertionError: expected [ 'rejected', 'fulfilled' ] to deeply equal [ 'rejected', 'rejected' ]
+
+- Expected
++ Received
+
+  [
+    "rejected",
+-   "rejected",
++   "fulfilled",
+  ]
+
+ ❯ tests/deployment/database.test.js:55:53
+     53|     const connect = vi.spyOn(mongoose, 'connect').mockRejectedValueOnc…
+     54|     const attempts = await Promise.allSettled([connectDatabase(testDat…
+     55|     expect(attempts.map(attempt => attempt.status)).toEqual(['rejected…
+       |                                                     ^
+     56|     expect(connect).toHaveBeenCalledTimes(1);
+     57|     await expect(connectDatabase(testDatabaseUri())).resolves.toBe(mon…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/11]⎯
+
+ FAIL  tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > libera el intento fallido aunque el driver lance el error antes de devolver una promesa
+AssertionError: expected undefined to be { Object (connections, nextConnectionId, ...) } // Object.is equality
+
+- Expected:
+Mongoose {
+  "Aggregate": [Function Aggregate],
+  "CastError": [Function CastError],
+  "Date": [Function SchemaDate],
+  "Decimal128": [Function SchemaDecimal128],
+  "Document": [Function Document],
+  "Error": [Function MongooseError],
+  "Mixed": [Function SchemaMixed],
+  "Model": [Function Model],
+  "Mongoose": [Function Mongoose],
+  "MongooseError": [Function MongooseError],
+  "Number": [Function SchemaNumber],
+  "ObjectId": [Function SchemaObjectId],
+  "Query": [Function Query],
+  "STATES": {
+    "0": "disconnected",
+    "1": "connected",
+    "2": "connecting",
+    "3": "disconnecting",
+    "99": "uninitialized",
+    "connected": 1,
+    "connecting": 2,
+    "disconnected": 0,
+    "disconnecting": 3,
+    "uninitialized": 99,
+  },
+  "Schema": [Function Schema],
+  "SchemaType": [Function SchemaType],
+  "SchemaTypeOptions": [Function SchemaTypeOptions],
+  "SchemaTypes": {
+    "Array": [Function SchemaArray],
+    "BigInt": [Function SchemaBigInt],
+    "Bool": [Function SchemaBoolean],
+    "Boolean": [Function SchemaBoolean],
+    "Buffer": [Function SchemaBuffer],
+    "Date": [Function SchemaDate],
+    "Decimal": [Function SchemaDecimal128],
+    "Decimal128": [Function SchemaDecimal128],
+    "DocumentArray": [Function SchemaDocumentArray],
+    "DocumentArrayElement": [Function SchemaDocumentArrayElement],
+    "Double": [Function SchemaDouble],
+    "Int32": [Function SchemaInt32],
+    "Map": [Function SchemaMap],
+    "Mixed": [Function SchemaMixed],
+    "Number": [Function SchemaNumber],
+    "Object": [Function SchemaMixed],
+    "ObjectID": [Function SchemaObjectId],
+    "ObjectId": [Function SchemaObjectId],
+    "Oid": [Function SchemaObjectId],
+    "String": [Function SchemaString],
+    "Subdocument": [Function SchemaSubdocument],
+    "UUID": [Function SchemaUUID],
+    "Union": [Function Union],
+  },
+  "Types": {
+    "Array": [Function MongooseArray],
+    "Buffer": [Function MongooseBuffer],
+    "Decimal128": [Function Decimal128],
+    "Document": [Function ArraySubdocument],
+    "DocumentArray": [Function MongooseDocumentArray],
+    "Double": [Function Double],
+    "Embedded": [Function ArraySubdocument],
+    "Map": [Function MongooseMap],
+    "ObjectId": [Function ObjectId],
+    "Subdocument": [Function Subdocument],
+    "UUID": [Function UUID],
+  },
+  "VirtualType": [Function VirtualType],
+  "__driver": {
+    "BulkWriteResult": [Function BulkWriteResult],
+    "ClientEncryption": [Function ClientEncryption],
+    "Collection": [Function NativeCollection],
+    "Connection": [Function NativeConnection],
+  },
+  "_pluralize": [Function pluralize],
+  "cast": [Function cast],
+  "connect": [Function connect],
+  "connections": [
+    NativeConnection {
+      "$dbName": "food-truck-tests",
+      "$initialConnection": Promise {},
+      "_closeCalled": undefined,
+      "_connectionOptions": {
+        "driverInfo": {
+          "name": "Mongoose",
+          "version": "9.13.2",
+        },
+      },
+      "_connectionString": "mongodb://127.0.0.1:52896/",
+      "_hasOpened": true,
+      "_lastHeartbeatAt": null,
+      "_listening": false,
+      "_queue": [],
+      "_readyState": 1,
+      "base": [Circular],
+      "client": MongoClient {
+        "_events": {
+          "error": [Function noop],
+          "serverDescriptionChanged": [Function anonymous],
+          "serverHeartbeatSucceeded": [Function anonymous],
+        },
+        "_eventsCount": 3,
+        "_maxListeners": 0,
+        "connectionLock": undefined,
+        "driverInfoList": [
+          {
+            "name": "Mongoose",
+            "version": "9.13.2",
+          },
+        ],
+        "mongoLogger": undefined,
+        "options": {
+          "compressors": [
+            "none",
+          ],
+          "connectTimeoutMS": 30000,
+          "dbName": "test",
+          "directConnection": false,
+          "driverInfo": {
+            "name": "Mongoose",
+            "version": "9.13.2",
+          },
+          "enableOverloadRetargeting": false,
+          "enableUtf8Validation": true,
+          "forceServerObjectId": false,
+          "heartbeatFrequencyMS": 10000,
+          "hosts": [
+            HostAddress {
+              "host": "127.0.0.1",
+              "isIPv6": false,
+              "port": 52896,
+              "socketPath": undefined,
+            },
+          ],
+          "loadBalanced": false,
+          "localThresholdMS": 15,
+          "maxAdaptiveRetries": 2,
+          "maxConnecting": 2,
+          "maxIdleTimeMS": 0,
+          "maxPoolSize": 100,
+          "metadata": Promise {},
+          "minHeartbeatFrequencyMS": 500,
+          "minPoolSize": 0,
+          "mongoLoggerOptions": {
+            "componentSeverities": {
+              "client": "off",
+              "command": "off",
+              "connection": "off",
+              "default": "off",
+              "serverSelection": "off",
+              "topology": "off",
+            },
+            "logDestination": {
+              "write": [Function write],
+            },
+            "logDestinationIsStdErr": true,
+            "maxDocumentLength": 1000,
+          },
+          "monitorCommands": false,
+          "noDelay": true,
+          "pkFactory": {
+            "createPk": [Function createPk],
+          },
+          "raw": false,
+          "readPreference": ReadPreference {
+            "hedge": undefined,
+            "maxStalenessSeconds": undefined,
+            "mode": "primary",
+            "tags": undefined,
+          },
+          "retryReads": true,
+          "retryWrites": true,
+          "runtime": Promise {},
+          "serverMonitoringMode": "auto",
+          "serverSelectionTimeoutMS": 30000,
+          "socketTimeoutMS": 0,
+          "srvMaxHosts": 0,
+          "srvServiceName": "mongodb",
+          "toJSON": [Function redactOptions],
+          "userSpecifiedAuthSource": false,
+          "userSpecifiedReplicaSet": false,
+          "waitQueueTimeoutMS": 0,
+          "zlibCompressionLevel": 0,
+          Symbol(nodejs.util.inspect.custom): [Function inspectRedactedOptions],
+        },
+        "s": {
+          "activeCursors": Set {},
+          "activeSessions": Set {},
+          "authProviders": MongoClientAuthProviders {
+            "existingProviders": Map {},
+          },
+          "bsonOptions": {
+            "bsonRegExp": false,
+            "enableUtf8Validation": true,
+            "fieldsAsRaw": {},
+            "ignoreUndefined": false,
+            "promoteBuffers": false,
+            "promoteLongs": true,
+            "promoteValues": true,
+            "raw": false,
+            "serializeFunctions": false,
+            "useBigInt64": false,
+          },
+          "hasBeenClosed": false,
+          "isMongoClient": true,
+          "namespace": MongoDBNamespace {
+            "collection": undefined,
+            "db": "admin",
+          },
+          "options": {
+            "compressors": [
+              "none",
+            ],
+            "connectTimeoutMS": 30000,
+            "dbName": "test",
+            "directConnection": false,
+            "driverInfo": {
+              "name": "Mongoose",
+              "version": "9.13.2",
+            },
+            "enableOverloadRetargeting": false,
+            "enableUtf8Validation": true,
+            "forceServerObjectId": false,
+            "heartbeatFrequencyMS": 10000,
+            "hosts": [
+              HostAddress {
+                "host": "127.0.0.1",
+                "isIPv6": false,
+                "port": 52896,
+                "socketPath": undefined,
+              },
+            ],
+            "loadBalanced": false,
+            "localThresholdMS": 15,
+            "maxAdaptiveRetries": 2,
+            "maxConnecting": 2,
+            "maxIdleTimeMS": 0,
+            "maxPoolSize": 100,
+            "metadata": Promise {},
+            "minHeartbeatFrequencyMS": 500,
+            "minPoolSize": 0,
+            "mongoLoggerOptions": {
+              "componentSeverities": {
+                "client": "off",
+                "command": "off",
+                "connection": "off",
+                "default": "off",
+                "serverSelection": "off",
+                "topology": "off",
+              },
+              "logDestination": {
+                "write": [Function write],
+              },
+              "logDestinationIsStdErr": true,
+              "maxDocumentLength": 1000,
+            },
+            "monitorCommands": false,
+            "noDelay": true,
+            "pkFactory": {
+              "createPk": [Function createPk],
+            },
+            "raw": false,
+            "readPreference": ReadPreference {
+              "hedge": undefined,
+              "maxStalenessSeconds": undefined,
+              "mode": "primary",
+              "tags": undefined,
+            },
+            "retryReads": true,
+            "retryWrites": true,
+            "runtime": Promise {},
+            "serverMonitoringMode": "auto",
+            "serverSelectionTimeoutMS": 30000,
+            "socketTimeoutMS": 0,
+            "srvMaxHosts": 0,
+            "srvServiceName": "mongodb",
+            "toJSON": [Function redactOptions],
+            "userSpecifiedAuthSource": false,
+            "userSpecifiedReplicaSet": false,
+            "waitQueueTimeoutMS": 0,
+            "zlibCompressionLevel": 0,
+            Symbol(nodejs.util.inspect.custom): [Function inspectRedactedOptions],
+          },
+          "readConcern": undefined,
+          "readPreference": ReadPreference {
+            "hedge": undefined,
+            "maxStalenessSeconds": undefined,
+            "mode": "primary",
+            "tags": undefined,
+          },
+          "sessionPool": ServerSessionPool {
+            "client": [Circular],
+            "sessions": List {
+              "count": 0,
+              "head": {
+                "next": [Circular],
+                "prev": [Circular],
+                "value": null,
+              },
+            },
+          },
+          "writeConcern": undefined,
+        },
+        "topology": Topology {
+          "_events": {
+            "close": [Function anonymous],
+            "commandFailed": [Function anonymous],
+            "commandStarted": [Function anonymous],
+            "commandSucceeded": [Function anonymous],
+            "connectionCheckOutFailed": [Function anonymous],
+            "connectionCheckOutStarted": [Function anonymous],
+            "connectionCheckedIn": [Function anonymous],
+            "connectionCheckedOut": [Function anonymous],
+            "connectionClosed": [Function anonymous],
+            "connectionCreated": [Function anonymous],
+            "connectionPoolCleared": [Function anonymous],
+            "connectionPoolClosed": [Function anonymous],
+            "connectionPoolCreated": [Function anonymous],
+            "connectionPoolReady": [Function anonymous],
+            "connectionReady": [Function anonymous],
+            "error": [
+              [Function noop],
+              [Function anonymous],
+            ],
+            "serverClosed": [Function anonymous],
+            "serverDescriptionChanged": [Function anonymous],
+            "serverHeartbeatFailed": [Function anonymous],
+            "serverHeartbeatStarted": [Function anonymous],
+            "serverHeartbeatSucceeded": [Function anonymous],
+            "serverOpening": [Function anonymous],
+            "timeout": [Function anonymous],
+            "topologyClosed": [Function anonymous],
+            "topologyDescriptionChanged": [Function anonymous],
+            "topologyOpening": [Function anonymous],
+          },
+          "_eventsCount": 26,
+          "_maxListeners": undefined,
+          "client": [Circular],
+          "component": "topology",
+          "connectionLock": undefined,
+          "mongoLogger": undefined,
+          "s": {
+            "clusterTime": undefined,
+            "credentials": undefined,
+            "description": TopologyDescription {
+              "commonWireVersion": 27,
+              "compatible": true,
+              "heartbeatFrequencyMS": 10000,
+              "localThresholdMS": 15,
+              "logicalSessionTimeoutMinutes": 30,
+              "maxElectionId": null,
+              "maxSetVersion": null,
+              "servers": Map {
+                "127.0.0.1:52896" => [ServerDescription],
+              },
+              "setName": null,
+              "stale": false,
+              "type": "Single",
+            },
+            "detectShardedTopology": [Function detectShardedTopology],
+            "detectSrvRecords": [Function detectSrvRecords],
+            "heartbeatFrequencyMS": 10000,
+            "id": 0,
+            "minHeartbeatFrequencyMS": 500,
+            "options": {
+              "compressors": [
+                "none",
+              ],
+              "connectTimeoutMS": 30000,
+              "dbName": "test",
+              "directConnection": false,
+              "driverInfo": {
+                "name": "Mongoose",
+                "version": "9.13.2",
+              },
+              "enableOverloadRetargeting": false,
+              "enableUtf8Validation": true,
+              "forceServerObjectId": false,
+              "heartbeatFrequencyMS": 10000,
+              "hosts": [
+                [HostAddress],
+              ],
+              "loadBalanced": false,
+              "localThresholdMS": 15,
+              "maxAdaptiveRetries": 2,
+              "maxConnecting": 2,
+              "maxIdleTimeMS": 0,
+              "maxPoolSize": 100,
+              "metadata": Promise {},
+              "minHeartbeatFrequencyMS": 500,
+              "minPoolSize": 0,
+              "mongoLoggerOptions": {
+                "componentSeverities": [Object],
+                "logDestination": [Object],
+                "logDestinationIsStdErr": true,
+                "maxDocumentLength": 1000,
+              },
+              "monitorCommands": false,
+              "noDelay": true,
+              "pkFactory": {
+                "createPk": [Function createPk],
+              },
+              "raw": false,
+              "readPreference": ReadPreference {
+                "hedge": undefined,
+                "maxStalenessSeconds": undefined,
+                "mode": "primary",
+                "tags": undefined,
+              },
+              "retryReads": true,
+              "retryWrites": true,
+              "runtime": Promise {},
+              "serverMonitoringMode": "auto",
+              "serverSelectionTimeoutMS": 30000,
+              "socketTimeoutMS": 0,
+              "srvMaxHosts": 0,
+              "srvServiceName": "mongodb",
+              "toJSON": [Function redactOptions],
+              "userSpecifiedAuthSource": false,
+              "userSpecifiedReplicaSet": false,
+              "waitQueueTimeoutMS": 0,
+              "zlibCompressionLevel": 0,
+              Symbol(nodejs.util.inspect.custom): [Function inspectRedactedOptions],
+            },
+            "seedlist": [
+              HostAddress {
+                "host": "127.0.0.1",
+                "isIPv6": false,
+                "port": 52896,
+                "socketPath": undefined,
+              },
+            ],
+            "serverSelectionTimeoutMS": 30000,
+            "servers": Map {
+              "127.0.0.1:52896" => Server {
+                "_events": [Object],
+                "_eventsCount": 19,
+                "_maxListeners": undefined,
+                "monitor": [Monitor],
+                "pool": [ConnectionPool],
+                "s": [Object],
+                "serverApi": undefined,
+                "topology": [Topology],
+                Symbol(shapeMode): false,
+                Symbol(kCapture): false,
+              },
+            },
+            "state": "connected",
+          },
+          "waitQueue": List {
+            "count": 0,
+            "head": {
+              "next": [Circular],
+              "prev": [Circular],
+              "value": null,
+            },
+          },
+          Symbol(shapeMode): false,
+          Symbol(kCapture): false,
+        },
+        Symbol(shapeMode): false,
+        Symbol(kCapture): false,
+      },
+      "collections": {},
+      "config": {},
+      "db": Db {
+        "client": MongoClient {
+          "_events": {
+            "error": [Function noop],
+            "serverDescriptionChanged": [Function anonymous],
+            "serverHeartbeatSucceeded": [Function anonymous],
+          },
+          "_eventsCount": 3,
+          "_maxListeners": 0,
+          "connectionLock": undefined,
+          "driverInfoList": [
+            {
+              "name": "Mongoose",
+              "version": "9.13.2",
+            },
+          ],
+          "mongoLogger": undefined,
+          "options": {
+            "compressors": [
+              "none",
+            ],
+            "connectTimeoutMS": 30000,
+            "dbName": "test",
+            "directConnection": false,
+            "driverInfo": {
+              "name": "Mongoose",
+              "version": "9.13.2",
+            },
+            "enableOverloadRetargeting": false,
+            "enableUtf8Validation": true,
+            "forceServerObjectId": false,
+            "heartbeatFrequencyMS": 10000,
+            "hosts": [
+              HostAddress {
+                "host": "127.0.0.1",
+                "isIPv6": false,
+                "port": 52896,
+                "socketPath": undefined,
+              },
+            ],
+            "loadBalanced": false,
+            "localThresholdMS": 15,
+            "maxAdaptiveRetries": 2,
+            "maxConnecting": 2,
+            "maxIdleTimeMS": 0,
+            "maxPoolSize": 100,
+            "metadata": Promise {},
+            "minHeartbeatFrequencyMS": 500,
+            "minPoolSize": 0,
+            "mongoLoggerOptions": {
+              "componentSeverities": {
+                "client": "off",
+                "command": "off",
+                "connection": "off",
+                "default": "off",
+                "serverSelection": "off",
+                "topology": "off",
+              },
+              "logDestination": {
+                "write": [Function write],
+              },
+              "logDestinationIsStdErr": true,
+              "maxDocumentLength": 1000,
+            },
+            "monitorCommands": false,
+            "noDelay": true,
+            "pkFactory": {
+              "createPk": [Function createPk],
+            },
+            "raw": false,
+            "readPreference": ReadPreference {
+              "hedge": undefined,
+              "maxStalenessSeconds": undefined,
+              "mode": "primary",
+              "tags": undefined,
+            },
+            "retryReads": true,
+            "retryWrites": true,
+            "runtime": Promise {},
+            "serverMonitoringMode": "auto",
+            "serverSelectionTimeoutMS": 30000,
+            "socketTimeoutMS": 0,
+            "srvMaxHosts": 0,
+            "srvServiceName": "mongodb",
+            "toJSON": [Function redactOptions],
+            "userSpecifiedAuthSource": false,
+            "userSpecifiedReplicaSet": false,
+            "waitQueueTimeoutMS": 0,
+            "zlibCompressionLevel": 0,
+            Symbol(nodejs.util.inspect.custom): [Function inspectRedactedOptions],
+          },
+          "s": {
+            "activeCursors": Set {},
+            "activeSessions": Set {},
+            "authProviders": MongoClientAuthProviders {
+              "existingProviders": Map {},
+            },
+            "bsonOptions": {
+              "bsonRegExp": false,
+              "enableUtf8Validation": true,
+              "fieldsAsRaw": {},
+              "ignoreUndefined": false,
+              "promoteBuffers": false,
+              "promoteLongs": true,
+              "promoteValues": true,
+              "raw": false,
+              "serializeFunctions": false,
+              "useBigInt64": false,
+            },
+            "hasBeenClosed": false,
+            "isMongoClient": true,
+            "namespace": MongoDBNamespace {
+              "collection": undefined,
+              "db": "admin",
+            },
+            "options": {
+              "compressors": [
+                "none",
+              ],
+              "connectTimeoutMS": 30000,
+              "dbName": "test",
+              "directConnection": false,
+              "driverInfo": {
+                "name": "Mongoose",
+                "version": "9.13.2",
+              },
+              "enableOverloadRetargeting": false,
+              "enableUtf8Validation": true,
+              "forceServerObjectId": false,
+              "heartbeatFrequencyMS": 10000,
+              "hosts": [
+                [HostAddress],
+              ],
+              "loadBalanced": false,
+              "localThresholdMS": 15,
+              "maxAdaptiveRetries": 2,
+              "maxConnecting": 2,
+              "maxIdleTimeMS": 0,
+              "maxPoolSize": 100,
+              "metadata": Promise {},
+              "minHeartbeatFrequencyMS": 500,
+              "minPoolSize": 0,
+              "mongoLoggerOptions": {
+                "componentSeverities": [Object],
+                "logDestination": [Object],
+                "logDestinationIsStdErr": true,
+                "maxDocumentLength": 1000,
+              },
+              "monitorCommands": false,
+              "noDelay": true,
+              "pkFactory": {
+                "createPk": [Function createPk],
+              },
+              "raw": false,
+              "readPreference": ReadPreference {
+                "hedge": undefined,
+                "maxStalenessSeconds": undefined,
+                "mode": "primary",
+                "tags": undefined,
+              },
+              "retryReads": true,
+              "retryWrites": true,
+              "runtime": Promise {},
+              "serverMonitoringMode": "auto",
+              "serverSelectionTimeoutMS": 30000,
+              "socketTimeoutMS": 0,
+              "srvMaxHosts": 0,
+              "srvServiceName": "mongodb",
+              "toJSON": [Function redactOptions],
+              "userSpecifiedAuthSource": false,
+              "userSpecifiedReplicaSet": false,
+              "waitQueueTimeoutMS": 0,
+              "zlibCompressionLevel": 0,
+              Symbol(nodejs.util.inspect.custom): [Function inspectRedactedOptions],
+            },
+            "readConcern": undefined,
+            "readPreference": ReadPreference {
+              "hedge": undefined,
+              "maxStalenessSeconds": undefined,
+              "mode": "primary",
+              "tags": undefined,
+            },
+            "sessionPool": ServerSessionPool {
+              "client": [Circular],
+              "sessions": List {
+                "count": 0,
+                "head": [Object],
+              },
+            },
+            "writeConcern": undefined,
+          },
+          "topology": Topology {
+            "_events": {
+              "close": [Function anonymous],
+              "commandFailed": [Function anonymous],
+              "commandStarted": [Function anonymous],
+              "commandSucceeded": [Function anonymous],
+              "connectionCheckOutFailed": [Function anonymous],
+              "connectionCheckOutStarted": [Function anonymous],
+              "connectionCheckedIn": [Function anonymous],
+              "connectionCheckedOut": [Function anonymous],
+              "connectionClosed": [Function anonymous],
+              "connectionCreated": [Function anonymous],
+              "connectionPoolCleared": [Function anonymous],
+              "connectionPoolClosed": [Function anonymous],
+              "connectionPoolCreated": [Function anonymous],
+              "connectionPoolReady": [Function anonymous],
+              "connectionReady": [Function anonymous],
+              "error": [
+                [Function noop],
+                [Function anonymous],
+              ],
+              "serverClosed": [Function anonymous],
+              "serverDescriptionChanged": [Function anonymous],
+              "serverHeartbeatFailed": [Function anonymous],
+              "serverHeartbeatStarted": [Function anonymous],
+              "serverHeartbeatSucceeded": [Function anonymous],
+              "serverOpening": [Function anonymous],
+              "timeout": [Function anonymous],
+              "topologyClosed": [Function anonymous],
+              "topologyDescriptionChanged": [Function anonymous],
+              "topologyOpening": [Function anonymous],
+            },
+            "_eventsCount": 26,
+            "_maxListeners": undefined,
+            "client": [Circular],
+            "component": "topology",
+            "connectionLock": undefined,
+            "mongoLogger": undefined,
+            "s": {
+              "clusterTime": undefined,
+              "credentials": undefined,
+              "description": TopologyDescription {
+                "commonWireVersion": 27,
+                "compatible": true,
+                "heartbeatFrequencyMS": 10000,
+                "localThresholdMS": 15,
+                "logicalSessionTimeoutMinutes": 30,
+                "maxElectionId": null,
+                "maxSetVersion": null,
+                "servers": [Map],
+                "setName": null,
+                "stale": false,
+                "type": "Single",
+              },
+              "detectShardedTopology": [Function detectShardedTopology],
+              "detectSrvRecords": [Function detectSrvRecords],
+              "heartbeatFrequencyMS": 10000,
+              "id": 0,
+              "minHeartbeatFrequencyMS": 500,
+              "options": {
+                "compressors": [Array],
+                "connectTimeoutMS": 30000,
+                "dbName": "test",
+                "directConnection": false,
+                "driverInfo": [Object],
+                "enableOverloadRetargeting": false,
+                "enableUtf8Validation": true,
+                "forceServerObjectId": false,
+                "heartbeatFrequencyMS": 10000,
+                "hosts": [Array],
+                "loadBalanced": false,
+                "localThresholdMS": 15,
+                "maxAdaptiveRetries": 2,
+                "maxConnecting": 2,
+                "maxIdleTimeMS": 0,
+                "maxPoolSize": 100,
+                "metadata": [Promise],
+                "minHeartbeatFrequencyMS": 500,
+                "minPoolSize": 0,
+                "mongoLoggerOptions": [Object],
+                "monitorCommands": false,
+                "noDelay": true,
+                "pkFactory": [Object],
+                "raw": false,
+                "readPreference": [ReadPreference],
+                "retryReads": true,
+                "retryWrites": true,
+                "runtime": [Promise],
+                "serverMonitoringMode": "auto",
+                "serverSelectionTimeoutMS": 30000,
+                "socketTimeoutMS": 0,
+                "srvMaxHosts": 0,
+                "srvServiceName": "mongodb",
+                "toJSON": [Function redactOptions],
+                "userSpecifiedAuthSource": false,
+                "userSpecifiedReplicaSet": false,
+                "waitQueueTimeoutMS": 0,
+                "zlibCompressionLevel": 0,
+                Symbol(nodejs.util.inspect.custom): [Function inspectRedactedOptions],
+              },
+              "seedlist": [
+                [HostAddress],
+              ],
+              "serverSelectionTimeoutMS": 30000,
+              "servers": Map {
+                "127.0.0.1:52896" => [Server],
+              },
+              "state": "connected",
+            },
+            "waitQueue": List {
+              "count": 0,
+              "head": {
+                "next": [Circular],
+                "prev": [Circular],
+                "value": null,
+              },
+            },
+            Symbol(shapeMode): false,
+            Symbol(kCapture): false,
+          },
+          Symbol(shapeMode): false,
+          Symbol(kCapture): false,
+        },
+        "s": {
+          "bsonOptions": {
+            "bsonRegExp": false,
+            "enableUtf8Validation": true,
+            "fieldsAsRaw": {},
+            "ignoreUndefined": false,
+            "promoteBuffers": false,
+            "promoteLongs": true,
+            "promoteValues": true,
+            "raw": false,
+            "serializeFunctions": false,
+            "useBigInt64": false,
+          },
+          "namespace": MongoDBNamespace {
+            "collection": undefined,
+            "db": "food-truck-tests",
+          },
+          "options": {
+            "enableUtf8Validation": true,
+            "forceServerObjectId": false,
+            "pkFactory": {
+              "createPk": [Function createPk],
+            },
+            "raw": false,
+            "readPreference": ReadPreference {
+              "hedge": undefined,
+              "maxStalenessSeconds": undefined,
+              "mode": "primary",
+              "tags": undefined,
+            },
+            "retryWrites": true,
+          },
+          "pkFactory": {
+            "createPk": [Function createPk],
+          },
+          "readConcern": undefined,
+          "readPreference": ReadPreference {
+            "hedge": undefined,
+            "maxStalenessSeconds": undefined,
+            "mode": "primary",
+            "tags": undefined,
+          },
+          "writeConcern": undefined,
+        },
+      },
+      "host": "127.0.0.1",
+      "id": 0,
+      "models": {},
+      "name": "food-truck-tests",
+      "options": null,
+      "otherDbs": [],
+      "plugins": [],
+      "port": 52896,
+      "relatedDbs": {},
+      "replica": false,
+      "states": {
+        "0": "disconnected",
+        "1": "connected",
+        "2": "connecting",
+        "3": "disconnecting",
+        "99": "uninitialized",
+        "connected": 1,
+        "connecting": 2,
+        "disconnected": 0,
+        "disconnecting": 3,
+        "uninitialized": 99,
+      },
+      Symbol(mongoose:defaultConnection): true,
+    },
+  ],
+  "createConnection": [Function createConnection],
+  "default": [Circular],
+  "deleteModel": [Function deleteModel],
+  "disconnect": [Function disconnect],
+  "events": EventEmitter {
+    "_events": {},
+    "_eventsCount": 0,
+    "_maxListeners": undefined,
+    Symbol(shapeMode): false,
+    Symbol(kCapture): false,
+  },
+  "get": [Function getsetOptions],
+  "isObjectIdOrHexString": [Function isObjectIdOrHexString],
+  "isValidObjectId": [Function isValidObjectId],
+  "model": [Function model],
+  "modelNames": [Function modelNames],
+  "models": {},
+  "mongo": {
+    "AbstractCursor": [Function AbstractCursor],
+    "Admin": [Function Admin],
+    "AggregationCursor": [Function AggregationCursor],
+    "AuthMechanism": {
+      "MONGODB_AWS": "MONGODB-AWS",
+      "MONGODB_DEFAULT": "DEFAULT",
+      "MONGODB_GSSAPI": "GSSAPI",
+      "MONGODB_OIDC": "MONGODB-OIDC",
+      "MONGODB_PLAIN": "PLAIN",
+      "MONGODB_SCRAM_SHA1": "SCRAM-SHA-1",
+      "MONGODB_SCRAM_SHA256": "SCRAM-SHA-256",
+      "MONGODB_X509": "MONGODB-X509",
+    },
+    "AutoEncryptionLoggerLevel": {
+      "Error": 1,
+      "FatalError": 0,
+      "Info": 3,
+      "Trace": 4,
+      "Warning": 2,
+    },
+    "BSON": {
+      "BSONError": [Function BSONError],
+      "BSONOffsetError": [Function BSONOffsetError],
+      "BSONRegExp": [Function BSONRegExp],
+      "BSONRuntimeError": [Function BSONRuntimeError],
+      "BSONSymbol": [Function BSONSymbol],
+      "BSONType": {
+        "array": 4,
+        "binData": 5,
+        "bool": 8,
+        "date": 9,
+        "dbPointer": 12,
+        "decimal": 19,
+        "double": 1,
+        "int": 16,
+        "javascript": 13,
+        "javascriptWithScope": 15,
+        "long": 18,
+        "maxKey": 127,
+        "minKey": -1,
+        "null": 10,
+        "object": 3,
+        "objectId": 7,
+        "regex": 11,
+        "string": 2,
+        "symbol": 14,
+        "timestamp": 17,
+        "undefined": 6,
+      },
+      "BSONValue": [Function BSONValue],
+      "BSONVersionError": [Function BSONVersionError],
+      "Binary": [Function Binary],
+      "ByteUtils": {
+        "allocate": [Function allocate],
+        "allocateUnsafe": [Function allocateUnsafe],
+        "compare": [Function compare],
+        "concat": [Function concat],
+        "copy": [Function copy],
+        "encodeUTF8Into": [Function encodeUTF8Into],
+        "equals": [Function equals],
+        "fromBase64": [Function fromBase64],
+        "fromHex": [Function fromHex],
+        "fromISO88591": [Function fromISO88591],
+        "fromNumberArray": [Function fromNumberArray],
+        "fromUTF8": [Function fromUTF8],
+        "isUint8Array": [Function isUint8Array],
+        "randomBytes": [Function nodejsSecureRandomBytes],
+        "swap32": [Function swap32],
+        "toBase64": [Function toBase64],
+        "toHex": [Function toHex],
+        "toISO88591": [Function toISO88591],
+        "toLocalBufferType": [Function toLocalBufferType],
+        "toUTF8": [Function toUTF8],
+        "utf8ByteLength": [Function utf8ByteLength],
+      },
+      "Code": [Function Code],
+      "DBRef": [Function DBRef],
+      "Decimal128": [Function Decimal128],
+      "Double": [Function Double],
+      "EJSON": {
+        "deserialize": [Function EJSONdeserialize],
+        "parse": [Function parse],
+        "serialize": [Function EJSONserialize],
+        "stringify": [Function stringify],
+      },
+      "Int32": [Function Int32],
+      "Long": [Function Long],
+      "MaxKey": [Function MaxKey],
+      "MinKey": [Function MinKey],
+      "NumberUtils": {
+        "getBigInt64LE": [Function getBigInt64LE],
+        "getFloat64LE": [Function anonymous],
+        "getInt32LE": [Function getInt32LE],
+        "getNonnegativeInt32LE": [Function getNonnegativeInt32LE],
+        "getUint32BE": [Function getUint32BE],
+        "getUint32LE": [Function getUint32LE],
+        "isBigEndian": false,
+        "setBigInt64LE": [Function setBigInt64LE],
+        "setFloat64LE": [Function anonymous],
+        "setInt32BE": [Function setInt32BE],
+        "setInt32LE": [Function setInt32LE],
+      },
+      "ObjectId": [Function ObjectId],
+      "Timestamp": [Function Timestamp],
+      "UUID": [Function UUID],
+      "bsonType": Symbol(@@mdb.bson.type),
+      "calculateObjectSize": [Function calculateObjectSize],
+      "deserialize": [Function deserialize],
+      "deserializeStream": [Function deserializeStream],
+      "onDemand": {
+        "ByteUtils": {
+          "allocate": [Function allocate],
+          "allocateUnsafe": [Function allocateUnsafe],
+          "compare": [Function compare],
+          "concat": [Function concat],
+          "copy": [Function copy],
+          "encodeUTF8Into": [Function encodeUTF8Into],
+          "equals": [Function equals],
+          "fromBase64": [Function fromBase64],
+          "fromHex": [Function fromHex],
+          "fromISO88591": [Function fromISO88591],
+          "fromNumberArray": [Function fromNumberArray],
+          "fromUTF8": [Function fromUTF8],
+          "isUint8Array": [Function isUint8Array],
+          "randomBytes": [Function nodejsSecureRandomBytes],
+          "swap32": [Function swap32],
+          "toBase64": [Function toBase64],
+          "toHex": [Function toHex],
+          "toISO88591": [Function toISO88591],
+          "toLocalBufferType": [Function toLocalBufferType],
+          "toUTF8": [Function toUTF8],
+          "utf8ByteLength": [Function utf8ByteLength],
+        },
+        "NumberUtils": {
+          "getBigInt64LE": [Function getBigInt64LE],
+          "getFloat64LE": [Function anonymous],
+          "getInt32LE": [Function getInt32LE],
+          "getNonnegativeInt32LE": [Function getNonnegativeInt32LE],
+          "getUint32BE": [Function getUint32BE],
+          "getUint32LE": [Function getUint32LE],
+          "isBigEndian": false,
+          "setBigInt64LE": [Function setBigInt64LE],
+          "setFloat64LE": [Function anonymous],
+          "setInt32BE": [Function setInt32BE],
+          "setInt32LE": [Function setInt32LE],
+        },
+        "parseToElements": [Function parseToElements],
+      },
+      "serialize": [Function serialize],
+      "serializeWithBufferAndIndex": [Function serializeWithBufferAndIndex],
+      "setInternalBufferSize": [Function setInternalBufferSize],
+    },
+    "BSONRegExp": [Function BSONRegExp],
+    "BSONSymbol": [Function BSONSymbol],
+    "BSONType": {
+      "array": 4,
+      "binData": 5,
+      "bool": 8,
+      "date": 9,
+      "dbPointer": 12,
+      "decimal": 19,
+      "double": 1,
+      "int": 16,
+      "javascript": 13,
+      "javascriptWithScope": 15,
+      "long": 18,
+      "maxKey": 127,
+      "minKey": -1,
+      "null": 10,
+      "object": 3,
+      "objectId": 7,
+      "regex": 11,
+      "string": 2,
+      "symbol": 14,
+      "timestamp": 17,
+      "undefined": 6,
+    },
+    "BatchType": {
+      "DELETE": 3,
+      "INSERT": 1,
+      "UPDATE": 2,
+    },
+    "Binary": [Function Binary],
+    "CURSOR_FLAGS": [
+      "tailable",
+      "oplogReplay",
+      "noCursorTimeout",
+      "awaitData",
+      "exhaust",
+      "partial",
+    ],
+    "CancellationToken": [Function CancellationToken],
+    "ChangeStream": [Function ChangeStream],
+    "ChangeStreamCursor": [Function ChangeStreamCursor],
+    "ClientEncryption": [Function ClientEncryption],
+    "ClientSession": [Function ClientSession],
+    "Code": [Function Code],
+    "Collection": [Function Collection],
+    "CommandFailedEvent": [Function CommandFailedEvent],
+    "CommandStartedEvent": [Function CommandStartedEvent],
+    "CommandSucceededEvent": [Function CommandSucceededEvent],
+    "Compressor": {
+      "none": 0,
+      "snappy": 1,
+      "zlib": 2,
+      "zstd": 3,
+    },
+    "ConnectionCheckOutFailedEvent": [Function ConnectionCheckOutFailedEvent],
+    "ConnectionCheckOutStartedEvent": [Function ConnectionCheckOutStartedEvent],
+    "ConnectionCheckedInEvent": [Function ConnectionCheckedInEvent],
+    "ConnectionCheckedOutEvent": [Function ConnectionCheckedOutEvent],
+    "ConnectionClosedEvent": [Function ConnectionClosedEvent],
+    "ConnectionCreatedEvent": [Function ConnectionCreatedEvent],
+    "ConnectionPoolClearedEvent": [Function ConnectionPoolClearedEvent],
+    "ConnectionPoolClosedEvent": [Function ConnectionPoolClosedEvent],
+    "ConnectionPoolCreatedEvent": [Function ConnectionPoolCreatedEvent],
+    "ConnectionPoolMonitoringEvent": [Function ConnectionPoolMonitoringEvent],
+    "ConnectionPoolReadyEvent": [Function ConnectionPoolReadyEvent],
+    "ConnectionReadyEvent": [Function ConnectionReadyEvent],
+    "CursorTimeoutMode": {
+      "ITERATION": "iteration",
+      "LIFETIME": "cursorLifetime",
+    },
+    "DBRef": [Function DBRef],
+    "Db": [Function Db],
+    "Decimal128": [Function Decimal128],
+    "Double": [Function Double],
+    "ExplainVerbosity": {
+      "allPlansExecution": "allPlansExecution",
+      "executionStats": "executionStats",
+      "queryPlanner": "queryPlanner",
+      "queryPlannerExtended": "queryPlannerExtended",
+    },
+    "ExplainableCursor": [Function ExplainableCursor],
+    "FindCursor": [Function FindCursor],
+    "GSSAPICanonicalizationValue": {
+      "forward": "forward",
+      "forwardAndReverse": "forwardAndReverse",
+      "none": "none",
+      "off": false,
+      "on": true,
+    },
+    "GridFSBucket": [Function GridFSBucket],
+    "GridFSBucketReadStream": [Function GridFSBucketReadStream],
+    "GridFSBucketWriteStream": [Function GridFSBucketWriteStream],
+    "Int32": [Function Int32],
+    "ListCollectionsCursor": [Function ListCollectionsCursor],
+    "ListIndexesCursor": [Function ListIndexesCursor],
+    "Long": [Function Long],
+    "MaxKey": [Function MaxKey],
+    "MinKey": [Function MinKey],
+    "MongoAPIError": [Function MongoAPIError],
+    "MongoAWSError": [Function MongoAWSError],
+    "MongoAzureError": [Function MongoAzureError],
+    "MongoBatchReExecutionError": [Function MongoBatchReExecutionError],
+    "MongoBulkWriteError": [Function MongoBulkWriteError],
+    "MongoChangeStreamError": [Function MongoChangeStreamError],
+    "MongoClient": [Function MongoClient],
+    "MongoClientAuthProviders": [Function MongoClientAuthProviders],
+    "MongoClientBulkWriteCursorError": [Function MongoClientBulkWriteCursorError],
+    "MongoClientBulkWriteError": [Function MongoClientBulkWriteError],
+    "MongoClientBulkWriteExecutionError": [Function MongoClientBulkWriteExecutionError],
+    "MongoClientClosedError": [Function MongoClientClosedError],
+    "MongoCompatibilityError": [Function MongoCompatibilityError],
+    "MongoCryptAzureKMSRequestError": [Function MongoCryptAzureKMSRequestError],
+    "MongoCryptCreateDataKeyError": [Function MongoCryptCreateDataKeyError],
+    "MongoCryptCreateEncryptedCollectionError": [Function MongoCryptCreateEncryptedCollectionError],
+    "MongoCryptError": [Function MongoCryptError],
+    "MongoCryptInvalidArgumentError": [Function MongoCryptInvalidArgumentError],
+    "MongoCryptKMSRequestNetworkTimeoutError": [Function MongoCryptKMSRequestNetworkTimeoutError],
+    "MongoCursorExhaustedError": [Function MongoCursorExhaustedError],
+    "MongoCursorInUseError": [Function MongoCursorInUseError],
+    "MongoDecompressionError": [Function MongoDecompressionError],
+    "MongoDriverError": [Function MongoDriverError],
+    "MongoError": [Function MongoError],
+    "MongoErrorLabel": {
+      "HandshakeError": "HandshakeError",
+      "InterruptInUseConnections": "InterruptInUseConnections",
+      "NoWritesPerformed": "NoWritesPerformed",
+      "PoolRequestedRetry": "PoolRequestedRetry",
+      "ResetPool": "ResetPool",
+      "ResumableChangeStreamError": "ResumableChangeStreamError",
+      "RetryableError": "RetryableError",
+      "RetryableWriteError": "RetryableWriteError",
+      "SystemOverloadedError": "SystemOverloadedError",
+      "TransientTransactionError": "TransientTransactionError",
+      "UnknownTransactionCommitResult": "UnknownTransactionCommitResult",
+    },
+    "MongoExpiredSessionError": [Function MongoExpiredSessionError],
+    "MongoGCPError": [Function MongoGCPError],
+    "MongoGridFSChunkError": [Function MongoGridFSChunkError],
+    "MongoGridFSStreamError": [Function MongoGridFSStreamError],
+    "MongoInvalidArgumentError": [Function MongoInvalidArgumentError],
+    "MongoKerberosError": [Function MongoKerberosError],
+    "MongoLoggableComponent": {
+      "CLIENT": "client",
+      "COMMAND": "command",
+      "CONNECTION": "connection",
+      "SERVER_SELECTION": "serverSelection",
+      "TOPOLOGY": "topology",
+    },
+    "MongoMissingCredentialsError": [Function MongoMissingCredentialsError],
+    "MongoMissingDependencyError": [Function MongoMissingDependencyError],
+    "MongoNetworkError": [Function MongoNetworkError],
+    "MongoNetworkTimeoutError": [Function MongoNetworkTimeoutError],
+    "MongoNotConnectedError": [Function MongoNotConnectedError],
+    "MongoOIDCError": [Function MongoOIDCError],
+    "MongoOperationTimeoutError": [Function MongoOperationTimeoutError],
+    "MongoParseError": [Function MongoParseError],
+    "MongoRuntimeError": [Function MongoRuntimeError],
+    "MongoServerClosedError": [Function MongoServerClosedError],
+    "MongoServerError": [Function MongoServerError],
+    "MongoServerSelectionError": [Function MongoServerSelectionError],
+    "MongoStalePrimaryError": [Function MongoStalePrimaryError],
+    "MongoSystemError": [Function MongoSystemError],
+    "MongoTailableCursorError": [Function MongoTailableCursorError],
+    "MongoTopologyClosedError": [Function MongoTopologyClosedError],
+    "MongoTransactionError": [Function MongoTransactionError],
+    "MongoUnexpectedServerResponseError": [Function MongoUnexpectedServerResponseError],
+    "MongoWriteConcernError": [Function MongoWriteConcernError],
+    "ObjectId": [Function ObjectId],
+    "OrderedBulkOperation": [Function OrderedBulkOperation],
+    "ProfilingLevel": {
+      "all": "all",
+      "off": "off",
+      "slowOnly": "slow_only",
+    },
+    "ReadConcern": [Function ReadConcern],
+    "ReadConcernLevel": {
+      "available": "available",
+      "linearizable": "linearizable",
+      "local": "local",
+      "majority": "majority",
+      "snapshot": "snapshot",
+    },
+    "ReadPreference": [Function ReadPreference],
+    "ReadPreferenceMode": {
+      "nearest": "nearest",
+      "primary": "primary",
+      "primaryPreferred": "primaryPreferred",
+      "secondary": "secondary",
+      "secondaryPreferred": "secondaryPreferred",
+    },
+    "ReturnDocument": {
+      "AFTER": "after",
+      "BEFORE": "before",
+    },
+    "ServerApiVersion": {
+      "v1": "1",
+    },
+    "ServerClosedEvent": [Function ServerClosedEvent],
+    "ServerDescriptionChangedEvent": [Function ServerDescriptionChangedEvent],
+    "ServerHeartbeatFailedEvent": [Function ServerHeartbeatFailedEvent],
+    "ServerHeartbeatStartedEvent": [Function ServerHeartbeatStartedEvent],
+    "ServerHeartbeatSucceededEvent": [Function ServerHeartbeatSucceededEvent],
+    "ServerOpeningEvent": [Function ServerOpeningEvent],
+    "ServerSelectionEvent": [Function ServerSelectionEvent],
+    "ServerSelectionFailedEvent": [Function ServerSelectionFailedEvent],
+    "ServerSelectionStartedEvent": [Function ServerSelectionStartedEvent],
+    "ServerSelectionSucceededEvent": [Function ServerSelectionSucceededEvent],
+    "ServerType": {
+      "LoadBalancer": "LoadBalancer",
+      "Mongos": "Mongos",
+      "PossiblePrimary": "PossiblePrimary",
+      "RSArbiter": "RSArbiter",
+      "RSGhost": "RSGhost",
+      "RSOther": "RSOther",
+      "RSPrimary": "RSPrimary",
+      "RSSecondary": "RSSecondary",
+      "Standalone": "Standalone",
+      "Unknown": "Unknown",
+    },
+    "SeverityLevel": {
+      "ALERT": "alert",
+      "CRITICAL": "critical",
+      "DEBUG": "debug",
+      "EMERGENCY": "emergency",
+      "ERROR": "error",
+      "INFORMATIONAL": "info",
+      "NOTICE": "notice",
+      "OFF": "off",
+      "TRACE": "trace",
+      "WARNING": "warn",
+    },
+    "SrvPollingEvent": [Function SrvPollingEvent],
+    "Timestamp": [Function Timestamp],
+    "TopologyClosedEvent": [Function TopologyClosedEvent],
+    "TopologyDescriptionChangedEvent": [Function TopologyDescriptionChangedEvent],
+    "TopologyOpeningEvent": [Function TopologyOpeningEvent],
+    "TopologyType": {
+      "LoadBalanced": "LoadBalanced",
+      "ReplicaSetNoPrimary": "ReplicaSetNoPrimary",
+      "ReplicaSetWithPrimary": "ReplicaSetWithPrimary",
+      "Sharded": "Sharded",
+      "Single": "Single",
+      "Unknown": "Unknown",
+    },
+    "UUID": [Function UUID],
+    "UnorderedBulkOperation": [Function UnorderedBulkOperation],
+    "WaitingForSuitableServerEvent": [Function WaitingForSuitableServerEvent],
+    "WriteConcern": [Function WriteConcern],
+  },
+  "mongoose": [Circular],
+  "mquery": [Function Query],
+  "nextConnectionId": 1,
+  "now": [Function now],
+  "options": {
+    "autoCreate": true,
+    "autoIndex": true,
+    "autoSearchIndex": false,
+    "pluralization": true,
+    Symbol(mongoose:default): true,
+  },
+  "overwriteMiddlewareResult": [Function overwriteResult],
+  "plugin": [Function plugin],
+  "plugins": [
+    [
+      [Function saveSubdocs],
+      {
+        "deduplicate": true,
+      },
+    ],
+    [
+      [Function shardingPlugin],
+      {
+        "deduplicate": true,
+      },
+    ],
+    [
+      [Function trackTransaction],
+      {
+        "deduplicate": true,
+      },
+    ],
+  ],
+  "pluralize": [Function pluralize],
+  "sanitizeFilter": [Function sanitizeFilter],
+  "set": [Function getsetOptions],
+  "setDriver": [Function setDriver],
+  "skipMiddlewareFunction": [Function skipWrappedFunction],
+  "startSession": [Function startSession],
+  "syncIndexes": [Function syncIndexes],
+  "trusted": [Function trusted],
+  "version": "9.13.2",
+}
+
++ Received:
+undefined
+
+ ❯ tests/deployment/database.test.js:65:53
+     63|     const connect = vi.spyOn(mongoose, 'connect').mockImplementationOn…
+     64|     await expect(connectDatabase(testDatabaseUri())).rejects.toBe(fail…
+     65|     await expect(connectDatabase(testDatabaseUri())).resolves.toBe(mon…
+       |                                                     ^
+     66|     expect(connect).toHaveBeenCalledTimes(2);
+     67|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/11]⎯
+
+ FAIL  tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > reconecta si la conexión de una invocación anterior ya está cerrada
+AssertionError: expected "connect" to be called 1 times, but got 2 times
+ ❯ tests/deployment/database.test.js:75:21
+     73|     state.mockReturnValue(0);
+     74|     await connectDatabase(testDatabaseUri());
+     75|     expect(connect).toHaveBeenCalledTimes(1);
+       |                     ^
+     76|   });
+     77|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/11]⎯
+
+ FAIL  tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > espera la conexión antes de consultar pedidos
+AssertionError: expected "connectDatabase" to be called with arguments: [ Array(1) ]
+
+Number of calls: 0
+
+ ❯ tests/deployment/vercel.test.js:36:46
+     34|     const pending = request(app).get('/api/orders').then(response => r…
+     35|     try {
+     36|       await vi.waitFor(() => expect(connect).toHaveBeenCalledWith(test…
+       |                                              ^
+     37|       expect(find).not.toHaveBeenCalled();
+     38|     } finally { release(); }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/11]⎯
+
+ FAIL  tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > recibe la URI exclusivamente del entorno al atender cada solicitud
+AssertionError: expected "connectDatabase" to be called with arguments: [ Array(1) ]
+
+Number of calls: 0
+
+ ❯ tests/deployment/vercel.test.js:46:21
+     44|     const connect = vi.spyOn(database, 'connectDatabase').mockResolved…
+     45|     expect((await request(app).get('/api/orders')).status).toBe(200);
+     46|     expect(connect).toHaveBeenCalledWith(testDatabaseUri());
+       |                     ^
+     47|   });
+     48|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/11]⎯
+
+ FAIL  tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > normaliza fallos de conexión, conserva CORS y permite recuperarse en la siguiente solicitud
+AssertionError: expected 200 to be 500 // Object.is equality
+
+- Expected
++ Received
+
+- 500
++ 200
+
+ ❯ tests/deployment/vercel.test.js:52:29
+     50|     const connect = vi.spyOn(database, 'connectDatabase').mockRejected…
+     51|     const response = await request(app).get('/api/orders').set('Origin…
+     52|     expect(response.status).toBe(500);
+       |                             ^
+     53|     expect(response.body).toEqual({ error: { code: 'INTERNAL_ERROR', m…
+     54|     expect(response.headers['access-control-allow-origin']).toBe(origi…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/11]⎯
+
+ FAIL  tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > responde JSON seguro si falta la URI, sin intentar conectar
+AssertionError: expected 200 to be 500 // Object.is equality
+
+- Expected
++ Received
+
+- 500
++ 200
+
+ ❯ tests/deployment/vercel.test.js:65:29
+     63|     const connect = vi.spyOn(database, 'connectDatabase');
+     64|     const response = await request(app).get('/api/orders').set('Origin…
+     65|     expect(response.status).toBe(500);
+       |                             ^
+     66|     expect(response.body).toEqual({ error: { code: 'INTERNAL_ERROR', m…
+     67|     expect(response.headers['access-control-allow-origin']).toBe(origi…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/11]⎯
+
+ FAIL  tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > conserva los cuatro endpoints y la persistencia usando la base temporal real
+AssertionError: expected "connectDatabase" to be called 8 times, but got 0 times
+ ❯ tests/deployment/vercel.test.js:102:21
+    100|     expect((await request(app).get('/api/orders/pending')).body.data).…
+    101|     expect((await request(app).get('/api/orders')).body.data).toEqual(…
+    102|     expect(connect).toHaveBeenCalledTimes(8);
+       |                     ^
+    103|   });
+    104|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/11]⎯
+
+

@@ -4,7 +4,7 @@ Backend del Módulo Integrador, opción C. Implementado en JavaScript ESM, Expre
 
 ## Preparación y ejecución
 
-Requisitos: Node.js 24 o posterior, npm y una instancia de MongoDB accesible para ejecutar la aplicación. Las pruebas crean una instancia temporal independiente; no requieren la base de datos real.
+Requisitos: Node.js 24.x, npm y una instancia de MongoDB accesible para ejecutar la aplicación. Las pruebas crean una instancia temporal independiente; no requieren la base de datos real.
 
 Desde la raíz del repositorio, en PowerShell:
 
@@ -21,6 +21,8 @@ Editar el archivo local `.env` y completar las variables. El archivo no se versi
 | `MONGODB_URI` | Obligatoria. URI de la base de datos de la aplicación, suministrada por el entorno. |
 | `PORT` | Puerto HTTP entero entre 1 y 65535. Predeterminado: 3000. |
 | `CORS_ORIGIN` | Origen exacto del frontend, con esquema, host y puerto cuando corresponda. Vacío deshabilita CORS. |
+
+Para Vercel y Atlas, ver [despliegue.md](despliegue.md). La entrada nativa es `backend/app.js`; `src/server.js` conserva el arranque local. En Vercel se configuran MONGODB_URI y CORS_ORIGIN como variables del proyecto backend y no se define PORT manualmente. La rama de producción definitiva es `main`.
 
 La configuración de CORS admite HTTP o HTTPS y exige el origen canónico, sin ruta, barra final, consulta ni credenciales. No usa comodines. Cada despliegue configura sus propios valores; el código no contiene una URL fija de frontend ni de MongoDB.
 

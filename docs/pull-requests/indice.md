@@ -23,3 +23,11 @@ Suite final: 159/159 pruebas en 8 archivos. Evidencia completa en [../tdd/final/
 | Interfaz de las cinco historias y Playwright | `feature/frontend-gestion-pedidos` | `develop` | [Frontend y end-to-end](frontend.md) | [Crear PR hacia develop](https://github.com/MarielGodoy/food-truck-pedidos/compare/develop...feature%2Ffrontend-gestion-pedidos?expand=1) |
 
 El enlace abre el formulario de creación del PR; no representa un PR ya abierto. Resultados e instrucciones en [../frontend.md](../frontend.md).
+
+## Preparación del despliegue
+
+| Cambio | Rama | Base | Descripción | Preparar PR en GitHub |
+|---|---|---|---|---|
+| Entrada Vercel, conexión Atlas y documentación | `feature/despliegue` | `develop` | [Preparar despliegue](despliegue.md) | [Crear PR hacia develop](https://github.com/MarielGodoy/food-truck-pedidos/compare/develop...feature%2Fdespliegue?expand=1) |
+
+La rama de producción definitiva es **main**. La integración del PR y la promoción posterior develop → main son manuales y no forman parte de la publicación de esta rama. El [procedimiento de despliegue](../despliegue.md) explica el orden y las comprobaciones posteriores.

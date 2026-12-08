@@ -1,0 +1,59 @@
+Inicio UTC: 2026-12-08T01:35:47.974Z
+Fin UTC: 2026-12-08T01:37:09.593Z
+Comando: node scripts/run-tests.js --reporter=line 
+Código de salida: 1
+SHA-256 de las pruebas:
+orders.create.spec.js: 6f5c339d4ab78503d408bab165e69e9c84a88813fdd81f34d48cc589617a30d0
+orders.status.spec.js: 459880117e1e69d041ea6acae73789ab3d865489f2dacf429f356ce471e61568
+orders.views.spec.js: ec0098e5ac6d82a8fdb3528484216e4c278282c9fc5f27e00213863aa0448fc3
+
+STDOUT:
+
+Running 10 tests using 1 worker
+
+[1/10] [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar
+  1) [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar 
+
+    Error: response.json: Protocol error (Network.getResponseBody): No resource with given identifier found
+    Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+
+      25 |   const loaded = page.waitForResponse(response => response.url().startsWith(app.apiUrl + '/api/orders') && response.request().method() === 'GET');
+      26 |   await page.reload();
+    > 27 |   expect((await (await loaded).json()).data.some(order => order.id === created.id)).toBe(true);
+         |                                ^
+      28 |   await expect(card).toBeVisible();
+      29 |   const stored = await request.get(app.apiUrl + '/api/orders');
+      30 |   expect((await stored.json()).data.find(order => order.id === created.id).items).toHaveLength(2);
+        at C:\Users\marie\food-truck-pedidos\e2e\tests\orders.create.spec.js:27:32
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+[2/10] [escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación
+[3/10] [escritorio] › tests\orders.status.spec.js:3:1 › HU-04: confirma cada transición y conserva el estado después de recargar
+[4/10] [escritorio] › tests\orders.views.spec.js:3:1 › HU-02 y HU-03: distingue las listas vacías y alterna las vistas
+[5/10] [escritorio] › tests\orders.views.spec.js:12:1 › HU-03: conserva el orden de llegada y excluye entregados de pendientes
+[6/10] [movil] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar
+[7/10] [movil] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación
+[8/10] [movil] › tests\orders.status.spec.js:3:1 › HU-04: confirma cada transición y conserva el estado después de recargar
+[9/10] [movil] › tests\orders.views.spec.js:3:1 › HU-02 y HU-03: distingue las listas vacías y alterna las vistas
+[10/10] [movil] › tests\orders.views.spec.js:12:1 › HU-03: conserva el orden de llegada y excluye entregados de pendientes
+  1 failed
+    [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar 
+  9 passed (1.3m)
+
+
+STDERR:
+
