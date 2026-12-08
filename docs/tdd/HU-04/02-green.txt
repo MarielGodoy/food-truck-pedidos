@@ -1,0 +1,62 @@
+Inicio UTC: 2026-12-07T23:35:52.158Z
+Fin UTC: 2026-12-07T23:35:58.411Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/integration/orders.status.test.js
+Código de salida: 0
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite recibido → en preparación y persiste únicamente el cambio de estado 158ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite en preparación → listo y persiste únicamente el cambio de estado 21ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite listo → entregado y persiste únicamente el cambio de estado 23ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → recibido sin modificar el pedido 24ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → listo sin modificar el pedido 21ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → entregado sin modificar el pedido 19ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → recibido sin modificar el pedido 15ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → en preparación sin modificar el pedido 17ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → entregado sin modificar el pedido 18ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → recibido sin modificar el pedido 15ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → en preparación sin modificar el pedido 16ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → listo sin modificar el pedido 16ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → recibido sin modificar el pedido 13ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → en preparación sin modificar el pedido 18ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → listo sin modificar el pedido 20ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → entregado sin modificar el pedido 15ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "cancelado" 11ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "RECIBIDO" 11ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "en_preparacion" 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "" 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido " en preparación " 9ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido undefined 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido null 8ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido 5 8ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido true 9ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido undefined 9ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido {} 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido abc antes de consultar MongoDB 8ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido 123 antes de consultar MongoDB 6ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido abcdefghijkl antes de consultar MongoDB 7ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido gggggggggggggggggggggggg antes de consultar MongoDB 5ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido aaaaaaaaaaaaaaaaaaaaaaa antes de consultar MongoDB 7ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido aaaaaaaaaaaaaaaaaaaaaaaaa antes de consultar MongoDB 6ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > responde 404 para un ID válido que no existe 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > admite identificadores hexadecimales en mayúsculas 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ignora todos los campos distintos de status 13ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas recibido → en preparación solo una actualiza 63ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas en preparación → listo solo una actualiza 56ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas listo → entregado solo una actualiza 54ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > las solicitudes simultáneas no pueden saltar desde recibido a listo o entregado 21ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > estados distintos concurrentes solo avanzan formando un prefijo válido de la secuencia 24ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > persiste la secuencia completa y deja de listar el pedido entre los pendientes al entregarlo 70ms
+
+ Test Files  1 passed (1)
+      Tests  42 passed (42)
+   Start at  20:35:52
+   Duration  5.54s (tests 70%, setup 18%, import 9%, transform 3%)
+
+
+
+STDERR:
+
