@@ -4,12 +4,18 @@ Proyecto académico de la opción C del Módulo Integrador del curso Fullstack. 
 
 La aplicación incluye validaciones, mensajes en español, interfaz responsive y persistencia mediante la API y MongoDB. El total se calcula exclusivamente en el servidor. La secuencia es **recibido → en preparación → listo → entregado**.
 
+## Enlaces del proyecto
+
+- [Frontend en producción](https://foodtruck-frontend-two.vercel.app).
+- [API: consultar pedidos](https://foodtruck-backend.vercel.app/api/orders).
+- [Tablero de Trello](https://trello.com/b/wSvPGPLR/food-truck-gestion-de-pedidos).
+
 ## Tecnologías
 
 - Backend: Node.js **24.x**, JavaScript ESM, Express, Mongoose y big.js.
 - Frontend: React, Vite, componentes funcionales, hooks y CSS plano.
 - Pruebas: Vitest, Supertest, React Testing Library, jsdom y Playwright/Chromium. MongoDB temporal independiente para integración y end-to-end.
-- Alojamiento previsto: dos proyectos Vercel Hobby y un clúster MongoDB Atlas Free. La rama de producción definitiva es **`main`**.
+- Alojamiento: dos proyectos Vercel Hobby y un clúster MongoDB Atlas Free. La rama de producción es **`main`**.
 
 ## Estructura
 
@@ -76,11 +82,13 @@ La primera preparación de las pruebas puede descargar MongoDB temporal. Las cac
 
 En la preparación de despliegue se verificaron **175/175 pruebas backend**, **59/59 frontend**, **10/10 Playwright en ejecución aislada** y la compilación de producción. Se conserva también una primera ejecución Playwright con 9/10 por un error de lectura de respuesta durante una recarga. No se alteraron los tests para obtener el resultado posterior; la intermitencia queda documentada en el [registro completo](docs/tdd/despliegue/registro.md).
 
+La incorporación posterior del diagnóstico seguro de HTTP 500 verificó **196/196 pruebas backend**, incluidas las 175 anteriores y 21 nuevas. Las evidencias de rojo, verde y regresión completa están en el [registro del diagnóstico](docs/tdd/diagnostico-produccion/registro.md). Estos resultados corresponden a sus respectivas implementaciones.
+
 ## Publicar en Atlas y Vercel
 
 Seguir [docs/despliegue.md](docs/despliegue.md): incluye el orden de publicación, los pasos manuales exactos, las variables de entorno, CORS, seguridad, diagnósticos y pruebas de humo.
 
-El código se prepara en `feature/despliegue`, se revisa hacia `develop` y se publica finalmente desde `main` después de la integración manual autorizada. Preparar la rama no implica fusionarla ni desplegarla automáticamente.
+El frontend y la API se publican desde `main`. Los cambios se trabajan en ramas independientes y se revisan hacia `develop` antes de su integración manual en la rama de producción.
 
 | Variable | Ubicación | Tipo |
 |---|---|---|
@@ -96,6 +104,7 @@ Los archivos `.env` están ignorados; los ejemplos no contienen credenciales. La
 - [Contratos de los cuatro endpoints](docs/api.md).
 - [Despliegue y pruebas de humo](docs/despliegue.md).
 - [Prompts y decisiones](docs/prompts.md).
+- [Reflexión final](docs/reflexion.md).
 - Evidencias TDD: [backend original](docs/tdd/registro.md), [frontend](docs/tdd/frontend/registro.md), [end-to-end](docs/tdd/e2e/registro.md) y [adaptación de despliegue](docs/tdd/despliegue/registro.md).
 - [Descripciones y enlaces de Pull Requests](docs/pull-requests/indice.md).
 

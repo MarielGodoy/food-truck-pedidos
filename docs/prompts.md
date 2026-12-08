@@ -657,3 +657,47 @@ Se confirmó mediante un GET público el HTTP 500 y se revisó el código: el ma
 Las 196 pruebas del backend aprobaron: 175 existentes y 21 nuevas. Se conservaron las salidas reales de rojo, verde y regresión completa. La revisión estática de los archivos versionables no encontró coincidencias con los patrones comprobados de URI con credenciales, claves privadas y tokens conocidos. Se comprobó además que los secretos locales y las cachés siguen ignorados por Git; no se leyeron sus valores ni se realizaron cambios en Atlas o Vercel.
 
 Evidencias y resultados en [tdd/diagnostico-produccion/registro.md](tdd/diagnostico-produccion/registro.md).
+
+---
+
+## Prompt 06 - Documentación de la entrega final
+
+Herramientas: ChatGPT y Codex. Fecha local: 8 de diciembre de 2026.
+
+### Solicitud inicial
+
+> Necesito completar la documentación final del proyecto.
+>
+> - Crear una rama `docs/entrega-final` desde `develop` actualizado.
+> - Incorporar el archivo `reflexion.md` que descargué en la carpeta Descargas de Windows, dentro de `docs/reflexion.md`.
+> - Actualizar el README con los enlaces definitivos:
+>   - Frontend: [https://foodtruck-frontend-two.vercel.app](https://foodtruck-frontend-two.vercel.app)
+>   - API: [https://foodtruck-backend.vercel.app/api/orders](https://foodtruck-backend.vercel.app/api/orders)
+>   - Trello: [https://trello.com/b/wSvPGPLR/food-truck-gestion-de-pedidos](https://trello.com/b/wSvPGPLR/food-truck-gestion-de-pedidos)
+> - Verificar que `docs/prompts.md` conserve los prompts utilizados durante el desarrollo.
+> - No modificar código, pruebas ni dependencias.
+> - Realizar un commit en español y publicar la rama en GitHub.
+>
+> Presentame el plan antes de realizar los cambios y esperá mi aprobación.
+
+### Aprobación y aclaraciones
+
+> Apruebo el plan.
+>
+> Además, verificá que docs/prompts.md incluya los prompts y las decisiones correspondientes al despliegue en Vercel y MongoDB Atlas, y a la implementación del diagnóstico seguro del error HTTP 500 en producción.
+>
+> Si no están registrados, incorporalos respetando el orden cronológico y basándote exclusivamente en las instrucciones y decisiones reales del desarrollo.
+>
+> Conservá íntegramente la reflexión descargada y los prompts anteriores.
+>
+> No modifiques código, pruebas ni dependencias. Procedé con el plan aprobado.
+
+### Decisiones aplicadas
+
+- Se revisaron AGENTS.md, CLAUDE.md, README.md, docs/prompts.md y el archivo descargado antes de presentar el plan. Se esperó la aprobación para crear la rama y editar documentación.
+- Se actualizaron las referencias remotas y se creó docs/entrega-final directamente desde origin/develop, en el commit 9713a80, que ya incluía el diagnóstico seguro.
+- Se copió el archivo descargado a docs/reflexion.md sin reescribir, corregir ni resumir su contenido. Se comprobó su integridad mediante SHA256 y comparación de bytes: coincidió íntegramente con el original.
+- Se incorporaron al README los tres enlaces públicos aportados por la usuaria y el enlace a la reflexión. Se actualizó la descripción de publicación desde main y se distinguieron los resultados históricos de las pruebas de despliegue y diagnóstico.
+- Se comprobó que los prompts 01 a 05 ya estaban presentes. El prompt 04 contiene la planificación, autorización y decisiones de Vercel/MongoDB Atlas; el 05 contiene las del diagnóstico seguro, TDD y sus resultados. Se conservaron íntegros y se añadió este registro al final, en orden cronológico.
+- El alcance se limita a README.md, docs/reflexion.md y docs/prompts.md. La revisión final comprueba contenido, enlaces locales y el diff documental; no requiere instalar dependencias ni ejecutar nuevamente suites de código.
+- Se acordó un único commit en español y publicar la rama para revisión hacia develop, sin fusionar ramas ni desplegar cambios automáticamente.
