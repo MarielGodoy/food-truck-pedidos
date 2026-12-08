@@ -1,0 +1,41 @@
+Inicio UTC: 2026-12-08T03:01:00.293Z
+Fin UTC: 2026-12-08T03:01:05.823Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/deployment/diagnostics.test.js
+Código de salida: 0
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > identifica MONGODB_URI inválida sin registrar su valor 52ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > identifica PORT inválida sin registrar su valor 10ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > identifica CORS_ORIGIN inválida sin registrar su valor 8ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoParseError / undefined usando solo valores permitidos 9ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoServerError / 18 usando solo valores permitidos 8ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoServerError / 13 usando solo valores permitidos 9ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoServerError / 8000 usando solo valores permitidos 11ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongooseServerSelectionError / undefined usando solo valores permitidos 10ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkError / ENOTFOUND usando solo valores permitidos 9ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkError / ECONNREFUSED usando solo valores permitidos 8ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkTimeoutError / ETIMEDOUT usando solo valores permitidos 7ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkError / ERR_TLS_CERT_ALTNAME_INVALID usando solo valores permitidos 7ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > reconoce el rechazo de autenticación de Atlas sin imprimir su mensaje 7ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > extrae un código DNS conocido de cause sin serializar la causa 8ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > omite credenciales, mensaje, stack, nombres/códigos desconocidos y datos del request 22ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > no imprime códigos numéricos desconocidos 7ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > diferencia un fallo de consulta de un fallo al abrir la conexión 7ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > registra también errores inesperados de la app local sin cambiar la respuesta 9ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > no modifica el HTTP 500 aunque console.error falle 7ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > no registra el preflight, errores esperados de entrada ni rutas inexistentes 16ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > las solicitudes exitosas no generan diagnósticos de error 15ms
+
+ Test Files  1 passed (1)
+      Tests  21 passed (21)
+   Start at  00:01:00
+   Duration  4.85s (tests 67%, setup 21%, import 9%, transform 3%)
+
+
+
+STDERR:
+
