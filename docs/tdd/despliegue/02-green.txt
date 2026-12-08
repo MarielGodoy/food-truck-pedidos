@@ -1,0 +1,36 @@
+Inicio UTC: 2026-12-08T01:27:31.239Z
+Fin UTC: 2026-12-08T01:27:37.297Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/deployment
+Código de salida: 0
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > exporta una aplicación HTTP sin abrir un puerto durante la importación 5ms
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > espera la conexión antes de consultar pedidos 84ms
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > recibe la URI exclusivamente del entorno al atender cada solicitud 8ms
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > normaliza fallos de conexión, conserva CORS y permite recuperarse en la siguiente solicitud 12ms
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > responde JSON seguro si falta la URI, sin intentar conectar 6ms
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > atiende el preflight aunque la base de datos no esté disponible 5ms
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > conserva los errores de JSON mal formado antes de acceder a MongoDB 16ms
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > conserva los cuatro endpoints y la persistencia usando la base temporal real 63ms
+ ✓ tests/deployment/vercel.test.js > Despliegue: entrada Express de Vercel > mantiene el 404 JSON de la raíz sin abrir una conexión 5ms
+ ✓ tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > comparte un único intento entre ocho solicitudes concurrentes y espera su confirmación 3ms
+ ✓ tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > limita el pool y mantiene el timeout de selección del servidor 1ms
+ ✓ tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > reutiliza la conexión disponible sin abrir otro pool 1ms
+ ✓ tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > permite un nuevo intento después de un fallo inicial compartido 1ms
+ ✓ tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > libera el intento fallido aunque el driver lance el error antes de devolver una promesa 1ms
+ ✓ tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > reconecta si la conexión de una invocación anterior ya está cerrada 0ms
+ ✓ tests/deployment/database.test.js > Despliegue: reutilización de MongoDB > permite volver a conectar después del cierre explícito del servidor local 0ms
+
+ Test Files  2 passed (2)
+      Tests  16 passed (16)
+   Start at  22:27:31
+   Duration  5.61s (tests 72%, setup 23%, import 4%, transform 1%)
+
+
+
+STDERR:
+

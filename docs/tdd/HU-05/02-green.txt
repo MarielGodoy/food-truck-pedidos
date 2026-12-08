@@ -1,0 +1,40 @@
+Inicio UTC: 2026-12-07T23:38:58.085Z
+Fin UTC: 2026-12-07T23:39:09.649Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/integration/errors.test.js tests/integration/server.test.js
+Código de salida: 0
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: { 73ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: null 12ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: [] 12ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: "texto" 11ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: 1 10ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: true 10ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza una solicitud sin cuerpo 8ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza texto plano sin convertirlo implícitamente en un pedido 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza explícitamente status enviado como arreglo 19ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 un charset JSON no admitido 13ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 una codificación de cuerpo no admitida 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 una URL con codificación inválida 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > devuelve un 404 uniforme en rutas inexistentes 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al crear, incluso si el error incluye status y code 12ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al listar, incluso si el error incluye status y code 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al pendientes, incluso si el error incluye status y code 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al actualizar, incluso si el error incluye status y code 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > mantiene CORS en errores 500 para que el frontend pueda leer el mensaje 8ms
+ ✓ tests/integration/server.test.js > Arranque real del servidor > inicia desde variables de entorno y atiende creación y listado con MongoDB temporal 1209ms
+ ✓ tests/integration/server.test.js > Arranque real del servidor > termina con código 1 y mensaje claro si falta MONGODB_URI 969ms
+
+ Test Files  2 passed (2)
+      Tests  20 passed (20)
+   Start at  20:38:58
+   Duration  10.87s (tests 76%, setup 19%, import 4%, transform 1%)
+
+
+
+STDERR:
+

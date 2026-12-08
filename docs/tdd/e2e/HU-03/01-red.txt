@@ -1,0 +1,117 @@
+Inicio UTC: 2026-12-08T00:42:46.014Z
+Fin UTC: 2026-12-08T00:43:20.764Z
+Comando: node scripts/run-tests.js --reporter=line orders.views.spec.js --project=escritorio
+Código de salida: 1
+SHA-256 de las pruebas:
+orders.create.spec.js: 75db828522c0c13def8943680c7f614b470fb7c2bc43e2e421df2723cced1e53
+orders.views.spec.js: 33b1f8adbe98f68eff99b064206047e53d6ed997373c2dff3407d850d39bb179
+
+STDOUT:
+
+Running 2 tests using 1 worker
+
+
+[1/2] [escritorio] › tests\orders.views.spec.js:3:1 › HU-02 y HU-03: distingue las listas vacías y alterna las vistas
+
+
+  1) [escritorio] › tests\orders.views.spec.js:3:1 › HU-02 y HU-03: distingue las listas vacías y alterna las vistas 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('No hay pedidos pendientes')
+    Expected: visible
+    Timeout: 7000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('No hay pedidos pendientes') with timeout 7000ms
+      - waiting for getByText('No hay pedidos pendientes')
+
+
+      3 | test('HU-02 y HU-03: distingue las listas vacías y alterna las vistas', async ({ page, app }) => {
+      4 |   await page.goto(app.frontendUrl);
+    > 5 |   await expect(page.getByText('No hay pedidos pendientes')).toBeVisible();
+        |                                                             ^
+      6 |   await page.getByRole('button', { name: 'Todos los pedidos', exact: true }).click();
+      7 |   await expect(page.getByText('Todavía no hay pedidos')).toBeVisible();
+      8 |   await page.getByRole('button', { name: 'Solo pendientes', exact: true }).click();
+        at C:\Users\marie\food-truck-pedidos\e2e\tests\orders.views.spec.js:5:61
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\orders.views-HU-02-y-HU-03-49a53-vacías-y-alterna-las-vistas-escritorio\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\orders.views-HU-02-y-HU-03-49a53-vacías-y-alterna-las-vistas-escritorio\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\orders.views-HU-02-y-HU-03-49a53-vacías-y-alterna-las-vistas-escritorio\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\orders.views-HU-02-y-HU-03-49a53-vacías-y-alterna-las-vistas-escritorio\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+[2/2] [escritorio] › tests\orders.views.spec.js:12:1 › HU-03: conserva el orden de llegada y excluye entregados de pendientes
+
+
+  2) [escritorio] › tests\orders.views.spec.js:12:1 › HU-03: conserva el orden de llegada y excluye entregados de pendientes 
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByRole('button', { name: 'Solo pendientes', exact: true })
+    Expected: "true"
+    Timeout: 7000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByRole('button', { name: 'Solo pendientes', exact: true }) with timeout 7000ms
+      - waiting for getByRole('button', { name: 'Solo pendientes', exact: true })
+
+
+      21 |   }
+      22 |   await page.goto(app.frontendUrl);
+    > 23 |   await expect(page.getByRole('button', { name: 'Solo pendientes', exact: true })).toHaveAttribute('aria-pressed', 'true');
+         |                                                                                    ^
+      24 |   await expect(page.getByRole('article')).toHaveCount(2);
+      25 |   await expect(page.getByRole('article').getByRole('heading', { level: 3 })).toHaveText(['Martina', 'Lucía']);
+      26 |   await expect(page.getByRole('article', { name: 'Pedido de Martina' }).getByText('Listo', { exact: true })).toBeVisible();
+        at C:\Users\marie\food-truck-pedidos\e2e\tests\orders.views.spec.js:23:84
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\orders.views-HU-03-conserv-48d26-ye-entregados-de-pendientes-escritorio\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\orders.views-HU-03-conserv-48d26-ye-entregados-de-pendientes-escritorio\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\orders.views-HU-03-conserv-48d26-ye-entregados-de-pendientes-escritorio\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\orders.views-HU-03-conserv-48d26-ye-entregados-de-pendientes-escritorio\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  2 failed
+    [escritorio] › tests\orders.views.spec.js:3:1 › HU-02 y HU-03: distingue las listas vacías y alterna las vistas 
+    [escritorio] › tests\orders.views.spec.js:12:1 › HU-03: conserva el orden de llegada y excluye entregados de pendientes 
+
+
+STDERR:
+(node:11972) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[escritorio] › tests\orders.views.spec.js:3:1 › HU-02 y HU-03: distingue las listas vacías y alterna las vistas
+(node:19032) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17204) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4232) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[escritorio] › tests\orders.views.spec.js:12:1 › HU-03: conserva el orden de llegada y excluye entregados de pendientes
+(node:10712) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21460) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+

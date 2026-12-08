@@ -1,0 +1,606 @@
+Inicio UTC: 2026-12-07T23:28:02.955Z
+Fin UTC: 2026-12-07T23:28:22.509Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/integration/orders.create.test.js tests/integration/cors.test.js tests/config.test.js
+Código de salida: 1
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > responde 201, asigna identificador, estado y fecha del servidor y persiste el pedido 94ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente sumas decimales y devuelve un número 12ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente cantidades múltiples y devuelve un número 7ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente precio cero y devuelve un número 6ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente más de dos decimales y devuelve un número 8ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente notación exponencial y devuelve un número 7ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente máximo entero seguro y devuelve un número 6ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > admite ítems repetidos sin fusionarlos 5ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: 999999 7ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: "incorrecto" 7ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: null 6ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: {"value":1} 6ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora identificadores, estado, fecha y propiedades ajenas incluso dentro de los ítems 6ms
+   → expected 404 to be 201 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente ausente sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido "" sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido "   " sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido null sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido 1 sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido true sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido [] sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido {} sin persistir 4ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems ausentes sin persistir 8ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [] sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos null sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos {} sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos "ítem" sin persistir 4ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos 1 sin persistir 4ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [null] sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos ["texto"] sin persistir 4ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [[]] sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido undefined sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido "" sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido "  " sin persistir 4ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido null sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido 1 sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido true sin persistir 4ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido [] sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido {} sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida undefined sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida null sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida "2" sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida true sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida 0 sin persistir 4ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida -1 sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida 1.5 sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida [] sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida {} sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido undefined sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido null sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido "10" sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido true sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido -1 sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido [] sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido {} sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un precio no finito expresado mediante desbordamiento JSON 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por desbordamiento sin persistir 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por entero fuera del rango seguro sin persistir 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por pérdida decimal en la conversión sin persistir 14ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/cors.test.js > Configuración transversal: CORS > habilita el origen configurado y comunica Vary: Origin 38ms
+   → expected undefined to be 'http://localhost:5173' // Object.is equality
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > no habilita la lectura desde un origen diferente 8ms
+ × tests/integration/cors.test.js > Configuración transversal: CORS > conserva el funcionamiento HTTP de solicitudes sin Origin 26ms
+   → expected 404 to be 400 // Object.is equality
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > deshabilita CORS cuando no hay origen configurado 7ms
+ × tests/integration/cors.test.js > Configuración transversal: CORS > resuelve el preflight JSON de POST con 204 sin cuerpo 8ms
+   → expected 404 to be 204 // Object.is equality
+ × tests/integration/cors.test.js > Configuración transversal: CORS > resuelve el preflight JSON de PATCH con 204 sin cuerpo 7ms
+   → expected 404 to be 204 // Object.is equality
+ × tests/integration/cors.test.js > Configuración transversal: CORS > incluye las cabeceras para el frontend también en errores de validación 9ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/cors.test.js > Configuración transversal: CORS > incluye cabeceras CORS en errores de JSON mal formado 8ms
+   → expected undefined to be 'http://localhost:5173' // Object.is equality
+ × tests/config.test.js > Configuración del entorno > lee MongoDB, puerto y origen desde el entorno 11ms
+   → expected {} to deeply equal { …(3) }
+ × tests/config.test.js > Configuración del entorno > usa puerto 3000 y CORS deshabilitado si no se especifican 2ms
+   → expected {} to deeply equal { …(3) }
+ × tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: undefined 3ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: "" 1ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: "  " 1ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza el puerto inválido abc 1ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 1.5 1ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 0 1ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza el puerto inválido -1 1ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 65536 1ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 3000extra 1ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: * 1ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: texto 0ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: null 0ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: file:///archivo 0ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com/ruta 0ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com?x=1 0ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://user:pass@example.com 0ms
+   → expected [Function] to throw an error
+ × tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com/ 0ms
+   → expected [Function] to throw an error
+
+ Test Files  3 failed (3)
+      Tests  83 failed | 2 passed (85)
+   Start at  20:28:04
+   Duration  17.84s (tests 66%, setup 25%, import 8%, transform 1%)
+
+
+
+STDERR:
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 83 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/config.test.js > Configuración del entorno > lee MongoDB, puerto y origen desde el entorno
+AssertionError: expected {} to deeply equal { …(3) }
+
+- Expected
++ Received
+
+- {
+-   "corsOrigin": "http://localhost:5173",
+-   "mongoUri": "mongodb://127.0.0.1:27017/food-truck-test",
+-   "port": 4000,
+- }
++ {}
+
+ ❯ tests/config.test.js:7:89
+      5| describe('Configuración del entorno', () => {
+      6|   it('lee MongoDB, puerto y origen desde el entorno', () => {
+      7|     expect(readConfig({ ...base, PORT: '4000', CORS_ORIGIN: 'http://lo…
+       |                                                                                         ^
+      8|       mongoUri: base.MONGODB_URI, port: 4000, corsOrigin: 'http://loca…
+      9|     });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/18]⎯
+
+ FAIL  tests/config.test.js > Configuración del entorno > usa puerto 3000 y CORS deshabilitado si no se especifican
+AssertionError: expected {} to deeply equal { …(3) }
+
+- Expected
++ Received
+
+- {
+-   "corsOrigin": "",
+-   "mongoUri": "mongodb://127.0.0.1:27017/food-truck-test",
+-   "port": 3000,
+- }
++ {}
+
+ ❯ tests/config.test.js:12:30
+     10|   });
+     11|   it('usa puerto 3000 y CORS deshabilitado si no se especifican', () =…
+     12|     expect(readConfig(base)).toEqual({ mongoUri: base.MONGODB_URI, por…
+       |                              ^
+     13|   });
+     14|   it.each([undefined, '', '  '])('rechaza MONGODB_URI ausente o vacía:…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/18]⎯
+
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: undefined
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: ""
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: "  "
+AssertionError: expected [Function] to throw an error
+
+- Expected:
+null
+
++ Received:
+undefined
+
+ ❯ tests/config.test.js:15:47
+     13|   });
+     14|   it.each([undefined, '', '  '])('rechaza MONGODB_URI ausente o vacía:…
+     15|     expect(() => readConfig({ MONGODB_URI })).toThrow('MONGODB_URI');
+       |                                               ^
+     16|   });
+     17|   it.each(['abc', '1.5', '0', '-1', '65536', '3000extra'])('rechaza el…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/18]⎯
+
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza el puerto inválido abc
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 1.5
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 0
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza el puerto inválido -1
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 65536
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 3000extra
+AssertionError: expected [Function] to throw an error
+
+- Expected:
+null
+
++ Received:
+undefined
+
+ ❯ tests/config.test.js:18:49
+     16|   });
+     17|   it.each(['abc', '1.5', '0', '-1', '65536', '3000extra'])('rechaza el…
+     18|     expect(() => readConfig({ ...base, PORT })).toThrow('PORT');
+       |                                                 ^
+     19|   });
+     20|   it.each(['*', 'texto', 'null', 'file:///archivo', 'https://example.c…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/18]⎯
+
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: *
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: texto
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: null
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: file:///archivo
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com/ruta
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com?x=1
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://user:pass@example.com
+ FAIL  tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com/
+AssertionError: expected [Function] to throw an error
+
+- Expected:
+null
+
++ Received:
+undefined
+
+ ❯ tests/config.test.js:22:58
+     20|   it.each(['*', 'texto', 'null', 'file:///archivo', 'https://example.c…
+     21|     ('rechaza CORS_ORIGIN que no sea un origen HTTP exacto: %s', (CORS…
+     22|       expect(() => readConfig({ ...base, CORS_ORIGIN })).toThrow('CORS…
+       |                                                          ^
+     23|     });
+     24| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/18]⎯
+
+ FAIL  tests/integration/cors.test.js > Configuración transversal: CORS > habilita el origen configurado y comunica Vary: Origin
+AssertionError: expected undefined to be 'http://localhost:5173' // Object.is equality
+
+- Expected:
+"http://localhost:5173"
+
++ Received:
+undefined
+
+ ❯ tests/integration/cors.test.js:9:61
+      7|   it('habilita el origen configurado y comunica Vary: Origin', async (…
+      8|     const response = await request(createApp({ corsOrigin: origin })).…
+      9|     expect(response.headers['access-control-allow-origin']).toBe(origi…
+       |                                                             ^
+     10|     expect(response.headers.vary).toContain('Origin');
+     11|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/18]⎯
+
+ FAIL  tests/integration/cors.test.js > Configuración transversal: CORS > conserva el funcionamiento HTTP de solicitudes sin Origin
+AssertionError: expected 404 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 404
+
+ ❯ tests/integration/cors.test.js:20:29
+     18|   it('conserva el funcionamiento HTTP de solicitudes sin Origin', asyn…
+     19|     const response = await request(createApp({ corsOrigin: origin })).…
+     20|     expect(response.status).toBe(400);
+       |                             ^
+     21|     expect(response.headers['access-control-allow-origin']).toBeUndefi…
+     22|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/18]⎯
+
+ FAIL  tests/integration/cors.test.js > Configuración transversal: CORS > resuelve el preflight JSON de POST con 204 sin cuerpo
+ FAIL  tests/integration/cors.test.js > Configuración transversal: CORS > resuelve el preflight JSON de PATCH con 204 sin cuerpo
+AssertionError: expected 404 to be 204 // Object.is equality
+
+- Expected
++ Received
+
+- 204
++ 404
+
+ ❯ tests/integration/cors.test.js:32:29
+     30|     const response = await request(createApp({ corsOrigin: origin })).…
+     31|       .set('Origin', origin).set('Access-Control-Request-Method', meth…
+     32|     expect(response.status).toBe(204);
+       |                             ^
+     33|     expect(response.text).toBe('');
+     34|     expect(response.headers['access-control-allow-origin']).toBe(origi…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/18]⎯
+
+ FAIL  tests/integration/cors.test.js > Configuración transversal: CORS > incluye las cabeceras para el frontend también en errores de validación
+AssertionError: expected 404 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 404
+
+ ❯ tests/integration/cors.test.js:42:29
+     40|   it('incluye las cabeceras para el frontend también en errores de val…
+     41|     const response = await request(createApp({ corsOrigin: origin })).…
+     42|     expect(response.status).toBe(400);
+       |                             ^
+     43|     expect(response.headers['access-control-allow-origin']).toBe(origi…
+     44|     expect(response.body.error.code).toBe('VALIDATION_ERROR');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/18]⎯
+
+ FAIL  tests/integration/cors.test.js > Configuración transversal: CORS > incluye cabeceras CORS en errores de JSON mal formado
+AssertionError: expected undefined to be 'http://localhost:5173' // Object.is equality
+
+- Expected:
+"http://localhost:5173"
+
++ Received:
+undefined
+
+ ❯ tests/integration/cors.test.js:51:61
+     49|       .set('Content-Type', 'application/json').send('{');
+     50|     expect(response.status).toBe(400);
+     51|     expect(response.headers['access-control-allow-origin']).toBe(origi…
+       |                                                             ^
+     52|   });
+     53| });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/18]⎯
+
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > responde 201, asigna identificador, estado y fecha del servidor y persiste el pedido
+AssertionError: expected 404 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 404
+
+ ❯ tests/integration/orders.create.test.js:12:29
+     10|     const before = Date.now();
+     11|     const response = await request(app).post('/api/orders').send(valid…
+     12|     expect(response.status).toBe(201);
+       |                             ^
+     13|     expect(Object.keys(response.body)).toEqual(['data']);
+     14|     const order = response.body.data;
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/18]⎯
+
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente sumas decimales y devuelve un número
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente cantidades múltiples y devuelve un número
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente precio cero y devuelve un número
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente más de dos decimales y devuelve un número
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente notación exponencial y devuelve un número
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente máximo entero seguro y devuelve un número
+AssertionError: expected 404 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 404
+
+ ❯ tests/integration/orders.create.test.js:40:29
+     38|   ])('calcula correctamente %s y devuelve un número', async (_name, it…
+     39|     const response = await request(app).post('/api/orders').send({ cus…
+     40|     expect(response.status).toBe(201);
+       |                             ^
+     41|     expect(response.body.data.total).toBe(total);
+     42|     expect(typeof response.body.data.total).toBe('number');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/18]⎯
+
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > admite ítems repetidos sin fusionarlos
+AssertionError: expected 404 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 404
+
+ ❯ tests/integration/orders.create.test.js:48:29
+     46|     const item = { name: 'Agua', quantity: 1, unitPrice: 10 };
+     47|     const response = await request(app).post('/api/orders').send({ cus…
+     48|     expect(response.status).toBe(201);
+       |                             ^
+     49|     expect(response.body.data.items).toEqual([item, item]);
+     50|     expect(response.body.data.total).toBe(20);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/18]⎯
+
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: 999999
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: "incorrecto"
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: null
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: {"value":1}
+AssertionError: expected 404 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 404
+
+ ❯ tests/integration/orders.create.test.js:55:29
+     53|   it.each([999999, 'incorrecto', null, { value: 1 }])('ignora el total…
+     54|     const response = await request(app).post('/api/orders').send({ ...…
+     55|     expect(response.status).toBe(201);
+       |                             ^
+     56|     expect(response.body.data.total).toBe(3000.5);
+     57|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/18]⎯
+
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora identificadores, estado, fecha y propiedades ajenas incluso dentro de los ítems
+AssertionError: expected 404 to be 201 // Object.is equality
+
+- Expected
++ Received
+
+- 201
++ 404
+
+ ❯ tests/integration/orders.create.test.js:65:29
+     63|       items: [{ ...validOrder().items[0], _id: reservedId, extra: 'ign…
+     64|     });
+     65|     expect(response.status).toBe(201);
+       |                             ^
+     66|     expect(response.body.data.id).not.toBe(reservedId);
+     67|     expect(response.body.data.status).toBe('recibido');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[15/18]⎯
+
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente ausente sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido "" sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido "   " sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido null sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido 1 sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido true sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido [] sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido {} sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems ausentes sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [] sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos null sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos {} sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos "ítem" sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos 1 sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [null] sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos ["texto"] sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [[]] sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido undefined sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido "" sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido "  " sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido null sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido 1 sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido true sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido [] sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido {} sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida undefined sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida null sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida "2" sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida true sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida 0 sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida -1 sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida 1.5 sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida [] sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida {} sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido undefined sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido null sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido "10" sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido true sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido -1 sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido [] sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido {} sin persistir
+AssertionError: expected 404 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 404
+
+ ❯ tests/integration/orders.create.test.js:87:29
+     85|   it.each(invalidOrders)('rechaza %s sin persistir', async (_name, bod…
+     86|     const response = await request(app).post('/api/orders').send(body);
+     87|     expect(response.status).toBe(400);
+       |                             ^
+     88|     expect(response.body).toEqual({ error: { code: 'VALIDATION_ERROR',…
+     89|     expect(response.body.error.message.trim()).not.toBe('');
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[16/18]⎯
+
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un precio no finito expresado mediante desbordamiento JSON
+AssertionError: expected 404 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 404
+
+ ❯ tests/integration/orders.create.test.js:96:29
+     94|     const response = await request(app).post('/api/orders').set('Conte…
+     95|       .send('{"customerName":"Ana","items":[{"name":"A","quantity":1,"…
+     96|     expect(response.status).toBe(400);
+       |                             ^
+     97|     expect(response.body.error.code).toBe('VALIDATION_ERROR');
+     98|     expect(await orders().countDocuments()).toBe(0);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[17/18]⎯
+
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por desbordamiento sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por entero fuera del rango seguro sin persistir
+ FAIL  tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por pérdida decimal en la conversión sin persistir
+AssertionError: expected 404 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 404
+
+ ❯ tests/integration/orders.create.test.js:107:29
+    105|   ])('rechaza un total inseguro por %s sin persistir', async (_name, i…
+    106|     const response = await request(app).post('/api/orders').send({ cus…
+    107|     expect(response.status).toBe(400);
+       |                             ^
+    108|     expect(response.body).toEqual({ error: { code: 'UNSAFE_TOTAL', mes…
+    109|     expect(await orders().countDocuments()).toBe(0);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[18/18]⎯
+
+

@@ -1,0 +1,121 @@
+Inicio UTC: 2026-12-08T00:38:38.037Z
+Fin UTC: 2026-12-08T00:39:47.513Z
+Comando: node scripts/run-tests.js --reporter=line orders.create.spec.js --project=escritorio
+Código de salida: 1
+SHA-256 de las pruebas:
+orders.create.spec.js: 75db828522c0c13def8943680c7f614b470fb7c2bc43e2e421df2723cced1e53
+
+STDOUT:
+
+Running 2 tests using 1 worker
+
+
+[1/2] [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar
+[escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar
+Downloading MongoDB "8.2.6": 0% (0mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 4.8% (7.4mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 10.6% (16.3mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 17.5% (26.9mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 24.4% (37.5mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 31.2% (48mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 37.3% (57.3mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 45% (69.2mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 52.6% (80.8mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 60.3% (92.6mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 67.9% (104.3mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 75% (115.3mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 82.8% (127.3mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 90.9% (139.7mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 98.9% (152mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 100% (153.7mb / 153.7mb)
+
+Downloading MongoDB "8.2.6": 100% (0mb / 0mb)
+
+
+  1) [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar 
+
+    Error: Instance failed to start within 10000ms
+        at Timeout.<anonymous> (C:\Users\marie\food-truck-pedidos\e2e\node_modules\mongodb-memory-server-core\src\util\MongoInstance.ts:383:21)
+
+    Error Context: test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\error-context.md
+
+    attachment #2: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+[2/2] [escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación
+
+
+  2) [escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación 
+
+    TimeoutError: locator.click: Timeout 8000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Registrar pedido' })
+
+
+      37 |   const posts = [];
+      38 |   page.on('request', request => { if (request.method() === 'POST') posts.push(request.url()); });
+    > 39 |   await page.getByRole('button', { name: 'Registrar pedido' }).click();
+         |                                                                ^
+      40 |   await expect(page.getByText('Ingresá el nombre del cliente.')).toBeVisible();
+      41 |   await expect(page.getByRole('textbox', { name: 'Nombre del cliente', exact: true })).toBeFocused();
+      42 |   expect(posts).toHaveLength(0);
+        at C:\Users\marie\food-truck-pedidos\e2e\tests\orders.create.spec.js:39:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\orders.create-HU-05-el-for-2e3ed-vía-solicitudes-de-creación-escritorio\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\orders.create-HU-05-el-for-2e3ed-vía-solicitudes-de-creación-escritorio\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\orders.create-HU-05-el-for-2e3ed-vía-solicitudes-de-creación-escritorio\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\orders.create-HU-05-el-for-2e3ed-vía-solicitudes-de-creación-escritorio\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  2 failed
+    [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar 
+    [escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación 
+
+
+STDERR:
+(node:24872) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+Starting the MongoMemoryServer Instance failed, enable debug log for more information. Error:
+ GenericMMSError: Instance failed to start within 10000ms
+    at Timeout.<anonymous> (C:\Users\marie\food-truck-pedidos\e2e\node_modules\mongodb-memory-server-core\src\util\MongoInstance.ts:383:21)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7)
+(node:25144) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación
+(node:3632) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:17760) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+

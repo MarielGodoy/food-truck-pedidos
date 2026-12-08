@@ -1,0 +1,25 @@
+Inicio UTC: 2026-12-07T23:33:28.410Z
+Fin UTC: 2026-12-07T23:33:33.744Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/integration/orders.pending.test.js
+Código de salida: 0
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > responde 200 con arreglo vacío si no existen pedidos 63ms
+ ✓ tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > incluye recibido, en preparación y listo y excluye entregado 29ms
+ ✓ tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > responde con arreglo vacío cuando todos están entregados 13ms
+ ✓ tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > ordena cronológicamente sin agrupar por estado 14ms
+ ✓ tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > desempata fechas iguales por identificador 14ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  20:33:29
+   Duration  4.64s (tests 64%, setup 23%, import 9%, transform 3%)
+
+
+
+STDERR:
+

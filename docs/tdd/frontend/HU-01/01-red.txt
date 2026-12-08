@@ -1,0 +1,5577 @@
+Inicio UTC: 2026-12-08T00:36:18.482Z
+Fin UTC: 2026-12-08T00:36:23.401Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/pages/HU-01.test.jsx
+Código de salida: 1
+SHA-256 de las pruebas:
+ests\pages\HU-01.test.jsx: 183c6f01798067e791714003a4b0aed77520ea884be6b7269c000970a190dce3
+ests\pages\HU-02.test.jsx: b03a1a40a1bc175de038b8b3e3bec6d91ea66f2d8c5ee51490956b6157662b8a
+ests\pages\HU-05.test.jsx: f8761ebdb1afb0a6cde1fff0afbc41ca7f460abf38b1462441151f8c2d0d2f25
+ests\services\api.test.js: f8ee67ed23ea73e517ad4d47443c04f8b7a1ffaa4961323a0024afa0fa4e9615
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/frontend
+
+ × tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > registra un ítem, muestra el pedido confirmado y limpia el formulario 362ms
+   → Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ × tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > permite varios ítems, nombres repetidos y precio cero 81ms
+   → Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ × tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > quita renglones sin perder los valores de los otros ítems 70ms
+   → Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ × tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > impide envíos duplicados mientras espera la confirmación 80ms
+   → Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ × tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > conserva los datos y muestra el mensaje del backend si falla el registro 82ms
+   → Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ × tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > conserva todos los decimales y no envía campos calculados por el servidor 75ms
+   → Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ × tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > distingue el registro confirmado de un fallo posterior al refrescar el listado 63ms
+   → Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+ Test Files  1 failed (1)
+      Tests  7 failed (7)
+   Start at  21:36:19
+   Duration  4.11s (environment 55%, tests 22%, setup 11%, import 8%, transform 4%)
+
+
+
+STDERR:
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 7 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > registra un ítem, muestra el pedido confirmado y limpia el formulario
+TestingLibraryElementError: Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ Module.fillOrder tests/fixtures/form.js:13:26
+     11|
+     12| export async function fillOrder(user, customer = 'Ana') {
+     13|   await user.type(screen.getByRole('textbox', { name: 'Nombre del clie…
+       |                          ^
+     14|   await fillItem(user);
+     15| }
+ ❯ tests/pages/HU-01.test.jsx:17:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/7]⎯
+
+ FAIL  tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > permite varios ítems, nombres repetidos y precio cero
+TestingLibraryElementError: Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ Module.fillOrder tests/fixtures/form.js:13:26
+     11|
+     12| export async function fillOrder(user, customer = 'Ana') {
+     13|   await user.type(screen.getByRole('textbox', { name: 'Nombre del clie…
+       |                          ^
+     14|   await fillItem(user);
+     15| }
+ ❯ tests/pages/HU-01.test.jsx:28:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/7]⎯
+
+ FAIL  tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > quita renglones sin perder los valores de los otros ítems
+TestingLibraryElementError: Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ Module.fillOrder tests/fixtures/form.js:13:26
+     11|
+     12| export async function fillOrder(user, customer = 'Ana') {
+     13|   await user.type(screen.getByRole('textbox', { name: 'Nombre del clie…
+       |                          ^
+     14|   await fillItem(user);
+     15| }
+ ❯ tests/pages/HU-01.test.jsx:38:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/7]⎯
+
+ FAIL  tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > impide envíos duplicados mientras espera la confirmación
+TestingLibraryElementError: Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ Module.fillOrder tests/fixtures/form.js:13:26
+     11|
+     12| export async function fillOrder(user, customer = 'Ana') {
+     13|   await user.type(screen.getByRole('textbox', { name: 'Nombre del clie…
+       |                          ^
+     14|   await fillItem(user);
+     15| }
+ ❯ tests/pages/HU-01.test.jsx:51:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/7]⎯
+
+ FAIL  tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > conserva los datos y muestra el mensaje del backend si falla el registro
+TestingLibraryElementError: Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ Module.fillOrder tests/fixtures/form.js:13:26
+     11|
+     12| export async function fillOrder(user, customer = 'Ana') {
+     13|   await user.type(screen.getByRole('textbox', { name: 'Nombre del clie…
+       |                          ^
+     14|   await fillItem(user);
+     15| }
+ ❯ tests/pages/HU-01.test.jsx:63:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/7]⎯
+
+ FAIL  tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > conserva todos los decimales y no envía campos calculados por el servidor
+TestingLibraryElementError: Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ tests/pages/HU-01.test.jsx:74:28
+     72|     const user = userEvent.setup();
+     73|     render(<OrdersPage />);
+     74|     await user.type(screen.getByRole('textbox', { name: 'Nombre del cl…
+       |                            ^
+     75|     await fillItem(user, 1, { price: '1.234' });
+     76|     await user.click(screen.getByRole('button', { name: 'Registrar ped…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/7]⎯
+
+ FAIL  tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > distingue el registro confirmado de un fallo posterior al refrescar el listado
+TestingLibraryElementError: Unable to find an accessible element with the role "textbox" and name "Nombre del cliente"
+
+Here are the accessible roles:
+
+  link:
+
+  Name "Ir a los pedidos":
+  [36m<a[39m
+    [33mclass[39m=[32m"skip-link"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  Name "Al paso, ir a pedidos":
+  [36m<a[39m
+    [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+    [33mclass[39m=[32m"brand"[39m
+    [33mhref[39m=[32m"#pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  banner:
+
+  Name "":
+  [36m<header[39m
+    [33mclass[39m=[32m"app-header"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  main:
+
+  Name "":
+  [36m<main[39m
+    [33mclass[39m=[32m"workspace"[39m
+    [33mid[39m=[32m"pedidos"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  region:
+
+  Name "Tu cocina, en orden.":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"page-title"[39m
+    [33mclass[39m=[32m"page-intro"[39m
+  [36m/>[39m
+
+  Name "Los pedidos —":
+  [36m<section[39m
+    [33maria-labelledby[39m=[32m"orders-heading"[39m
+    [33mclass[39m=[32m"orders-panel"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  paragraph:
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"intro-description"[39m
+  [36m/>[39m
+
+  Name "":
+  [36m<p />[39m
+
+  Name "":
+  [36m<p[39m
+    [33mclass[39m=[32m"eyebrow"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Tu cocina, en orden.":
+  [36m<h1[39m
+    [33mid[39m=[32m"page-title"[39m
+  [36m/>[39m
+
+  Name "Nuevo pedido":
+  [36m<h2 />[39m
+
+  Name "Los pedidos —":
+  [36m<h2[39m
+    [33mid[39m=[32m"orders-heading"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  complementary:
+
+  Name "":
+  [36m<aside[39m
+    [33mclass[39m=[32m"form-column"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  group:
+
+  Name "Vista de pedidos":
+  [36m<div[39m
+    [33maria-label[39m=[32m"Vista de pedidos"[39m
+    [33mclass[39m=[32m"view-selector"[39m
+    [33mrole[39m=[32m"group"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  button:
+
+  Name "Todos los pedidos":
+  [36m<button[39m
+    [33maria-pressed[39m=[32m"true"[39m
+    [33mtype[39m=[32m"button"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  status:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"feedback feedback-info"[39m
+    [33mrole[39m=[32m"status"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  contentinfo:
+
+  Name "":
+  [36m<footer[39m
+    [33mclass[39m=[32m"workspace-footer"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<a[39m
+      [33mclass[39m=[32m"skip-link"[39m
+      [33mhref[39m=[32m"#pedidos"[39m
+    [36m>[39m
+      [0mIr a los pedidos[0m
+    [36m</a>[39m
+    [36m<header[39m
+      [33mclass[39m=[32m"app-header"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"header-inner"[39m
+      [36m>[39m
+        [36m<a[39m
+          [33maria-label[39m=[32m"Al paso, ir a pedidos"[39m
+          [33mclass[39m=[32m"brand"[39m
+          [33mhref[39m=[32m"#pedidos"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"brand-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"30"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"30"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0mal paso[0m
+            [36m<span[39m
+              [33mclass[39m=[32m"brand-caption"[39m
+            [36m>[39m
+              [0mFOOD TRUCK[0m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</a>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"header-caption"[39m
+        [36m>[39m
+          [0mDe la cocina al mostrador[0m
+        [36m</span>[39m
+        [36m<span[39m
+          [33mclass[39m=[32m"workspace-label"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33maria-hidden[39m=[32m"true"[39m
+          [36m/>[39m
+          [0mTu espacio de trabajo[0m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</header>[39m
+    [36m<main[39m
+      [33mclass[39m=[32m"workspace"[39m
+      [33mid[39m=[32m"pedidos"[39m
+    [36m>[39m
+      [36m<section[39m
+        [33maria-labelledby[39m=[32m"page-title"[39m
+        [33mclass[39m=[32m"page-intro"[39m
+      [36m>[39m
+        [36m<div>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"eyebrow"[39m
+          [36m>[39m
+            [0mGESTIÓN DE PEDIDOS[0m
+          [36m</p>[39m
+          [36m<h1[39m
+            [33mid[39m=[32m"page-title"[39m
+          [36m>[39m
+            [0mTu cocina, en orden[0m
+            [36m<span>[39m
+              [0m.[0m
+            [36m</span>[39m
+          [36m</h1>[39m
+          [36m<p[39m
+            [33mclass[39m=[32m"intro-description"[39m
+          [36m>[39m
+            [0mCada pedido en su lugar. Cada cliente, un paso más cerca.[0m
+          [36m</p>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33maria-hidden[39m=[32m"true"[39m
+          [33mclass[39m=[32m"intro-stamp"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"56"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"1.6"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"56"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M3 6h11v11H3z M14 10h4l3 4v3h-7 M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4 M5 3h7 M5 10h6 M8 7v6"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<span>[39m
+            [0mHECHO AL PASO[0m
+          [36m</span>[39m
+        [36m</div>[39m
+      [36m</section>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"workspace-grid"[39m
+      [36m>[39m
+        [36m<aside[39m
+          [33mclass[39m=[32m"form-column"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"form-placeholder"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"20"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"1.6"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"20"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 5v14 M5 12h14"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+            [36m<h2>[39m
+              [0mNuevo pedido[0m
+            [36m</h2>[39m
+            [36m<p>[39m
+              [0mLa próxima historia incorporará el formulario.[0m
+            [36m</p>[39m
+          [36m</div>[39m
+        [36m</aside>[39m
+        [36m<section[39m
+          [33maria-labelledby[39m=[32m"orders-heading"[39m
+          [33mclass[39m=[32m"orders-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<p[39m
+                [33mclass[39m=[32m"eyebrow"[39m
+              [36m>[39m
+                [0mDE UN VISTAZO[0m
+              [36m</p>[39m
+              [36m<h2[39m
+                [33mid[39m=[32m"orders-heading"[39m
+              [36m>[39m
+                [0mLos pedidos [0m
+                [36m<span[39m
+                  [33mclass[39m=[32m"count-badge"[39m
+                [36m>[39m
+                  [0m—[0m
+                [36m</span>[39m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"arrival-note"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"15"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"15"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [0mPor orden de llegada[0m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"Vista de pedidos"[39m
+            [33mclass[39m=[32m"view-selector"[39m
+            [33mrole[39m=[32m"group"[39m
+          [36m>[39m
+            [36m<button[39m
+              [33maria-pressed[39m=[32m"true"[39m
+              [33mtype[39m=[32m"button"[39m
+            [36m>[39m
+              [0mTodos los pedidos[0m
+            [36m</button>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"list-loading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"feedback feedback-info"[39m
+              [33mrole[39m=[32m"status"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"20"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"1.6"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"20"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M12 8v5l3 2 M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<div>[39m
+                [0mCargando pedidos…[0m
+              [36m</div>[39m
+            [36m</div>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+            [36m<div[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"skeleton-card"[39m
+            [36m/>[39m
+          [36m</div>[39m
+        [36m</section>[39m
+      [36m</div>[39m
+      [36m<footer[39m
+        [33mclass[39m=[32m"workspace-footer"[39m
+      [36m>[39m
+        [36m<span>[39m
+          [0mal paso / gestión de pedidos[0m
+        [36m</span>[39m
+        [36m<span>[39m
+          [0mMás organización. Más sabor.[0m
+        [36m</span>[39m
+      [36m</footer>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ Module.fillOrder tests/fixtures/form.js:13:26
+     11|
+     12| export async function fillOrder(user, customer = 'Ana') {
+     13|   await user.type(screen.getByRole('textbox', { name: 'Nombre del clie…
+       |                          ^
+     14|   await fillItem(user);
+     15| }
+ ❯ tests/pages/HU-01.test.jsx:84:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/7]⎯
+
+

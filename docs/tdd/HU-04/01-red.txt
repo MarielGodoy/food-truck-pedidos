@@ -1,0 +1,374 @@
+Inicio UTC: 2026-12-07T23:35:12.097Z
+Fin UTC: 2026-12-07T23:35:18.031Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/integration/orders.status.test.js
+Código de salida: 1
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite recibido → en preparación y persiste únicamente el cambio de estado 153ms
+   → expected 404 to be 200 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite en preparación → listo y persiste únicamente el cambio de estado 15ms
+   → expected 404 to be 200 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite listo → entregado y persiste únicamente el cambio de estado 13ms
+   → expected 404 to be 200 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → recibido sin modificar el pedido 12ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → listo sin modificar el pedido 13ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → entregado sin modificar el pedido 14ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → recibido sin modificar el pedido 11ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → en preparación sin modificar el pedido 11ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → entregado sin modificar el pedido 11ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → recibido sin modificar el pedido 14ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → en preparación sin modificar el pedido 12ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → listo sin modificar el pedido 11ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → recibido sin modificar el pedido 12ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → en preparación sin modificar el pedido 12ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → listo sin modificar el pedido 11ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → entregado sin modificar el pedido 13ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "cancelado" 11ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "RECIBIDO" 11ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "en_preparacion" 10ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "" 12ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido " en preparación " 9ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido undefined 13ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido null 9ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido 5 7ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido true 8ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido undefined 7ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido {} 7ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido abc antes de consultar MongoDB 7ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido 123 antes de consultar MongoDB 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido abcdefghijkl antes de consultar MongoDB 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido gggggggggggggggggggggggg antes de consultar MongoDB 5ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido aaaaaaaaaaaaaaaaaaaaaaa antes de consultar MongoDB 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido aaaaaaaaaaaaaaaaaaaaaaaaa antes de consultar MongoDB 6ms
+   → expected 404 to be 400 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > responde 404 para un ID válido que no existe 9ms
+   → expected { error: { …(2) } } to deeply equal { error: { …(2) } }
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > admite identificadores hexadecimales en mayúsculas 8ms
+   → expected 404 to be 200 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ignora todos los campos distintos de status 9ms
+   → expected 404 to be 200 // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas recibido → en preparación solo una actualiza 29ms
+   → expected [] to have a length of 1 but got +0
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas en preparación → listo solo una actualiza 27ms
+   → expected [] to have a length of 1 but got +0
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas listo → entregado solo una actualiza 26ms
+   → expected [] to have a length of 1 but got +0
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > las solicitudes simultáneas no pueden saltar desde recibido a listo o entregado 12ms
+   → expected [ 404, 404 ] to deeply equal [ 400, 400 ]
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > estados distintos concurrentes solo avanzan formando un prefijo válido de la secuencia 13ms
+   → expected false to be true // Object.is equality
+ × tests/integration/orders.status.test.js > HU-04: estados en orden estricto > persiste la secuencia completa y deja de listar el pedido entre los pendientes al entregarlo 29ms
+   → expected 404 to be 200 // Object.is equality
+
+ Test Files  1 failed (1)
+      Tests  42 failed (42)
+   Start at  20:35:12
+   Duration  5.22s (tests 71%, setup 20%, import 7%, transform 3%)
+
+
+
+STDERR:
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 42 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite recibido → en preparación y persiste únicamente el cambio de estado
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite en preparación → listo y persiste únicamente el cambio de estado
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite listo → entregado y persiste únicamente el cambio de estado
+AssertionError: expected 404 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 404
+
+ ❯ tests/integration/orders.status.test.js:19:29
+     17|     const before = await orders().findOne({ _id: saved._id });
+     18|     const response = await patch(saved._id, { status: to });
+     19|     expect(response.status).toBe(200);
+       |                             ^
+     20|     expect(Object.keys(response.body)).toEqual(['data']);
+     21|     expect(response.body.data.status).toBe(to);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → recibido sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → listo sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → entregado sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → recibido sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → en preparación sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → entregado sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → recibido sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → en preparación sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → listo sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → recibido sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → en preparación sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → listo sin modificar el pedido
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → entregado sin modificar el pedido
+AssertionError: expected 404 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 404
+
+ ❯ tests/integration/orders.status.test.js:30:29
+     28|     const before = await orders().findOne({ _id: saved._id });
+     29|     const response = await patch(saved._id, { status: to });
+     30|     expect(response.status).toBe(400);
+       |                             ^
+     31|     expect(response.body).toEqual({ error: { code: 'INVALID_TRANSITION…
+     32|     expect(await orders().findOne({ _id: saved._id })).toEqual(before);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "cancelado"
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "RECIBIDO"
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "en_preparacion"
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido ""
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido " en preparación "
+AssertionError: expected 404 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 404
+
+ ❯ tests/integration/orders.status.test.js:39:29
+     37|     const before = await orders().findOne({ _id: saved._id });
+     38|     const response = await patch(saved._id, { status });
+     39|     expect(response.status).toBe(400);
+       |                             ^
+     40|     expect(response.body.error.code).toBe('INVALID_TRANSITION');
+     41|     expect(await orders().findOne({ _id: saved._id })).toEqual(before);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido undefined
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido null
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido 5
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido true
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido undefined
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido {}
+AssertionError: expected 404 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 404
+
+ ❯ tests/integration/orders.status.test.js:47:29
+     45|     const [saved] = await seedOrders([{}]);
+     46|     const response = await patch(saved._id, { status });
+     47|     expect(response.status).toBe(400);
+       |                             ^
+     48|     expect(response.body.error.code).toBe('VALIDATION_ERROR');
+     49|     expect((await orders().findOne({ _id: saved._id })).status).toBe('…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido abc antes de consultar MongoDB
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido 123 antes de consultar MongoDB
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido abcdefghijkl antes de consultar MongoDB
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido gggggggggggggggggggggggg antes de consultar MongoDB
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido aaaaaaaaaaaaaaaaaaaaaaa antes de consultar MongoDB
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido aaaaaaaaaaaaaaaaaaaaaaaaa antes de consultar MongoDB
+AssertionError: expected 404 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 404
+
+ ❯ tests/integration/orders.status.test.js:56:29
+     54|     const exists = vi.spyOn(Order, 'exists');
+     55|     const response = await patch(id, { status: 'en preparación' });
+     56|     expect(response.status).toBe(400);
+       |                             ^
+     57|     expect(response.body.error.code).toBe('INVALID_ID');
+     58|     expect(update).not.toHaveBeenCalled();
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > responde 404 para un ID válido que no existe
+AssertionError: expected { error: { …(2) } } to deeply equal { error: { …(2) } }
+
+- Expected
++ Received
+
+  {
+    "error": {
+-     "code": "ORDER_NOT_FOUND",
++     "code": "ROUTE_NOT_FOUND",
+      "message": "La ruta solicitada no existe.",
+    },
+  }
+
+ ❯ tests/integration/orders.status.test.js:65:27
+     63|     const response = await patch('ffffffffffffffffffffffff', { status:…
+     64|     expect(response.status).toBe(404);
+     65|     expect(response.body).toEqual({ error: { code: 'ORDER_NOT_FOUND', …
+       |                           ^
+     66|   });
+     67|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > admite identificadores hexadecimales en mayúsculas
+AssertionError: expected 404 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 404
+
+ ❯ tests/integration/orders.status.test.js:71:29
+     69|     const [saved] = await seedOrders([{}]);
+     70|     const response = await patch(saved._id.toString().toUpperCase(), {…
+     71|     expect(response.status).toBe(200);
+       |                             ^
+     72|     expect(response.body.data.id).toBe(saved._id.toString());
+     73|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ignora todos los campos distintos de status
+AssertionError: expected 404 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 404
+
+ ❯ tests/integration/orders.status.test.js:79:29
+     77|     const before = await orders().findOne({ _id: saved._id });
+     78|     const response = await patch(saved._id, { status: 'en preparación'…
+     79|     expect(response.status).toBe(200);
+       |                             ^
+     80|     expect(await orders().findOne({ _id: saved._id })).toEqual({ ...be…
+     81|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas recibido → en preparación solo una actualiza
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas en preparación → listo solo una actualiza
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas listo → entregado solo una actualiza
+AssertionError: expected [] to have a length of 1 but got +0
+
+- Expected
++ Received
+
+- 1
++ 0
+
+ ❯ tests/integration/orders.status.test.js:86:69
+     84|     const [saved] = await seedOrders([{ status: from }]);
+     85|     const responses = await Promise.all(Array.from({ length: 8 }, () =…
+     86|     expect(responses.filter((response) => response.status === 200)).to…
+       |                                                                     ^
+     87|     expect(responses.filter((response) => response.status === 400)).to…
+     88|     for (const response of responses.filter((entry) => entry.status ==…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > las solicitudes simultáneas no pueden saltar desde recibido a listo o entregado
+AssertionError: expected [ 404, 404 ] to deeply equal [ 400, 400 ]
+
+- Expected
++ Received
+
+  [
+-   400,
+-   400,
++   404,
++   404,
+  ]
+
+ ❯ tests/integration/orders.status.test.js:97:58
+     95|     const [saved] = await seedOrders([{}]);
+     96|     const responses = await Promise.all(['listo', 'entregado'].map((st…
+     97|     expect(responses.map((response) => response.status)).toEqual([400,…
+       |                                                          ^
+     98|     expect((await orders().findOne({ _id: saved._id })).status).toBe('…
+     99|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > estados distintos concurrentes solo avanzan formando un prefijo válido de la secuencia
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ tests/integration/orders.status.test.js:104:81
+    102|     const [saved] = await seedOrders([{}]);
+    103|     const responses = await Promise.all(['entregado', 'listo', 'en pre…
+    104|     expect(responses.every((response) => [200, 400].includes(response.…
+       |                                                                                 ^
+    105|     const succeeded = responses.filter((response) => response.status =…
+    106|     expect(succeeded.length).toBeGreaterThanOrEqual(1);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/12]⎯
+
+ FAIL  tests/integration/orders.status.test.js > HU-04: estados en orden estricto > persiste la secuencia completa y deja de listar el pedido entre los pendientes al entregarlo
+AssertionError: expected 404 to be 200 // Object.is equality
+
+- Expected
++ Received
+
+- 200
++ 404
+
+ ❯ tests/integration/orders.status.test.js:117:31
+    115|     for (const status of states.slice(1)) {
+    116|       const response = await patch(id, { status });
+    117|       expect(response.status).toBe(200);
+       |                               ^
+    118|       const listed = await request(createApp()).get('/api/orders');
+    119|       expect(listed.body.data[0].status).toBe(status);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/12]⎯
+
+

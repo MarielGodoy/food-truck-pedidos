@@ -1,0 +1,89 @@
+Inicio UTC: 2026-12-08T01:35:45.300Z
+Fin UTC: 2026-12-08T01:36:29.358Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose 
+Código de salida: 0
+SHA-256 de las pruebas:
+tests\pages\HU-01.test.jsx: de1470b77542d26d8ff6e657bd9ceac2aac2ce8923e3ad1223a5a81f06816ab1
+tests\pages\HU-02.test.jsx: b4839cf47635641438a0aac784dde33515b069b1548085f315505f0757cc8cb6
+tests\pages\HU-03.test.jsx: f2a26f9079d49e538f5be032bfd7e005958b4d11a00a457b496fba7fdeb1cf1d
+tests\pages\HU-04.test.jsx: ec90eaaa6a4fb6cc33cb96af5ea9d756c81a00822160ba7f849a2a68f5187d39
+tests\pages\HU-05.test.jsx: 7eb7ee60daaf42e972efd296d7692021d377d69f9249536a3c4e9fdf36376c57
+tests\services\api.test.js: e4359440c719aa80fce4f8f089e1873d3ef4f5d80929c7bdc8ff6de08beef918
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/frontend
+
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > muestra errores obligatorios, asocia los mensajes y enfoca el primer campo inválido 284ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Nombre del cliente = "   " antes de llamar a la API 928ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Nombre del ítem = "   " antes de llamar a la API 913ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Cantidad = "" antes de llamar a la API 839ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Cantidad = "0" antes de llamar a la API 891ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Cantidad = "-1" antes de llamar a la API 891ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Cantidad = "1.5" antes de llamar a la API 899ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Cantidad = "2abc" antes de llamar a la API 918ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Precio unitario ($) = "" antes de llamar a la API 750ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Precio unitario ($) = "-1" antes de llamar a la API 903ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Precio unitario ($) = "Infinity" antes de llamar a la API 1010ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Precio unitario ($) = "3abc" antes de llamar a la API 906ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza Precio unitario ($) = "1,2,3" antes de llamar a la API 924ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > rechaza un pedido sin ítems y permite agregar uno nuevamente 296ms
+ ✓ tests/pages/HU-05.test.jsx > HU-05 · Validaciones y errores > expone el mensaje de la API en la región visible del formulario 789ms
+ ✓ tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > registra un ítem, muestra el pedido confirmado y limpia el formulario 1028ms
+ ✓ tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > permite varios ítems, nombres repetidos y precio cero 1321ms
+ ✓ tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > quita renglones sin perder los valores de los otros ítems 1186ms
+ ✓ tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > impide envíos duplicados mientras espera la confirmación 745ms
+ ✓ tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > conserva los datos y muestra el mensaje del backend si falla el registro 801ms
+ ✓ tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > conserva todos los decimales y no envía campos calculados por el servidor 731ms
+ ✓ tests/pages/HU-01.test.jsx > HU-01 · Crear pedido > distingue el registro confirmado de un fallo posterior al refrescar el listado 831ms
+ ✓ tests/pages/HU-04.test.jsx > HU-04 · Avanzar estado > avanza recibido a en preparación únicamente después de la confirmación 276ms
+ ✓ tests/pages/HU-04.test.jsx > HU-04 · Avanzar estado > avanza en preparación a listo únicamente después de la confirmación 107ms
+ ✓ tests/pages/HU-04.test.jsx > HU-04 · Avanzar estado > avanza listo a entregado únicamente después de la confirmación 204ms
+ ✓ tests/pages/HU-04.test.jsx > HU-04 · Avanzar estado > no permite avanzar desde entregado 46ms
+ ✓ tests/pages/HU-04.test.jsx > HU-04 · Avanzar estado > mantiene el estado anterior y bloquea dobles pulsaciones mientras espera 143ms
+ ✓ tests/pages/HU-04.test.jsx > HU-04 · Avanzar estado > muestra el rechazo de la API: La transición solicitada no está permitida. 111ms
+ ✓ tests/pages/HU-04.test.jsx > HU-04 · Avanzar estado > muestra el rechazo de la API: No se encontró el pedido. 110ms
+ ✓ tests/pages/HU-04.test.jsx > HU-04 · Avanzar estado > muestra el rechazo de la API: Ocurrió un error interno del servidor. 116ms
+ ✓ tests/pages/HU-04.test.jsx > HU-04 · Avanzar estado > permite operar otro pedido mientras uno espera la respuesta 148ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra cliente, ítems, cantidades, precios, total, estado y fecha 356ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra un indicador de carga mientras espera la respuesta 158ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra un mensaje cuando la lista está vacía 93ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra el mensaje de error de la API y permite reintentar 168ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > conserva el orden y representa también pedidos entregados 102ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > conserva más de dos decimales al mostrar importes del servidor 78ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > vuelve a consultar la API al montar nuevamente la página 69ms
+ ✓ tests/pages/HU-03.test.jsx > HU-03 · Solo pendientes > abre inicialmente pendientes y consulta su endpoint mediante el servicio 335ms
+ ✓ tests/pages/HU-03.test.jsx > HU-03 · Solo pendientes > alterna entre las dos vistas y muestra entregados solamente en todos 290ms
+ ✓ tests/pages/HU-03.test.jsx > HU-03 · Solo pendientes > conserva el orden por llegada entre estados diferentes 83ms
+ ✓ tests/pages/HU-03.test.jsx > HU-03 · Solo pendientes > ignora una respuesta tardía de una vista anterior y cancela esa consulta 104ms
+ ✓ tests/pages/HU-03.test.jsx > HU-03 · Solo pendientes > no deja pedidos de la vista anterior visibles durante una nueva carga 126ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > consulta la vista all sin duplicar barras 4ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > consulta la vista pending sin duplicar barras 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > transmite AbortSignal para cancelar consultas obsoletas 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > crea con JSON y devuelve el pedido confirmado 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > envía exactamente el siguiente estado 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 400 del backend 2ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 404 del backend 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 500 del backend 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > presenta un error legible cuando falla la red 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > preserva las cancelaciones sin convertirlas en fallos de red 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > maneja una respuesta no JSON 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza una respuesta exitosa sin data 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza un listado que no sea un arreglo 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > no envía solicitudes sin una base válida:  1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > no envía solicitudes sin una base válida: sin-esquema 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza credenciales embebidas en la configuración pública 1ms
+
+ Test Files  6 passed (6)
+      Tests  59 passed (59)
+   Start at  22:35:46
+   Duration  43.00s (tests 53%, environment 35%, setup 7%, import 3%, transform 1%)
+
+Environment  jsdom was created 6 times · 14.42s total, 35% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+
+
+STDERR:
+
