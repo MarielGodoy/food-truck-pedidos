@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { listOrders } from '../services/api.js';
 
 export default function useOrders() {
-  const [view, setView] = useState('all');
+  const [view, setView] = useState('pending');
   const [orders, setOrders] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
@@ -11,6 +11,16 @@ export default function useOrders() {
   const currentView = useRef(view);
   currentView.current = view;
   const reload = useCallback(() => setRevision(value => value + 1), []);
+
+  const selectView = useCallback(next => {
+    if (next === currentView.current) return;
+    currentView.current = next;
+    generation.current++;
+    setOrders([]);
+    setError('');
+    setLoading(true);
+    setView(next);
+  }, []);
 
   const acceptOrder = useCallback(order => {
     // Una consulta anterior a esta confirmación ya no puede reemplazarla.
@@ -43,5 +53,5 @@ export default function useOrders() {
     return () => controller.abort();
   }, [view, revision]);
 
-  return { view, setView, orders, loading, error, reload, acceptOrder };
+  return { view, setView: selectView, orders, loading, error, reload, acceptOrder };
 }

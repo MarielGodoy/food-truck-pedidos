@@ -1,0 +1,20 @@
+Inicio UTC: 2026-12-08T00:44:31.992Z
+Fin UTC: 2026-12-08T00:44:47.446Z
+Comando: node scripts/run-tests.js --reporter=line orders.views.spec.js --project=escritorio
+Código de salida: 0
+SHA-256 de las pruebas:
+orders.create.spec.js: 75db828522c0c13def8943680c7f614b470fb7c2bc43e2e421df2723cced1e53
+orders.status.spec.js: a3e9410621a9d6cccffe1dbb1d1de9bcb7a76c5bab91e29ee0dff523a1c3e688
+orders.views.spec.js: 33b1f8adbe98f68eff99b064206047e53d6ed997373c2dff3407d850d39bb179
+
+STDOUT:
+
+Running 2 tests using 1 worker
+
+[1/2] [escritorio] › tests\orders.views.spec.js:3:1 › HU-02 y HU-03: distingue las listas vacías y alterna las vistas
+[2/2] [escritorio] › tests\orders.views.spec.js:12:1 › HU-03: conserva el orden de llegada y excluye entregados de pendientes
+  2 passed (14.6s)
+
+
+STDERR:
+
