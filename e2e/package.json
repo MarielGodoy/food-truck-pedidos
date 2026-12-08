@@ -1,0 +1,18 @@
+{
+  "name": "food-truck-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node scripts/run-tests.js",
+    "test:record": "node scripts/record-tests.js",
+    "install:browser": "node scripts/install-browser.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "mongodb-memory-server": "11.4.0"
+  }
+}
