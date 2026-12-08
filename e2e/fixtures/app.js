@@ -43,7 +43,7 @@ export const test = base.extend({
     let api;
     let frontend;
     try {
-      mongo = await MongoMemoryServer.create();
+      mongo = await MongoMemoryServer.create({ instance: { launchTimeout: 30000 } });
       const apiPort = await availablePort(host);
       const frontendPort = await availablePort(host);
       const apiUrl = new URL('http://' + urlHost + ':' + apiPort).origin;

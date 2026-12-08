@@ -1,6 +1,6 @@
 import { spawnSync } from 'node:child_process';
 import { mkdirSync, writeFileSync, existsSync } from 'node:fs';
-import { dirname, resolve } from 'node:path';
+import { dirname, resolve, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync } from 'node:fs';
@@ -15,7 +15,7 @@ function inspect(directory) {
   for (const entry of readdirSync(directory, { withFileTypes: true })) {
     const path = resolve(directory, entry.name);
     if (entry.isDirectory()) inspect(path);
-    else if (/\.test\.(js|jsx)$/.test(entry.name)) fingerprints.push(path.slice(root.length + 1) + ': ' + createHash('sha256').update(readFileSync(path)).digest('hex'));
+    else if (/\.test\.(js|jsx)$/.test(entry.name)) fingerprints.push(relative(root, path) + ': ' + createHash('sha256').update(readFileSync(path)).digest('hex'));
   }
 }
 inspect(resolve(root, 'tests'));

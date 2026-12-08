@@ -8,7 +8,22 @@ export default function useOrders() {
   const [error, setError] = useState('');
   const [revision, setRevision] = useState(0);
   const generation = useRef(0);
+  const currentView = useRef(view);
+  currentView.current = view;
   const reload = useCallback(() => setRevision(value => value + 1), []);
+
+  const acceptOrder = useCallback(order => {
+    // Una consulta anterior a esta confirmación ya no puede reemplazarla.
+    generation.current++;
+    setOrders(current => {
+      const remaining = current.filter(entry => entry.id !== order.id);
+      if (currentView.current === 'pending' && order.status === 'entregado') return remaining;
+      return [...remaining, order].sort((a, b) => a.createdAt.localeCompare(b.createdAt) || a.id.localeCompare(b.id));
+    });
+    setError('');
+    setLoading(false);
+    reload();
+  }, [reload]);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -28,5 +43,5 @@ export default function useOrders() {
     return () => controller.abort();
   }, [view, revision]);
 
-  return { view, setView, orders, loading, error, reload };
+  return { view, setView, orders, loading, error, reload, acceptOrder };
 }

@@ -1,0 +1,36 @@
+Inicio UTC: 2026-12-08T00:41:47.301Z
+Fin UTC: 2026-12-08T00:42:04.990Z
+Comando: node scripts/run-tests.js --reporter=line orders.create.spec.js --project=escritorio
+Código de salida: 0
+SHA-256 de las pruebas:
+orders.create.spec.js: 75db828522c0c13def8943680c7f614b470fb7c2bc43e2e421df2723cced1e53
+orders.views.spec.js: 33b1f8adbe98f68eff99b064206047e53d6ed997373c2dff3407d850d39bb179
+
+STDOUT:
+
+Running 2 tests using 1 worker
+
+
+[1/2] [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar
+
+
+[2/2] [escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación
+
+
+  2 passed (16.5s)
+
+
+STDERR:
+(node:7744) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar
+(node:27100) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22916) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación
+(node:4088) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21844) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
