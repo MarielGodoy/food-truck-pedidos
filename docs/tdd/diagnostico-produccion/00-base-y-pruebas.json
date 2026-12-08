@@ -1,0 +1,10 @@
+﻿{
+    "base_ref":  "origin/develop",
+    "base_commit":  "151fd6b4998ace2ae5db1ecefbd5d9a48acbbec9",
+    "production_ref":  "origin/main",
+    "production_commit":  "e792fa397e28310ffef3006c1b4364f845dc1e4f",
+    "base_tree":  "9210454e7b43d84e674d383db4fdb0d4eb64ef00",
+    "production_tree":  "9210454e7b43d84e674d383db4fdb0d4eb64ef00",
+    "test_file":  "backend/tests/deployment/diagnostics.test.js",
+    "sha256":  "E16102FC9E4BB1B7C382390EA1FCCCF8E43B69CA9CC5F32945A5A99676615F7A"
+}

@@ -172,3 +172,41 @@ La adaptación utiliza TDD con la salida real de las mismas 16 pruebas en rojo y
 Las pruebas locales verifican la entrada Express con solicitudes HTTP y MongoDB temporal, el arranque local y la interfaz. No sustituyen el empaquetado efectivo en Vercel ni una conexión al clúster Atlas real. Estos dos puntos se confirman después de completar los pasos manuales y las pruebas de humo.
 
 Resultados: backend **175/175**, frontend **59/59**, compilación de producción exitosa y Playwright **10/10 en ejecución aislada**. La primera ejecución de Playwright obtuvo 9/10 por un error de lectura de una respuesta al recargar; ambas ejecuciones se conservan sin modificar los tests. La intermitencia de sincronización queda documentada en el registro y no se considera corregida por la sola reejecución.
+
+## 11. Diagnóstico interno seguro de HTTP 500
+
+La corrección `fix/diagnostico-produccion` incorpora una línea JSON con `event: backend_error` para cada error inesperado atendido por el manejador. El cliente conserva exactamente el HTTP 500 y el mensaje genérico existentes. Los errores esperados 400/404, los preflight y las solicitudes exitosas no generan estos registros.
+
+La línea contiene únicamente `event`, `stage`, `reason`, `type` y, cuando pertenece a una lista permitida, `code`. No incluye URI, usuario, contraseña, entorno, mensaje/stack originales, objetos cause, cuerpos, cabeceras ni parámetros de solicitudes. La etapa se asocia internamente al error, sin agregar campos a la respuesta. Una falla del logger no modifica la respuesta HTTP.
+
+Después de revisar e integrar manualmente la corrección hacia develop y publicar la versión revisada en main:
+
+1. Confirmar que el deployment de Production del backend contiene la corrección y volver a desplegar si corresponde. No alcanza con redeployar un commit anterior.
+2. Abrir el proyecto backend en Vercel → **Logs**, seleccionar **Production** y el deployment actual, y activar la vista reciente/Live.
+3. Hacer una solicitud GET a `/api/orders`, abrir el registro de esa invocación y buscar `backend_error`. Vercel agrupa automáticamente los registros por solicitud; no se agrega un identificador ni una cabecera nueva a la API.
+4. Interpretar la categoría mediante la tabla siguiente, corregir la configuración que corresponda y desplegar de nuevo. No compartir valores de secretos.
+
+| Etapa / reason | Qué revisar |
+|---|---|
+| `configuration` / `MISSING_MONGODB_URI` | Nombre de la variable, proyecto backend, entorno Production y commit desplegado |
+| `configuration` / `INVALID_CORS_ORIGIN` | Origen exacto del frontend: sin ruta, barra final, consulta ni credenciales |
+| `configuration` / `INVALID_PORT` | Valor inválido de PORT; Vercel no requiere configurarlo manualmente |
+| `database.connect` / `INVALID_CONNECTION_STRING` | Formato del secreto, comillas accidentales, marcadores sin completar y codificación de caracteres reservados |
+| `AUTHENTICATION_FAILED` | Usuario de base Atlas, contraseña codificada una sola vez y authSource; incluye código 18 y el rechazo de autenticación reconocido con código 8000 |
+| `ACCESS_DENIED` / código `13` | Base seleccionada en la URI y privilegios del usuario sobre esa base |
+| `DNS_ERROR` | Resolución del nombre de Atlas desde la función |
+| `TLS_ERROR` | Configuración TLS/certificados, sin desactivar su validación |
+| `SERVER_SELECTION_ERROR` o `CONNECTION_ERROR` | Red, clúster y disponibilidad; el código permitido puede aportar más contexto |
+| `DATABASE_ERROR` | Fallo MongoDB que requiere revisar el código permitido y los permisos/configuración |
+| `request` | El fallo ocurrió fuera de las dos etapas de inicialización etiquetadas; por ejemplo, al consultar datos después de conectar |
+| `UNEXPECTED_ERROR` | Error sin una clasificación conocida; se conserva un tipo permitido o `UnknownError`, sin imprimir detalles libres |
+
+Los códigos y tipos desconocidos se omiten o normalizan. Algunas causas anidadas conocidas se clasifican con profundidad acotada, sin serializarlas. Esta instrumentación permite distinguir las causas; no implica que se haya identificado o corregido el error concreto de la cuenta de producción antes de leer su nuevo registro.
+
+Ejemplo ilustrativo, no resultado observado en producción:
+
+```json
+{"event":"backend_error","stage":"configuration","reason":"INVALID_CORS_ORIGIN","type":"Error"}
+```
+
+Las pruebas y evidencias del cambio están en [tdd/diagnostico-produccion/registro.md](tdd/diagnostico-produccion/registro.md). Los registros simulados que aparecen en la suite backend pertenecen a errores internos provocados por sus pruebas, no a Atlas ni a clientes reales.
