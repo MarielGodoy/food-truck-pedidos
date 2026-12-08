@@ -4,7 +4,7 @@ Interfaz de gestión de pedidos de Al paso, correspondiente a las cinco historia
 
 ## Requisitos y preparación
 
-- Node.js 24 o posterior y npm.
+- Node.js 24.x y npm.
 - Backend instalado según [api.md](api.md).
 - MongoDB accesible para usar la aplicación. Las pruebas end-to-end crean su propia base temporal y no utilizan la de la aplicación.
 
@@ -121,7 +121,7 @@ La compilación genera `frontend/dist/`, ignorado por Git. `preview` permite rev
 | HU-04 | Secuencia, cambio tras confirmación, errores y persistencia al recargar. | `HU-04.test.jsx`, `orders.status.spec.js`. |
 | HU-05 | Bloqueo de solicitudes inválidas y mensaje visible del backend. | `HU-05.test.jsx`, `api.test.js`, `orders.create.spec.js`. |
 
-Evidencias: [componentes y servicio](tdd/frontend/registro.md), [navegador](tdd/e2e/registro.md). El backend y sus pruebas se mantienen sin cambios.
+Evidencias de esta etapa: [componentes y servicio](tdd/frontend/registro.md), [navegador](tdd/e2e/registro.md). Durante la etapa frontend se conservaron el backend y sus pruebas. La adaptación posterior para Vercel, con producción en `main`, se documenta en [despliegue.md](despliegue.md).
 
 ## Resultados verificados
 
