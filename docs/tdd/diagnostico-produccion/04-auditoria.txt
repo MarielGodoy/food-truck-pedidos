@@ -1,0 +1,20 @@
+Inicio UTC: 2026-12-08T03:05:59.562Z
+Comando: node .cache/auditar-diagnostico.mjs
+OK: Rama fix/diagnostico-produccion
+OK: Origin/develop coincide con la base registrada
+OK: Origin/main coincide con la referencia de produccion registrada
+OK: Base y produccion tienen el mismo arbol
+OK: Rama creada directamente desde origin/develop
+OK: Pruebas anteriores del backend intactas
+OK: Manifiestos y bloqueos de dependencias intactos
+OK: Prueba nueva conserva el SHA256 registrado despues del rojo
+OK: Solo tres archivos de produccion modificados
+OK: Sin coincidencias de URI con credenciales, claves privadas o tokens conocidos en archivos versionables
+OK: Git ignora backend/.env
+OK: Git ignora frontend/.env
+OK: Git ignora backend/.vercel/project.json
+OK: Git ignora frontend/.vercel/project.json
+OK: Git ignora .cache/artefacto.bin
+OK: Git ignora backend/node_modules/paquete/index.js
+Alcance: patrones estaticos en archivos versionables; no se leen secretos locales ni cuentas de produccion.
+No se instalaron dependencias. No se ejecutaron fusiones ni despliegues.

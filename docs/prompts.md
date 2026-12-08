@@ -618,3 +618,42 @@ Las evidencias del ciclo y las verificaciones finales están en [tdd/despliegue/
 Backend: 175/175 pruebas; frontend: 59/59; compilación exitosa. Playwright registró una primera ejecución 9/10 con un error de lectura del cuerpo de respuesta durante una recarga y luego una ejecución completa aislada 10/10. Se conservaron ambos registros y no se modificaron los tests ni se habilitaron reintentos para obtener el verde. La intermitencia observada se documentó como limitación pendiente de revisión; no se cambió el alcance para corregir la sincronización del test.
 
 La revisión de dependencias, archivos de entorno, árbol Git e historial accesible no detectó credenciales con los patrones verificados. Las variables reales de Atlas/Vercel deben cargarse manualmente en las cuentas correspondientes. No se crearon esos recursos ni se realizaron fusiones hacia main.
+
+---
+
+## Prompt 05 - Diagnóstico seguro de HTTP 500 en producción
+
+La usuaria informó que el backend ya estaba publicado desde main, que GET `/api/orders` devolvía INTERNAL_ERROR y que Vercel no mostraba un mensaje de diagnóstico. Confirmó el secreto MONGODB_URI en Production, el redeploy y la configuración básica de Atlas. Solicitó revisar la conexión y el manejador, proponer registros seguros y conservar el HTTP 500 genérico, sin modificar archivos hasta aprobar.
+
+Se confirmó mediante un GET público el HTTP 500 y se revisó el código: el manejador no emitía registros. También se observó que readConfig valida CORS_ORIGIN y PORT antes de conectar, por lo que esos errores podían confundirse con fallos de MongoDB. Se propusieron tres archivos de producción, registros estructurados con valores permitidos, etiquetas de etapa y pruebas nuevas sin dependencias.
+
+### Autorización
+
+> Apruebo la propuesta.
+>
+> Implementá el diagnóstico seguro mediante TDD, respetando las siguientes condiciones:
+>
+> - Conservá las respuestas HTTP y las funcionalidades existentes.
+> - No expongas credenciales ni información sensible.
+> - No agregues dependencias.
+> - Ejecutá todas las pruebas del backend y conservá las evidencias.
+> - Trabajá en una rama `fix/diagnostico-produccion` creada desde `develop`, sincronizada con la versión publicada.
+> - Realizá los commits en español y publicá la rama.
+> - No fusiones las ramas automáticamente.
+>
+> Priorizá una implementación mínima para identificar rápidamente la causa del error 500 en producción.
+
+### Decisiones
+
+- Se actualizaron origin/develop y origin/main y se comprobó que sus árboles eran idénticos; main contenía un commit de integración adicional. La rama fix/diagnostico-produccion se creó desde origin/develop actualizado, sin fusiones.
+- Se limitaron los cambios de producción a backend/app.js, errorHandler.js y el helper nuevo logError.js. No se alteraron conexión, validaciones, rutas, respuestas ni dependencias.
+- Las etapas configuration y database.connect se asocian al error mediante un WeakMap; los demás errores usan request. Se relanza el mismo error y no se agrega información al JSON del cliente.
+- El logger emite una única línea JSON con campos y valores permitidos. No imprime errores completos, mensajes, stack, URI, entorno ni datos del request. Los mensajes se inspeccionan solo para categorías fijas de configuración/autenticación y nunca se copian al log.
+- Se conservaron las pruebas existentes y se agregaron 21 casos de diagnóstico, incluidos datos ficticios sensibles, causas cíclicas, códigos desconocidos y fallo del logger. Se guardaron el rojo y el verde reales, junto con el hash del archivo de pruebas.
+- Se documentó cómo buscar backend_error en Vercel después de publicar manualmente el código revisado en main. El cambio instrumenta el diagnóstico; no se afirma haber corregido aún la causa concreta de producción.
+
+### Resultado verificado
+
+Las 196 pruebas del backend aprobaron: 175 existentes y 21 nuevas. Se conservaron las salidas reales de rojo, verde y regresión completa. La revisión estática de los archivos versionables no encontró coincidencias con los patrones comprobados de URI con credenciales, claves privadas y tokens conocidos. Se comprobó además que los secretos locales y las cachés siguen ignorados por Git; no se leyeron sus valores ni se realizaron cambios en Atlas o Vercel.
+
+Evidencias y resultados en [tdd/diagnostico-produccion/registro.md](tdd/diagnostico-produccion/registro.md).
