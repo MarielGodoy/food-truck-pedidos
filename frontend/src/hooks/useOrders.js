@@ -1,0 +1,32 @@
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { listOrders } from '../services/api.js';
+
+export default function useOrders() {
+  const [view, setView] = useState('all');
+  const [orders, setOrders] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+  const [revision, setRevision] = useState(0);
+  const generation = useRef(0);
+  const reload = useCallback(() => setRevision(value => value + 1), []);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    const current = ++generation.current;
+    setLoading(true);
+    setError('');
+    (async () => {
+      try {
+        const data = await listOrders(view, { signal: controller.signal });
+        if (current === generation.current && !controller.signal.aborted) setOrders(data);
+      } catch (failure) {
+        if (current === generation.current && !controller.signal.aborted) setError(failure.message);
+      } finally {
+        if (current === generation.current && !controller.signal.aborted) setLoading(false);
+      }
+    })();
+    return () => controller.abort();
+  }, [view, revision]);
+
+  return { view, setView, orders, loading, error, reload };
+}

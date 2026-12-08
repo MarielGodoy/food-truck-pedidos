@@ -1,0 +1,38 @@
+Inicio UTC: 2026-12-08T00:33:45.682Z
+Fin UTC: 2026-12-08T00:33:49.478Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/services/api.test.js
+Código de salida: 0
+SHA-256 de las pruebas:
+ests\pages\HU-02.test.jsx: b03a1a40a1bc175de038b8b3e3bec6d91ea66f2d8c5ee51490956b6157662b8a
+ests\services\api.test.js: f8ee67ed23ea73e517ad4d47443c04f8b7a1ffaa4961323a0024afa0fa4e9615
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/frontend
+
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > consulta la vista all sin duplicar barras 7ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > consulta la vista pending sin duplicar barras 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > transmite AbortSignal para cancelar consultas obsoletas 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > crea con JSON y devuelve el pedido confirmado 2ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > envía exactamente el siguiente estado 2ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 400 del backend 3ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 404 del backend 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 500 del backend 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > presenta un error legible cuando falla la red 2ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > preserva las cancelaciones sin convertirlas en fallos de red 2ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > maneja una respuesta no JSON 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza una respuesta exitosa sin data 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza un listado que no sea un arreglo 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > no envía solicitudes sin una base válida:  1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > no envía solicitudes sin una base válida: sin-esquema 1ms
+ ✓ tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza credenciales embebidas en la configuración pública 1ms
+
+ Test Files  1 passed (1)
+      Tests  16 passed (16)
+   Start at  21:33:46
+   Duration  3.04s (environment 80%, setup 13%, transform 3%, import 2%, tests 1%)
+
+
+
+STDERR:
+
