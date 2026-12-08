@@ -8,3 +8,7 @@ export async function createOrder(req, res) {
 export async function listOrders(_req, res) {
   res.status(200).json({ data: await orders.listOrders() });
 }
+
+export async function listPendingOrders(_req, res) {
+  res.status(200).json({ data: await orders.listPendingOrders() });
+}

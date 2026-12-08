@@ -9,3 +9,7 @@ export async function createOrder(input) {
 export async function listOrders() {
   return Order.find().sort({ createdAt: 1, _id: 1 });
 }
+
+export async function listPendingOrders() {
+  return Order.find({ status: { $ne: 'entregado' } }).sort({ createdAt: 1, _id: 1 });
+}

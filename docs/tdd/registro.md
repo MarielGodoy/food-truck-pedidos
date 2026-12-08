@@ -8,6 +8,7 @@ Se ejecutan solicitudes HTTP con Supertest y MongoDB temporal real mediante mong
 |---|---|---|---|---|
 | HU-01: creación, precisión, CORS y entorno | [01-red.txt](HU-01/01-red.txt) | Salida 1; 83 fallos y 2 éxitos de 85 pruebas | [02-green.txt](HU-01/02-green.txt) | Salida 0; 85/85 pruebas |
 | HU-02: listado completo y persistencia | [01-red.txt](HU-02/01-red.txt) | Salida 1; 5/5 fallos | [02-green.txt](HU-02/02-green.txt) | Salida 0; 5/5 pruebas |
+| HU-03: pendientes por llegada | [01-red.txt](HU-03/01-red.txt) | Salida 1; 5/5 fallos | [02-green.txt](HU-03/02-green.txt) | Salida 0; 5/5 pruebas |
 
 ## HU-01
 
@@ -22,3 +23,9 @@ Se ejecutan solicitudes HTTP con Supertest y MongoDB temporal real mediante mong
 - Rojo: GET /api/orders devolvía 404 en las cinco pruebas, porque aún no existía el listado.
 - Verde: consulta de todos los pedidos con orden por createdAt e identificador, respuesta estándar y recuperación desde una nueva instancia de Express conectada a la misma base.
 - No se cambiaron los tests entre rojo y verde.
+
+## HU-03
+
+- Rojo: GET /api/orders/pending devolvía 404 en los cinco casos.
+- Verde: consulta de pedidos distintos de entregado, orden por fecha e identificador y arreglo vacío si no quedan pendientes.
+- Se verificaron los tres estados pendientes, la exclusión de entregados y el orden entre estados distintos. No se modificaron los tests.
