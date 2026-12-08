@@ -1,0 +1,66 @@
+Inicio UTC: 2026-12-07T23:39:59.107Z
+Fin UTC: 2026-12-07T23:40:04.687Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/integration/errors.test.js
+Código de salida: 1
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: { 117ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: null 13ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: [] 15ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: "texto" 10ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: 1 9ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: true 9ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza una solicitud sin cuerpo 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza texto plano sin convertirlo implícitamente en un pedido 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza explícitamente status enviado como arreglo 17ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 un charset JSON no admitido 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 una codificación de cuerpo no admitida 8ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 una URL con codificación inválida 6ms
+ × tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza un cuerpo gzip dañado con 400 uniforme 17ms
+   → expected 500 to be 400 // Object.is equality
+ × tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza un cuerpo deflate dañado con 400 uniforme 8ms
+   → expected 500 to be 400 // Object.is equality
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > devuelve un 404 uniforme en rutas inexistentes 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al crear, incluso si el error incluye status y code 13ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al listar, incluso si el error incluye status y code 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al pendientes, incluso si el error incluye status y code 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al actualizar, incluso si el error incluye status y code 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > mantiene CORS en errores 500 para que el frontend pueda leer el mensaje 7ms
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 18 passed (20)
+   Start at  20:39:59
+   Duration  4.78s (tests 66%, setup 23%, import 7%, transform 4%)
+
+
+
+STDERR:
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza un cuerpo gzip dañado con 400 uniforme
+ FAIL  tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza un cuerpo deflate dañado con 400 uniforme
+AssertionError: expected 500 to be 400 // Object.is equality
+
+- Expected
++ Received
+
+- 400
++ 500
+
+ ❯ expectError tests/integration/errors.test.js:9:27
+      7| const app = createApp();
+      8| function expectError(response, status, code) {
+      9|   expect(response.status).toBe(status);
+       |                           ^
+     10|   expect(response.headers['content-type']).toMatch(/application\/json/…
+     11|   expect(response.body).toEqual({ error: { code, message: expect.any(S…
+ ❯ tests/integration/errors.test.js:57:5
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+

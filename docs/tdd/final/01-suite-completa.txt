@@ -1,0 +1,179 @@
+Inicio UTC: 2026-12-07T23:40:48.762Z
+Fin UTC: 2026-12-07T23:41:25.719Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose 
+Código de salida: 0
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/integration/server.test.js > Arranque real del servidor > inicia desde variables de entorno y atiende creación y listado con MongoDB temporal 1195ms
+ ✓ tests/integration/server.test.js > Arranque real del servidor > termina con código 1 y mensaje claro si falta MONGODB_URI 902ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > responde 201, asigna identificador, estado y fecha del servidor y persiste el pedido 92ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente sumas decimales y devuelve un número 24ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente cantidades múltiples y devuelve un número 11ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente precio cero y devuelve un número 12ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente más de dos decimales y devuelve un número 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente notación exponencial y devuelve un número 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > calcula correctamente máximo entero seguro y devuelve un número 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > admite ítems repetidos sin fusionarlos 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: 999999 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: "incorrecto" 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: null 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora el total enviado por el cliente: {"value":1} 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > ignora identificadores, estado, fecha y propiedades ajenas incluso dentro de los ítems 11ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente ausente sin persistir 11ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido "" sin persistir 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido "   " sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido null sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido 1 sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido true sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido [] sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cliente inválido {} sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems ausentes sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [] sin persistir 11ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos null sin persistir 14ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos {} sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos "ítem" sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos 1 sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [null] sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos ["texto"] sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza ítems inválidos [[]] sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido undefined sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido "" sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido "  " sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido null sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido 1 sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido true sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido [] sin persistir 7ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza nombre de ítem inválido {} sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida undefined sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida null sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida "2" sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida true sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida 0 sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida -1 sin persistir 10ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida 1.5 sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida [] sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza cantidad inválida {} sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido undefined sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido null sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido "10" sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido true sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido -1 sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido [] sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza precio inválido {} sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un precio no finito expresado mediante desbordamiento JSON 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por desbordamiento sin persistir 9ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por entero fuera del rango seguro sin persistir 8ms
+ ✓ tests/integration/orders.create.test.js > HU-01: crear pedidos > rechaza un total inseguro por pérdida decimal en la conversión sin persistir 9ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite recibido → en preparación y persiste únicamente el cambio de estado 98ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite en preparación → listo y persiste únicamente el cambio de estado 19ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > permite listo → entregado y persiste únicamente el cambio de estado 15ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → recibido sin modificar el pedido 17ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → listo sin modificar el pedido 17ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza recibido → entregado sin modificar el pedido 16ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → recibido sin modificar el pedido 16ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → en preparación sin modificar el pedido 20ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza en preparación → entregado sin modificar el pedido 18ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → recibido sin modificar el pedido 14ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → en preparación sin modificar el pedido 15ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza listo → listo sin modificar el pedido 15ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → recibido sin modificar el pedido 12ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → en preparación sin modificar el pedido 17ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → listo sin modificar el pedido 23ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza entregado → entregado sin modificar el pedido 13ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "cancelado" 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "RECIBIDO" 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "en_preparacion" 9ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido "" 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el estado desconocido " en preparación " 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido undefined 8ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido null 8ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido 5 8ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido true 9ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido undefined 8ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza el tipo de estado inválido {} 8ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido abc antes de consultar MongoDB 8ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido 123 antes de consultar MongoDB 6ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido abcdefghijkl antes de consultar MongoDB 7ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido gggggggggggggggggggggggg antes de consultar MongoDB 5ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido aaaaaaaaaaaaaaaaaaaaaaa antes de consultar MongoDB 6ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > rechaza ID inválido aaaaaaaaaaaaaaaaaaaaaaaaa antes de consultar MongoDB 6ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > responde 404 para un ID válido que no existe 10ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > admite identificadores hexadecimales en mayúsculas 9ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ignora todos los campos distintos de status 13ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas recibido → en preparación solo una actualiza 59ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas en preparación → listo solo una actualiza 49ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > ante ocho solicitudes simultáneas listo → entregado solo una actualiza 44ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > las solicitudes simultáneas no pueden saltar desde recibido a listo o entregado 17ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > estados distintos concurrentes solo avanzan formando un prefijo válido de la secuencia 20ms
+ ✓ tests/integration/orders.status.test.js > HU-04: estados en orden estricto > persiste la secuencia completa y deja de listar el pedido entre los pendientes al entregarlo 70ms
+ ✓ tests/integration/orders.list.test.js > HU-02: listar todos los pedidos > responde 200 con un arreglo vacío cuando no hay pedidos 58ms
+ ✓ tests/integration/orders.list.test.js > HU-02: listar todos los pedidos > devuelve todos los estados con cliente, ítems, total numérico y fecha 31ms
+ ✓ tests/integration/orders.list.test.js > HU-02: listar todos los pedidos > ordena por fecha ascendente aunque la inserción haya ocurrido en otro orden 20ms
+ ✓ tests/integration/orders.list.test.js > HU-02: listar todos los pedidos > desempata fechas iguales por identificador ascendente 14ms
+ ✓ tests/integration/orders.list.test.js > HU-02: listar todos los pedidos > recupera un pedido creado desde una nueva instancia HTTP usando la misma base 50ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: { 71ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: null 13ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: [] 13ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: "texto" 12ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: 1 11ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza el cuerpo JSON inválido para crear un pedido: true 11ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza una solicitud sin cuerpo 9ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza texto plano sin convertirlo implícitamente en un pedido 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza explícitamente status enviado como arreglo 19ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 un charset JSON no admitido 10ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 una codificación de cuerpo no admitida 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > normaliza a 400 una URL con codificación inválida 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza un cuerpo gzip dañado con 400 uniforme 11ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > rechaza un cuerpo deflate dañado con 400 uniforme 11ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > devuelve un 404 uniforme en rutas inexistentes 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al crear, incluso si el error incluye status y code 13ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al listar, incluso si el error incluye status y code 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al pendientes, incluso si el error incluye status y code 7ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > oculta detalles de un fallo interno al actualizar, incluso si el error incluye status y code 6ms
+ ✓ tests/integration/errors.test.js > HU-05: validación y errores uniformes > mantiene CORS en errores 500 para que el frontend pueda leer el mensaje 9ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > habilita el origen configurado y comunica Vary: Origin 42ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > no habilita la lectura desde un origen diferente 11ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > conserva el funcionamiento HTTP de solicitudes sin Origin 21ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > deshabilita CORS cuando no hay origen configurado 8ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > resuelve el preflight JSON de POST con 204 sin cuerpo 7ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > resuelve el preflight JSON de PATCH con 204 sin cuerpo 7ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > incluye las cabeceras para el frontend también en errores de validación 8ms
+ ✓ tests/integration/cors.test.js > Configuración transversal: CORS > incluye cabeceras CORS en errores de JSON mal formado 9ms
+ ✓ tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > responde 200 con arreglo vacío si no existen pedidos 56ms
+ ✓ tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > incluye recibido, en preparación y listo y excluye entregado 24ms
+ ✓ tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > responde con arreglo vacío cuando todos están entregados 12ms
+ ✓ tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > ordena cronológicamente sin agrupar por estado 13ms
+ ✓ tests/integration/orders.pending.test.js > HU-03: listar pedidos pendientes > desempata fechas iguales por identificador 11ms
+ ✓ tests/config.test.js > Configuración del entorno > lee MongoDB, puerto y origen desde el entorno 5ms
+ ✓ tests/config.test.js > Configuración del entorno > usa puerto 3000 y CORS deshabilitado si no se especifican 1ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: undefined 1ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: "" 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza MONGODB_URI ausente o vacía: "  " 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido abc 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 1.5 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 0 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido -1 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 65536 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza el puerto inválido 3000extra 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: * 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: texto 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: null 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: file:///archivo 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com/ruta 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com?x=1 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://user:pass@example.com 0ms
+ ✓ tests/config.test.js > Configuración del entorno > rechaza CORS_ORIGIN que no sea un origen HTTP exacto: https://example.com/ 0ms
+
+ Test Files  8 passed (8)
+      Tests  159 passed (159)
+   Start at  20:40:49
+   Duration  36.27s (tests 72%, setup 22%, import 5%, transform 1%)
+
+
+
+STDERR:
+

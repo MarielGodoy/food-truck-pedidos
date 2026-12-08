@@ -3,6 +3,9 @@ import mongoose from 'mongoose';
 import { MongoMemoryServer } from 'mongodb-memory-server';
 
 let database;
+export function testDatabaseUri() {
+  return database.getUri('food-truck-tests');
+}
 beforeAll(async () => {
   database = await MongoMemoryServer.create();
   await mongoose.connect(database.getUri(), { dbName: 'food-truck-tests' });
