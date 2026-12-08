@@ -1,0 +1,539 @@
+Inicio UTC: 2026-12-08T00:29:22.063Z
+Fin UTC: 2026-12-08T00:29:38.962Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/pages/HU-02.test.jsx
+Código de salida: 1
+SHA-256 de las pruebas:
+ests\pages\HU-02.test.jsx: b03a1a40a1bc175de038b8b3e3bec6d91ea66f2d8c5ee51490956b6157662b8a
+ests\services\api.test.js: f8ee67ed23ea73e517ad4d47443c04f8b7a1ffaa4961323a0024afa0fa4e9615
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/frontend
+
+ × tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra cliente, ítems, cantidades, precios, total, estado y fecha 208ms
+   → Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ × tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra un indicador de carga mientras espera la respuesta 10026ms
+   → Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   → Hook timed out in 10000ms.
+If this is a long-running hook, pass a timeout value as the last argument or configure it globally with "hookTimeout".
+ × tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra un mensaje cuando la lista está vacía 20ms
+   → Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ × tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra el mensaje de error de la API y permite reintentar 17ms
+   → Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+   → No se pudo consultar la cocina.
+ × tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > conserva el orden y representa también pedidos entregados 13ms
+   → Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ × tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > conserva más de dos decimales al mostrar importes del servidor 11ms
+   → Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ × tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > vuelve a consultar la API al montar nuevamente la página 1016ms
+   → Unable to find role="article" and name "Pedido de Ana"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+ Test Files  1 failed (1)
+      Tests  7 failed (7)
+   Start at  21:29:23
+   Duration  15.16s (tests 77%, environment 17%, setup 3%, import 2%, transform 2%)
+
+
+
+STDERR:
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 7 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra cliente, ítems, cantidades, precios, total, estado y fecha
+TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ openAll tests/pages/HU-02.test.jsx:12:32
+     10| async function openAll() {
+     11|   render(<OrdersPage />);
+     12|   await userEvent.click(screen.getByRole('button', { name: 'Todos los …
+       |                                ^
+     13| }
+     14|
+ ❯ tests/pages/HU-02.test.jsx:18:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/9]⎯
+
+ FAIL  tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra un indicador de carga mientras espera la respuesta
+TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ openAll tests/pages/HU-02.test.jsx:12:32
+     10| async function openAll() {
+     11|   render(<OrdersPage />);
+     12|   await userEvent.click(screen.getByRole('button', { name: 'Todos los …
+       |                                ^
+     13| }
+     14|
+ ❯ tests/pages/HU-02.test.jsx:32:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/9]⎯
+
+ FAIL  tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra un indicador de carga mientras espera la respuesta
+HookTimeoutError: Hook timed out in 10000ms.
+If this is a long-running hook, pass a timeout value as the last argument or configure it globally with "hookTimeout".
+ ❯ tests/pages/HU-02.test.jsx:9:1
+      7|
+      8| vi.mock('../../src/services/api.js', () => ({ listOrders: vi.fn(), cre…
+      9| beforeEach(() => listOrders.mockReset());
+       | ^
+     10| async function openAll() {
+     11|   render(<OrdersPage />);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/9]⎯
+
+ FAIL  tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra un mensaje cuando la lista está vacía
+TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ openAll tests/pages/HU-02.test.jsx:12:32
+     10| async function openAll() {
+     11|   render(<OrdersPage />);
+     12|   await userEvent.click(screen.getByRole('button', { name: 'Todos los …
+       |                                ^
+     13| }
+     14|
+ ❯ tests/pages/HU-02.test.jsx:40:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/9]⎯
+
+ FAIL  tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra el mensaje de error de la API y permite reintentar
+TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ openAll tests/pages/HU-02.test.jsx:12:32
+     10| async function openAll() {
+     11|   render(<OrdersPage />);
+     12|   await userEvent.click(screen.getByRole('button', { name: 'Todos los …
+       |                                ^
+     13| }
+     14|
+ ❯ tests/pages/HU-02.test.jsx:46:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/9]⎯
+
+ FAIL  tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra el mensaje de error de la API y permite reintentar
+Error: No se pudo consultar la cocina.
+ ❯ tests/pages/HU-02.test.jsx:45:34
+     43|
+     44|   it('muestra el mensaje de error de la API y permite reintentar', asy…
+     45|     listOrders.mockRejectedValue(new Error('No se pudo consultar la co…
+       |                                  ^
+     46|     await openAll();
+     47|     expect(await screen.findByRole('alert')).toHaveTextContent('No se …
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/9]⎯
+
+ FAIL  tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > conserva el orden y representa también pedidos entregados
+TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ openAll tests/pages/HU-02.test.jsx:12:32
+     10| async function openAll() {
+     11|   render(<OrdersPage />);
+     12|   await userEvent.click(screen.getByRole('button', { name: 'Todos los …
+       |                                ^
+     13| }
+     14|
+ ❯ tests/pages/HU-02.test.jsx:55:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/9]⎯
+
+ FAIL  tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > conserva más de dos decimales al mostrar importes del servidor
+TestingLibraryElementError: Unable to find an accessible element with the role "button" and name "Todos los pedidos"
+
+Here are the accessible roles:
+
+  main:
+
+  Name "":
+  [36m<main />[39m
+
+  --------------------------------------------------
+  heading:
+
+  Name "Gestión de pedidos":
+  [36m<h1 />[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ openAll tests/pages/HU-02.test.jsx:12:32
+     10| async function openAll() {
+     11|   render(<OrdersPage />);
+     12|   await userEvent.click(screen.getByRole('button', { name: 'Todos los …
+       |                                ^
+     13| }
+     14|
+ ❯ tests/pages/HU-02.test.jsx:63:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/9]⎯
+
+ FAIL  tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > vuelve a consultar la API al montar nuevamente la página
+TestingLibraryElementError: Unable to find role="article" and name "Pedido de Ana"
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<main>[39m
+      [36m<h1>[39m
+        [0mGestión de pedidos[0m
+      [36m</h1>[39m
+    [36m</main>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ tests/pages/HU-02.test.jsx:71:18
+     69|     listOrders.mockResolvedValue([order]);
+     70|     const first = render(<OrdersPage />);
+     71|     await screen.findByRole('article', { name: 'Pedido de Ana' });
+       |                  ^
+     72|     first.unmount();
+     73|     const previous = listOrders.mock.calls.length;
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/9]⎯
+
+

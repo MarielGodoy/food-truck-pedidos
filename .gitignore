@@ -17,3 +17,7 @@ test-results/
 
 # Logs
 *.log
+
+# Cachés locales y artefactos de herramientas
+.cache/
+.vitest/

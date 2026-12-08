@@ -1,0 +1,28 @@
+Inicio UTC: 2026-12-08T00:53:52.508Z
+Fin UTC: 2026-12-08T00:55:21.988Z
+Comando: node scripts/run-tests.js --reporter=line 
+Código de salida: 0
+SHA-256 de las pruebas:
+orders.create.spec.js: 75db828522c0c13def8943680c7f614b470fb7c2bc43e2e421df2723cced1e53
+orders.status.spec.js: a3e9410621a9d6cccffe1dbb1d1de9bcb7a76c5bab91e29ee0dff523a1c3e688
+orders.views.spec.js: 33b1f8adbe98f68eff99b064206047e53d6ed997373c2dff3407d850d39bb179
+
+STDOUT:
+
+Running 10 tests using 1 worker
+
+[1/10] [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar
+[2/10] [escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación
+[3/10] [escritorio] › tests\orders.status.spec.js:3:1 › HU-04: confirma cada transición y conserva el estado después de recargar
+[4/10] [escritorio] › tests\orders.views.spec.js:3:1 › HU-02 y HU-03: distingue las listas vacías y alterna las vistas
+[5/10] [escritorio] › tests\orders.views.spec.js:12:1 › HU-03: conserva el orden de llegada y excluye entregados de pendientes
+[6/10] [movil] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar
+[7/10] [movil] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación
+[8/10] [movil] › tests\orders.status.spec.js:3:1 › HU-04: confirma cada transición y conserva el estado después de recargar
+[9/10] [movil] › tests\orders.views.spec.js:3:1 › HU-02 y HU-03: distingue las listas vacías y alterna las vistas
+[10/10] [movil] › tests\orders.views.spec.js:12:1 › HU-03: conserva el orden de llegada y excluye entregados de pendientes
+  10 passed (1.5m)
+
+
+STDERR:
+

@@ -1,4 +1,4 @@
-# Pull Requests del backend
+# Pull Requests del proyecto
 
 Ramas encadenadas: cada PR muestra solamente la historia correspondiente al compararlo con su base. Las ramas se conservan para revisión y se integrarán en orden HU-01 a HU-05. Cuando una historia se incorpore en develop, actualizar la base del siguiente PR según corresponda. No usar squash o rebase de una rama anterior sin actualizar después las dependientes.
 
@@ -15,3 +15,11 @@ Los enlaces preparan la comparación y el formulario de creación; no representa
 ## Resultados
 
 Suite final: 159/159 pruebas en 8 archivos. Evidencia completa en [../tdd/final/01-suite-completa.txt](../tdd/final/01-suite-completa.txt). Registro de TDD y correcciones en [../tdd/registro.md](../tdd/registro.md). Contratos e instrucciones en [../api.md](../api.md).
+
+## Frontend
+
+| Cambio | Rama | Base | Descripción | Preparar PR en GitHub |
+|---|---|---|---|---|
+| Interfaz de las cinco historias y Playwright | `feature/frontend-gestion-pedidos` | `develop` | [Frontend y end-to-end](frontend.md) | [Crear PR hacia develop](https://github.com/MarielGodoy/food-truck-pedidos/compare/develop...feature%2Ffrontend-gestion-pedidos?expand=1) |
+
+El enlace abre el formulario de creación del PR; no representa un PR ya abierto. Resultados e instrucciones en [../frontend.md](../frontend.md).

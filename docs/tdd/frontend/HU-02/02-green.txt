@@ -1,0 +1,29 @@
+Inicio UTC: 2026-12-08T00:33:45.434Z
+Fin UTC: 2026-12-08T00:33:50.761Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/pages/HU-02.test.jsx
+Código de salida: 0
+SHA-256 de las pruebas:
+ests\pages\HU-02.test.jsx: b03a1a40a1bc175de038b8b3e3bec6d91ea66f2d8c5ee51490956b6157662b8a
+ests\services\api.test.js: f8ee67ed23ea73e517ad4d47443c04f8b7a1ffaa4961323a0024afa0fa4e9615
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/frontend
+
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra cliente, ítems, cantidades, precios, total, estado y fecha 377ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra un indicador de carga mientras espera la respuesta 110ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra un mensaje cuando la lista está vacía 76ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > muestra el mensaje de error de la API y permite reintentar 156ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > conserva el orden y representa también pedidos entregados 108ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > conserva más de dos decimales al mostrar importes del servidor 96ms
+ ✓ tests/pages/HU-02.test.jsx > HU-02 · Todos los pedidos > vuelve a consultar la API al montar nuevamente la página 61ms
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  21:33:46
+   Duration  4.56s (environment 52%, tests 23%, import 10%, setup 9%, transform 5%)
+
+
+
+STDERR:
+

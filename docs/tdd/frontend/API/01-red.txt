@@ -1,0 +1,294 @@
+Inicio UTC: 2026-12-08T00:29:22.236Z
+Fin UTC: 2026-12-08T00:29:27.571Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/services/api.test.js
+Código de salida: 1
+SHA-256 de las pruebas:
+ests\pages\HU-02.test.jsx: b03a1a40a1bc175de038b8b3e3bec6d91ea66f2d8c5ee51490956b6157662b8a
+ests\services\api.test.js: f8ee67ed23ea73e517ad4d47443c04f8b7a1ffaa4961323a0024afa0fa4e9615
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/frontend
+
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > consulta la vista all sin duplicar barras 10ms
+   → Listado todavía no implementado.
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > consulta la vista pending sin duplicar barras 1ms
+   → Listado todavía no implementado.
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > transmite AbortSignal para cancelar consultas obsoletas 1ms
+   → Listado todavía no implementado.
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > crea con JSON y devuelve el pedido confirmado 1ms
+   → Creación todavía no implementada.
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > envía exactamente el siguiente estado 1ms
+   → Actualización todavía no implementada.
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 400 del backend 10ms
+   → expected Error: Listado todavía no implementado. to match object { …(3) }
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 404 del backend 2ms
+   → expected Error: Listado todavía no implementado. to match object { …(3) }
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 500 del backend 2ms
+   → expected Error: Listado todavía no implementado. to match object { …(3) }
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > presenta un error legible cuando falla la red 5ms
+   → expected [Function] to throw error including 'No pudimos conectar con el servicio d…' but got 'Listado todavía no implementado.'
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > preserva las cancelaciones sin convertirlas en fallos de red 3ms
+   → expected Error: Listado todavía no implementado. to be DOMException{ stack: 'AbortError: Ca…', …(1) } // Object.is equality
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > maneja una respuesta no JSON 2ms
+   → expected [Function] to throw error including 'El servicio devolvió una respuesta qu…' but got 'Listado todavía no implementado.'
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza una respuesta exitosa sin data 2ms
+   → expected [Function] to throw error including 'El servicio devolvió una respuesta qu…' but got 'Listado todavía no implementado.'
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza un listado que no sea un arreglo 1ms
+   → expected [Function] to throw error including 'El servicio devolvió una respuesta qu…' but got 'Listado todavía no implementado.'
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > no envía solicitudes sin una base válida:  2ms
+   → expected [Function] to throw error including 'No se configuró correctamente la cone…' but got 'Listado todavía no implementado.'
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > no envía solicitudes sin una base válida: sin-esquema 2ms
+   → expected [Function] to throw error including 'No se configuró correctamente la cone…' but got 'Listado todavía no implementado.'
+ × tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza credenciales embebidas en la configuración pública 2ms
+   → expected [Function] to throw error including 'No se configuró correctamente la cone…' but got 'Listado todavía no implementado.'
+
+ Test Files  1 failed (1)
+      Tests  16 failed (16)
+   Start at  21:29:23
+   Duration  3.82s (environment 75%, setup 14%, transform 7%, import 2%, tests 2%)
+
+
+
+STDERR:
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 16 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > consulta la vista all sin duplicar barras
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > consulta la vista pending sin duplicar barras
+Error: Listado todavía no implementado.
+ ❯ listOrders src/services/api.js:1:44
+      1| export async function listOrders() { throw new Error('Listado todavía …
+       |                                            ^
+      2| export async function createOrder() { throw new Error('Creación todaví…
+      3| export async function updateOrderStatus() { throw new Error('Actualiza…
+ ❯ tests/services/api.test.js:16:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > transmite AbortSignal para cancelar consultas obsoletas
+Error: Listado todavía no implementado.
+ ❯ listOrders src/services/api.js:1:44
+      1| export async function listOrders() { throw new Error('Listado todavía …
+       |                                            ^
+      2| export async function createOrder() { throw new Error('Creación todaví…
+      3| export async function updateOrderStatus() { throw new Error('Actualiza…
+ ❯ tests/services/api.test.js:22:11
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > crea con JSON y devuelve el pedido confirmado
+Error: Creación todavía no implementada.
+ ❯ createOrder src/services/api.js:2:45
+      1| export async function listOrders() { throw new Error('Listado todavía …
+      2| export async function createOrder() { throw new Error('Creación todaví…
+       |                                             ^
+      3| export async function updateOrderStatus() { throw new Error('Actualiza…
+      4|
+ ❯ tests/services/api.test.js:29:18
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > envía exactamente el siguiente estado
+Error: Actualización todavía no implementada.
+ ❯ updateOrderStatus src/services/api.js:3:51
+      1| export async function listOrders() { throw new Error('Listado todavía …
+      2| export async function createOrder() { throw new Error('Creación todaví…
+      3| export async function updateOrderStatus() { throw new Error('Actualiza…
+       |                                                   ^
+      4|
+ ❯ tests/services/api.test.js:35:19
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 400 del backend
+AssertionError: expected Error: Listado todavía no implementado. to match object { …(3) }
+
+- Expected
++ Received
+
+- {
+-   "code": "UNSAFE_TOTAL",
+-   "message": "Mensaje exacto del servidor.",
+-   "status": 400,
++ Error {
++   "message": "Listado todavía no implementado.",
+  }
+
+ ❯ tests/services/api.test.js:41:36
+     39|   it.each([[400, 'UNSAFE_TOTAL'], [404, 'ORDER_NOT_FOUND'], [500, 'INT…
+     40|     fetch.mockResolvedValue(response({ error: { code, message: 'Mensaj…
+     41|     await expect(listOrders('all')).rejects.toMatchObject({ message: '…
+       |                                    ^
+     42|   });
+     43|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 404 del backend
+AssertionError: expected Error: Listado todavía no implementado. to match object { …(3) }
+
+- Expected
++ Received
+
+- {
+-   "code": "ORDER_NOT_FOUND",
+-   "message": "Mensaje exacto del servidor.",
+-   "status": 404,
++ Error {
++   "message": "Listado todavía no implementado.",
+  }
+
+ ❯ tests/services/api.test.js:41:36
+     39|   it.each([[400, 'UNSAFE_TOTAL'], [404, 'ORDER_NOT_FOUND'], [500, 'INT…
+     40|     fetch.mockResolvedValue(response({ error: { code, message: 'Mensaj…
+     41|     await expect(listOrders('all')).rejects.toMatchObject({ message: '…
+       |                                    ^
+     42|   });
+     43|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > conserva mensaje, código y HTTP 500 del backend
+AssertionError: expected Error: Listado todavía no implementado. to match object { …(3) }
+
+- Expected
++ Received
+
+- {
+-   "code": "INTERNAL_ERROR",
+-   "message": "Mensaje exacto del servidor.",
+-   "status": 500,
++ Error {
++   "message": "Listado todavía no implementado.",
+  }
+
+ ❯ tests/services/api.test.js:41:36
+     39|   it.each([[400, 'UNSAFE_TOTAL'], [404, 'ORDER_NOT_FOUND'], [500, 'INT…
+     40|     fetch.mockResolvedValue(response({ error: { code, message: 'Mensaj…
+     41|     await expect(listOrders('all')).rejects.toMatchObject({ message: '…
+       |                                    ^
+     42|   });
+     43|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > presenta un error legible cuando falla la red
+AssertionError: expected [Function] to throw error including 'No pudimos conectar con el servicio d…' but got 'Listado todavía no implementado.'
+
+Expected: "No pudimos conectar con el servicio de pedidos. Intentá nuevamente."
+Received: "Listado todavía no implementado."
+
+ ❯ tests/services/api.test.js:46:36
+     44|   it('presenta un error legible cuando falla la red', async () => {
+     45|     fetch.mockRejectedValue(new TypeError('Failed to fetch'));
+     46|     await expect(listOrders('all')).rejects.toThrow('No pudimos conect…
+       |                                    ^
+     47|   });
+     48|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > preserva las cancelaciones sin convertirlas en fallos de red
+AssertionError: expected Error: Listado todavía no implementado. to be DOMException{ stack: 'AbortError: Ca…', …(1) } // Object.is equality
+
+- Expected
++ Received
+
+- DOMException {}
++ Error {
++   "message": "Listado todavía no implementado.",
++ }
+
+ ❯ tests/services/api.test.js:52:36
+     50|     const cancellation = new DOMException('Cancelada', 'AbortError');
+     51|     fetch.mockRejectedValue(cancellation);
+     52|     await expect(listOrders('all')).rejects.toBe(cancellation);
+       |                                    ^
+     53|   });
+     54|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > maneja una respuesta no JSON
+AssertionError: expected [Function] to throw error including 'El servicio devolvió una respuesta qu…' but got 'Listado todavía no implementado.'
+
+Expected: "El servicio devolvió una respuesta que no pudimos interpretar."
+Received: "Listado todavía no implementado."
+
+ ❯ tests/services/api.test.js:57:36
+     55|   it('maneja una respuesta no JSON', async () => {
+     56|     fetch.mockResolvedValue({ ok: true, status: 200, json: () => Promi…
+     57|     await expect(listOrders('all')).rejects.toThrow('El servicio devol…
+       |                                    ^
+     58|   });
+     59|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[10/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza una respuesta exitosa sin data
+AssertionError: expected [Function] to throw error including 'El servicio devolvió una respuesta qu…' but got 'Listado todavía no implementado.'
+
+Expected: "El servicio devolvió una respuesta que no pudimos interpretar."
+Received: "Listado todavía no implementado."
+
+ ❯ tests/services/api.test.js:62:36
+     60|   it('rechaza una respuesta exitosa sin data', async () => {
+     61|     fetch.mockResolvedValue(response({}));
+     62|     await expect(listOrders('all')).rejects.toThrow('El servicio devol…
+       |                                    ^
+     63|   });
+     64|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[11/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza un listado que no sea un arreglo
+AssertionError: expected [Function] to throw error including 'El servicio devolvió una respuesta qu…' but got 'Listado todavía no implementado.'
+
+Expected: "El servicio devolvió una respuesta que no pudimos interpretar."
+Received: "Listado todavía no implementado."
+
+ ❯ tests/services/api.test.js:67:36
+     65|   it('rechaza un listado que no sea un arreglo', async () => {
+     66|     fetch.mockResolvedValue(response({ data: {} }));
+     67|     await expect(listOrders('all')).rejects.toThrow('El servicio devol…
+       |                                    ^
+     68|   });
+     69|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[12/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > no envía solicitudes sin una base válida: 
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > no envía solicitudes sin una base válida: sin-esquema
+AssertionError: expected [Function] to throw error including 'No se configuró correctamente la cone…' but got 'Listado todavía no implementado.'
+
+Expected: "No se configuró correctamente la conexión con el servicio de pedidos."
+Received: "Listado todavía no implementado."
+
+ ❯ tests/services/api.test.js:72:36
+     70|   it.each(['', 'sin-esquema'])('no envía solicitudes sin una base váli…
+     71|     vi.stubEnv('VITE_API_URL', value);
+     72|     await expect(listOrders('all')).rejects.toThrow('No se configuró c…
+       |                                    ^
+     73|     expect(fetch).not.toHaveBeenCalled();
+     74|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[13/14]⎯
+
+ FAIL  tests/services/api.test.js > Servicio de pedidos: contrato HTTP > rechaza credenciales embebidas en la configuración pública
+AssertionError: expected [Function] to throw error including 'No se configuró correctamente la cone…' but got 'Listado todavía no implementado.'
+
+Expected: "No se configuró correctamente la conexión con el servicio de pedidos."
+Received: "Listado todavía no implementado."
+
+ ❯ tests/services/api.test.js:80:36
+     78|     configured.username = 'usuario-ficticio';
+     79|     vi.stubEnv('VITE_API_URL', configured.href);
+     80|     await expect(listOrders('all')).rejects.toThrow('No se configuró c…
+       |                                    ^
+     81|     expect(fetch).not.toHaveBeenCalled();
+     82|   });
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[14/14]⎯
+
+

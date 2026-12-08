@@ -262,15 +262,13 @@ También puede agregarse el nombre de un archivo de prueba al final del comando.
 | HU-05 | Validaciones, códigos y estructura uniforme, mensajes en español y errores internos sin detalles sensibles. | `errors.test.js` y casos inválidos de creación/estados. |
 | Configuración transversal | Variables de entorno, cabeceras/preflight CORS y arranque real del servidor. | `config.test.js`, `cors.test.js`, `server.test.js`. |
 
-## Pendiente para frontend y end-to-end
+## Frontend y end-to-end
 
-- HU-01: formulario, mensaje visible ante errores, aparición del pedido y persistencia al recargar la página.
-- HU-02: representación visual, indicador de carga, mensajes de lista vacía y de fallo de la API.
-- HU-03: vista de pendientes, mensaje sin órdenes y alternancia entre pendientes y todos.
-- HU-04: actualización inmediata del estado en pantalla y persistencia al recargar el navegador.
-- HU-05: validación previa del formulario y presentación visible del message recibido.
+La interfaz React/Vite integra estos cuatro endpoints sin cambios en sus contratos. Incluye el formulario, validación previa, mensajes de la API, estados de carga/vacío/error, vistas "Solo pendientes" y "Todos los pedidos" y acciones secuenciales de estado.
 
-La persistencia del backend se comprueba mediante la base temporal, nuevas solicitudes e instancias HTTP. Las pruebas actuales no verifican comportamiento visual ni ejecutan un navegador.
+Las pruebas de componentes utilizan mocks. Playwright comprueba los flujos de creación y estados con backend y MongoDB temporales reales, incluyendo nuevas consultas HTTP al recargar el navegador. Las pruebas originales del backend siguen verificando la persistencia mediante la base temporal, nuevas solicitudes e instancias HTTP.
+
+Configuración, ejecución, correspondencia con Trello y evidencias en [frontend.md](frontend.md).
 
 ## Ramas y Pull Requests
 

@@ -1,0 +1,102 @@
+Inicio UTC: 2026-12-08T00:40:15.965Z
+Fin UTC: 2026-12-08T00:40:52.356Z
+Comando: node scripts/run-tests.js --reporter=line orders.create.spec.js --project=escritorio
+Código de salida: 1
+SHA-256 de las pruebas:
+orders.create.spec.js: 75db828522c0c13def8943680c7f614b470fb7c2bc43e2e421df2723cced1e53
+
+STDOUT:
+
+Running 2 tests using 1 worker
+
+
+[1/2] [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar
+
+
+  1) [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar 
+
+    TimeoutError: locator.fill: Timeout 8000ms exceeded.
+    Call log:
+      - waiting for getByRole('textbox', { name: 'Nombre del cliente', exact: true })
+
+
+      3 | test('HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar', async ({ page, request, app }, testInfo) => {
+      4 |   await page.goto(app.frontendUrl);
+    > 5 |   await page.getByRole('textbox', { name: 'Nombre del cliente', exact: true }).fill('Ana del mostrador');
+        |                                                                                ^
+      6 |   const first = page.getByRole('group', { name: 'Ítem 1', exact: true });
+      7 |   await first.getByRole('textbox', { name: 'Nombre del ítem' }).fill('Hamburguesa completa');
+      8 |   await first.getByRole('textbox', { name: 'Cantidad' }).fill('2');
+        at C:\Users\marie\food-truck-pedidos\e2e\tests\orders.create.spec.js:5:80
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\orders.create-HU-01-crea-u-ba0ea-upera-de-la-API-al-recargar-escritorio\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+
+[2/2] [escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación
+
+
+  2) [escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación 
+
+    TimeoutError: locator.click: Timeout 8000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Registrar pedido' })
+
+
+      37 |   const posts = [];
+      38 |   page.on('request', request => { if (request.method() === 'POST') posts.push(request.url()); });
+    > 39 |   await page.getByRole('button', { name: 'Registrar pedido' }).click();
+         |                                                                ^
+      40 |   await expect(page.getByText('Ingresá el nombre del cliente.')).toBeVisible();
+      41 |   await expect(page.getByRole('textbox', { name: 'Nombre del cliente', exact: true })).toBeFocused();
+      42 |   expect(posts).toHaveLength(0);
+        at C:\Users\marie\food-truck-pedidos\e2e\tests\orders.create.spec.js:39:64
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\orders.create-HU-05-el-for-2e3ed-vía-solicitudes-de-creación-escritorio\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\orders.create-HU-05-el-for-2e3ed-vía-solicitudes-de-creación-escritorio\error-context.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\orders.create-HU-05-el-for-2e3ed-vía-solicitudes-de-creación-escritorio\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\orders.create-HU-05-el-for-2e3ed-vía-solicitudes-de-creación-escritorio\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+
+  2 failed
+    [escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar 
+    [escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación 
+
+
+STDERR:
+(node:24044) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[escritorio] › tests\orders.create.spec.js:3:1 › HU-01: crea un pedido con varios ítems y lo recupera de la API al recargar
+(node:22840) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:26804) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:24464) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+[escritorio] › tests\orders.create.spec.js:35:1 › HU-05: el formulario inválido muestra errores y no envía solicitudes de creación
+(node:15120) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:15832) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
