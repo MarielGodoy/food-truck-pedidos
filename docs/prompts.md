@@ -459,3 +459,110 @@ Se respeten la arquitectura, las instrucciones del repositorio y las restriccion
 No se hayan incorporado funcionalidades ni dependencias no autorizadas.
 
 La aprobación del plan de implementación es una condición obligatoria para comenzar el desarrollo.
+
+---
+
+## Prompt 03 - Frontend y pruebas end-to-end
+
+Herramientas: ChatGPT y Codex. Fecha local de inicio: 7 de diciembre de 2026.
+
+### Solicitud inicial
+
+Desarrollar el frontend de la aplicación de gestión de pedidos de un food truck, correspondiente a la opción C del Módulo Integrador del curso Fullstack. El backend ya estaba integrado en develop, con cuatro endpoints funcionales y 159 pruebas aprobadas.
+
+Antes de comenzar, revisar la estructura del repositorio y AGENTS.md, CLAUDE.md, docs/api.md y docs/prompts.md. Utilizar los contratos existentes de la API y respetar los criterios de aceptación de las cinco historias:
+
+- HU-01: crear pedidos con uno o más ítems.
+- HU-02: listar todos los pedidos.
+- HU-03: visualizar pendientes por orden de llegada.
+- HU-04: avanzar estados respetando la secuencia establecida.
+- HU-05: validar entradas y mostrar errores claros.
+
+Restricciones indicadas por la usuaria:
+
+- React, Vite y JavaScript con ESM; componentes funcionales y hooks.
+- Separar componentes, páginas, hooks y servicios.
+- Centralizar las llamadas al backend en `src/services/api.js`.
+- Configurar la URL mediante `VITE_API_URL`.
+- Contemplar carga, vacío, error y datos.
+- Validar antes de enviar y mostrar los mensajes devueltos por el backend.
+- Interfaz moderna, sencilla, responsive, intuitiva y en español.
+- CSS plano, sin librerías de interfaz innecesarias.
+- Vitest y React Testing Library; llamadas simuladas mediante mocks y consultas por rol y texto, sin clases CSS.
+- Aplicar TDD y conservar las evidencias reales en rojo y verde. No modificar tests para conseguir que pasen.
+- Consultar antes de modificar el backend o instalar dependencias.
+- No agregar funcionalidades fuera de las historias, credenciales ni URLs fijas en el código.
+- Crear una rama desde develop y escribir commits en español.
+
+La primera entrega debía incluir únicamente el plan: estructura, componentes, diseño, integración de cuatro endpoints, validaciones, pruebas por historia, dependencias, orden de implementación y Git. La implementación debía esperar la aprobación explícita.
+
+El criterio de terminado exigía cumplimiento de las cinco historias, integración de todos los endpoints, creación/consulta/avance de pedidos, persistencia al recargar mediante la API, estados de interfaz, responsive en español, pruebas de componentes aprobadas, `frontend/.env.example` y commits en español.
+
+### Criterios originales de Trello compartidos por la usuaria
+
+**HU-01 — Crear pedido**
+
+- El nombre del cliente es obligatorio y el pedido debe contener al menos un ítem.
+- Cada ítem requiere nombre no vacío, cantidad entera mayor a cero y precio unitario mayor o igual a cero.
+- Mostrar los mensajes de error correspondientes.
+- El pedido creado debe aparecer en la lista y persistir al recargar la página.
+
+**HU-02 — Listar todos los pedidos**
+
+- Mostrar el cliente, los ítems, el total, el estado y la fecha.
+- Mostrar un indicador de carga y un mensaje cuando no existan pedidos.
+- Mostrar un mensaje de error legible si falla la API.
+
+**HU-03 — Listar pedidos pendientes**
+
+- Mostrar únicamente los pedidos no entregados, ordenados del más antiguo al más reciente.
+- Mostrar un mensaje cuando no existan pedidos pendientes.
+- Permitir alternar entre las vistas "Solo pendientes" y "Todos los pedidos".
+
+**HU-04 — Avanzar estado**
+
+- Respetar la secuencia recibido → en preparación → listo → entregado.
+- Reflejar inmediatamente el cambio de estado confirmado por la API.
+- Mostrar los errores correspondientes y verificar la persistencia al recargar la página.
+
+**HU-05 — Validaciones y errores**
+
+- Validar los campos del formulario antes de enviar solicitudes inválidas.
+- Mostrar en un lugar visible el mensaje de error recibido desde la API.
+
+Se agregó expresamente que la persistencia después de recargar el navegador debía verificarse también mediante Playwright. Se actualizó el plan antes de solicitar su aprobación.
+
+### Aprobación e instrucción de implementación
+
+Texto de la autorización recibida:
+
+> Apruebo el plan completo y autorizo la instalación de las dependencias propuestas: react, react-dom, vite, @vitejs/plugin-react, vitest, jsdom, @testing-library/react, @testing-library/dom, @testing-library/user-event, @testing-library/jest-dom, @playwright/test y mongodb-memory-server. También autorizo la descarga de Chromium.
+>
+> Avanzá con la implementación completa del frontend y las pruebas end-to-end, siguiendo el plan aprobado.
+>
+> Podés trabajar de forma autónoma sin solicitar autorización para cada paso. Consultame únicamente si necesitás modificar el alcance, instalar otras dependencias o cambiar el backend.
+>
+> Asegurate de excluir del repositorio los binarios de Chromium y las cachés generadas.
+>
+> Quiero una interfaz visualmente atractiva, profesional, intuitiva y responsive, adecuada para la gestión de pedidos de un food truck.
+>
+> Conservá las evidencias reales de TDD, documentá el prompt utilizado en docs/prompts.md y realizá los commits en español.
+>
+> Al finalizar, ejecutá todas las pruebas del frontend, Playwright, la compilación de producción y las pruebas de regresión del backend.
+>
+> Publicá la rama de trabajo e indicame el enlace para crear el Pull Request hacia develop. No fusiones cambios en main ni elimines ramas.
+>
+> Presentame un resumen de los resultados verificados y de cualquier problema pendiente.
+
+### Decisiones de implementación
+
+- Rama `feature/frontend-gestion-pedidos`, creada desde develop después de comprobar que coincidía con origin/develop.
+- Interfaz Al paso, con formulario y tarjetas, CSS propio, selector con los nombres exactos solicitados y diseño adaptable a escritorio y móvil.
+- Dependencias directas limitadas a la lista autorizada, con versiones exactas y archivos de bloqueo independientes para frontend y e2e.
+- Total y datos generados exclusivamente por el backend. Precios cero, ítems repetidos y más de dos decimales admitidos.
+- Vitest con mocks del servicio y pruebas del contrato HTTP con fetch simulado; Playwright con Chromium, API real y MongoDB temporal por escenario.
+- Puertos y direcciones del entorno end-to-end generados en ejecución; `VITE_API_URL` y CORS suministrados por entorno. No se modificaron código, dependencias ni tests del backend.
+- Evidencias en `docs/tdd/frontend/` y `docs/tdd/e2e/`, sin sobrescribir las del backend ni modificar las aserciones entre rojo y verde.
+- Binarios, descargas parciales, cachés, builds, reportes, capturas y trazas excluidos de Git.
+
+La ejecución, los resultados y la correspondencia con Trello se documentan en [frontend.md](frontend.md), [TDD frontend](tdd/frontend/registro.md) y [TDD end-to-end](tdd/e2e/registro.md).

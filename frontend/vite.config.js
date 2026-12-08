@@ -9,5 +9,6 @@ export default defineConfig({
     include: ['tests/**/*.test.{js,jsx}'],
     restoreMocks: true,
     clearMocks: true,
+    fileParallelism: false,
   },
 });

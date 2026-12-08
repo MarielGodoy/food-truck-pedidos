@@ -7,8 +7,8 @@
     "node": ">=24"
   },
   "scripts": {
-    "test": "node scripts/run-tests.js",
-    "test:record": "node scripts/record-tests.js",
+    "test": "node --env-file-if-exists=.env scripts/run-tests.js",
+    "test:record": "node --env-file-if-exists=.env scripts/record-tests.js",
     "install:browser": "node scripts/install-browser.js"
   },
   "devDependencies": {
