@@ -21,3 +21,4 @@ test-results/
 # Cachés locales y artefactos de herramientas
 .cache/
 .vitest/
+.vercel/
