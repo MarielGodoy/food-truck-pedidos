@@ -7,6 +7,7 @@ Se ejecutan solicitudes HTTP con Supertest y MongoDB temporal real mediante mong
 | Historia / ciclo | Evidencia roja | Resultado rojo | Evidencia verde | Resultado verde |
 |---|---|---|---|---|
 | HU-01: creación, precisión, CORS y entorno | [01-red.txt](HU-01/01-red.txt) | Salida 1; 83 fallos y 2 éxitos de 85 pruebas | [02-green.txt](HU-01/02-green.txt) | Salida 0; 85/85 pruebas |
+| HU-02: listado completo y persistencia | [01-red.txt](HU-02/01-red.txt) | Salida 1; 5/5 fallos | [02-green.txt](HU-02/02-green.txt) | Salida 0; 5/5 pruebas |
 
 ## HU-01
 
@@ -15,3 +16,9 @@ Se ejecutan solicitudes HTTP con Supertest y MongoDB temporal real mediante mong
 - Casos: precios cero y decimales, cantidades múltiples, ítems repetidos, campos del servidor ignorados, tipos incorrectos, total inseguro, fecha, estado e identificador automáticos.
 - Se mantuvieron intactas las aserciones de las pruebas entre ambas ejecuciones.
 - La primera instalación descargó el binario de MongoDB 8.2.6. Se reutiliza la caché local dentro de `backend/node_modules/.cache/mongodb-memory-server`.
+
+## HU-02
+
+- Rojo: GET /api/orders devolvía 404 en las cinco pruebas, porque aún no existía el listado.
+- Verde: consulta de todos los pedidos con orden por createdAt e identificador, respuesta estándar y recuperación desde una nueva instancia de Express conectada a la misma base.
+- No se cambiaron los tests entre rojo y verde.

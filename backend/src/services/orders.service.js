@@ -5,3 +5,7 @@ export async function createOrder(input) {
   const total = calculateTotal(input.items);
   return Order.create({ customerName: input.customerName, items: input.items, total });
 }
+
+export async function listOrders() {
+  return Order.find().sort({ createdAt: 1, _id: 1 });
+}

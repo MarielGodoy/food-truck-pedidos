@@ -1,0 +1,25 @@
+Inicio UTC: 2026-12-07T23:32:03.197Z
+Fin UTC: 2026-12-07T23:32:08.661Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/integration/orders.list.test.js
+Código de salida: 0
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ ✓ tests/integration/orders.list.test.js > HU-02: listar todos los pedidos > responde 200 con un arreglo vacío cuando no hay pedidos 53ms
+ ✓ tests/integration/orders.list.test.js > HU-02: listar todos los pedidos > devuelve todos los estados con cliente, ítems, total numérico y fecha 29ms
+ ✓ tests/integration/orders.list.test.js > HU-02: listar todos los pedidos > ordena por fecha ascendente aunque la inserción haya ocurrido en otro orden 14ms
+ ✓ tests/integration/orders.list.test.js > HU-02: listar todos los pedidos > desempata fechas iguales por identificador ascendente 13ms
+ ✓ tests/integration/orders.list.test.js > HU-02: listar todos los pedidos > recupera un pedido creado desde una nueva instancia HTTP usando la misma base 61ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  20:32:03
+   Duration  4.78s (tests 66%, setup 22%, import 9%, transform 3%)
+
+
+
+STDERR:
+
