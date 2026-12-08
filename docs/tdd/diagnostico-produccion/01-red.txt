@@ -1,0 +1,189 @@
+Inicio UTC: 2026-12-08T02:59:24.835Z
+Fin UTC: 2026-12-08T02:59:57.426Z
+Comando: node node_modules/vitest/vitest.mjs run --reporter=verbose tests/deployment/diagnostics.test.js
+Código de salida: 1
+Señal: ninguna
+
+STDOUT:
+
+ RUN  v5.1.2 C:/Users/marie/food-truck-pedidos/backend
+
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > identifica MONGODB_URI inválida sin registrar su valor 48ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > identifica PORT inválida sin registrar su valor 10ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > identifica CORS_ORIGIN inválida sin registrar su valor 10ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoParseError / undefined usando solo valores permitidos 9ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoServerError / 18 usando solo valores permitidos 8ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoServerError / 13 usando solo valores permitidos 8ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoServerError / 8000 usando solo valores permitidos 8ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongooseServerSelectionError / undefined usando solo valores permitidos 10ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkError / ENOTFOUND usando solo valores permitidos 8ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkError / ECONNREFUSED usando solo valores permitidos 8ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkTimeoutError / ETIMEDOUT usando solo valores permitidos 8ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkError / ERR_TLS_CERT_ALTNAME_INVALID usando solo valores permitidos 11ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > reconoce el rechazo de autenticación de Atlas sin imprimir su mensaje 12ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > extrae un código DNS conocido de cause sin serializar la causa 11ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > omite credenciales, mensaje, stack, nombres/códigos desconocidos y datos del request 323ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > no imprime códigos numéricos desconocidos 6ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > diferencia un fallo de consulta de un fallo al abrir la conexión 7ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > registra también errores inesperados de la app local sin cambiar la respuesta 7ms
+   → expected "error" to be called 1 times, but got 0 times
+ × tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > no modifica el HTTP 500 aunque console.error falle 7ms
+   → expected "error" to be called 1 times, but got 0 times
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > no registra el preflight, errores esperados de entrada ni rutas inexistentes 16ms
+ ✓ tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > las solicitudes exitosas no generan diagnósticos de error 16ms
+
+ Test Files  1 failed (1)
+      Tests  19 failed | 2 passed (21)
+   Start at  23:59:29
+   Duration  27.71s (setup 65%, import 19%, tests 14%, transform 3%)
+
+
+
+STDERR:
+
+⎯⎯⎯⎯⎯⎯ Failed Tests 19 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > identifica MONGODB_URI inválida sin registrar su valor
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > identifica PORT inválida sin registrar su valor
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > identifica CORS_ORIGIN inválida sin registrar su valor
+AssertionError: expected "error" to be called 1 times, but got 0 times
+ ❯ logged tests/deployment/diagnostics.test.js:32:18
+     30|
+     31| function logged() {
+     32|   expect(output).toHaveBeenCalledTimes(1);
+       |                  ^
+     33|   expect(output.mock.calls[0]).toHaveLength(1);
+     34|   expect(typeof output.mock.calls[0][0]).toBe('string');
+ ❯ tests/deployment/diagnostics.test.js:49:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/9]⎯
+
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoParseError / undefined usando solo valores permitidos
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoServerError / 18 usando solo valores permitidos
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoServerError / 13 usando solo valores permitidos
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoServerError / 8000 usando solo valores permitidos
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongooseServerSelectionError / undefined usando solo valores permitidos
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkError / ENOTFOUND usando solo valores permitidos
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkError / ECONNREFUSED usando solo valores permitidos
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkTimeoutError / ETIMEDOUT usando solo valores permitidos
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > clasifica MongoNetworkError / ERR_TLS_CERT_ALTNAME_INVALID usando solo valores permitidos
+AssertionError: expected "error" to be called 1 times, but got 0 times
+ ❯ logged tests/deployment/diagnostics.test.js:32:18
+     30|
+     31| function logged() {
+     32|   expect(output).toHaveBeenCalledTimes(1);
+       |                  ^
+     33|   expect(output.mock.calls[0]).toHaveLength(1);
+     34|   expect(typeof output.mock.calls[0][0]).toBe('string');
+ ❯ tests/deployment/diagnostics.test.js:73:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/9]⎯
+
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > reconoce el rechazo de autenticación de Atlas sin imprimir su mensaje
+AssertionError: expected "error" to be called 1 times, but got 0 times
+ ❯ logged tests/deployment/diagnostics.test.js:32:18
+     30|
+     31| function logged() {
+     32|   expect(output).toHaveBeenCalledTimes(1);
+       |                  ^
+     33|   expect(output.mock.calls[0]).toHaveLength(1);
+     34|   expect(typeof output.mock.calls[0][0]).toBe('string');
+ ❯ tests/deployment/diagnostics.test.js:81:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/9]⎯
+
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > extrae un código DNS conocido de cause sin serializar la causa
+AssertionError: expected "error" to be called 1 times, but got 0 times
+ ❯ logged tests/deployment/diagnostics.test.js:32:18
+     30|
+     31| function logged() {
+     32|   expect(output).toHaveBeenCalledTimes(1);
+       |                  ^
+     33|   expect(output.mock.calls[0]).toHaveLength(1);
+     34|   expect(typeof output.mock.calls[0][0]).toBe('string');
+ ❯ tests/deployment/diagnostics.test.js:92:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/9]⎯
+
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > omite credenciales, mensaje, stack, nombres/códigos desconocidos y datos del request
+AssertionError: expected "error" to be called 1 times, but got 0 times
+ ❯ logged tests/deployment/diagnostics.test.js:32:18
+     30|
+     31| function logged() {
+     32|   expect(output).toHaveBeenCalledTimes(1);
+       |                  ^
+     33|   expect(output.mock.calls[0]).toHaveLength(1);
+     34|   expect(typeof output.mock.calls[0][0]).toBe('string');
+ ❯ tests/deployment/diagnostics.test.js:103:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/9]⎯
+
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > no imprime códigos numéricos desconocidos
+AssertionError: expected "error" to be called 1 times, but got 0 times
+ ❯ logged tests/deployment/diagnostics.test.js:32:18
+     30|
+     31| function logged() {
+     32|   expect(output).toHaveBeenCalledTimes(1);
+       |                  ^
+     33|   expect(output.mock.calls[0]).toHaveLength(1);
+     34|   expect(typeof output.mock.calls[0][0]).toBe('string');
+ ❯ tests/deployment/diagnostics.test.js:112:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/9]⎯
+
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > diferencia un fallo de consulta de un fallo al abrir la conexión
+AssertionError: expected "error" to be called 1 times, but got 0 times
+ ❯ logged tests/deployment/diagnostics.test.js:32:18
+     30|
+     31| function logged() {
+     32|   expect(output).toHaveBeenCalledTimes(1);
+       |                  ^
+     33|   expect(output.mock.calls[0]).toHaveLength(1);
+     34|   expect(typeof output.mock.calls[0][0]).toBe('string');
+ ❯ tests/deployment/diagnostics.test.js:119:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[7/9]⎯
+
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > registra también errores inesperados de la app local sin cambiar la respuesta
+AssertionError: expected "error" to be called 1 times, but got 0 times
+ ❯ logged tests/deployment/diagnostics.test.js:32:18
+     30|
+     31| function logged() {
+     32|   expect(output).toHaveBeenCalledTimes(1);
+       |                  ^
+     33|   expect(output.mock.calls[0]).toHaveLength(1);
+     34|   expect(typeof output.mock.calls[0][0]).toBe('string');
+ ❯ tests/deployment/diagnostics.test.js:125:12
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[8/9]⎯
+
+ FAIL  tests/deployment/diagnostics.test.js > Diagnóstico seguro del error 500 > no modifica el HTTP 500 aunque console.error falle
+AssertionError: expected "error" to be called 1 times, but got 0 times
+ ❯ tests/deployment/diagnostics.test.js:132:20
+    130|     vi.spyOn(database, 'connectDatabase').mockRejectedValue(new Error(…
+    131|     expectGeneric(await request(vercelApp).get('/api/orders'));
+    132|     expect(output).toHaveBeenCalledTimes(1);
+       |                    ^
+    133|   });
+    134|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[9/9]⎯
+
+
